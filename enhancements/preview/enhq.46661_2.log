@@ -1,0 +1,12 @@
+tinystories 96 0.005208333333333333 {'ewt': 'pass', 'domain': 'pass'}
+tinystories 110 0.009765625 {'ewt': 'pass', 'domain': 'pass'}
+tinystories 128 0.015625 {'ewt': 'pass', 'domain': 'pass'}
+tinystories 154 0.024088541666666668 {'ewt': 'pass', 'domain': 'pass'}
+tinystories 254 0.056640625 {'ewt': 'pass', 'domain': 'inconclusive'}
+tinystories 382 0.09830729166666667 {'ewt': 'pass', 'domain': 'fail'}
+tinystories 504 0.13802083333333334 {'ewt': 'pass', 'domain': 'fail'}
+tinystories 718 0.20768229166666666 {'ewt': 'pass', 'domain': 'fail'}
+tinystories 1022 0.306640625 {'ewt': 'inconclusive', 'domain': 'fail'}
+tinystories 1510 0.4654947916666667 {'ewt': 'inconclusive', 'domain': 'fail'}
+tinystories 2442 0.7688802083333334 {'ewt': 'inconclusive', 'domain': 'fail'}
+tinystories 3112 0.9869791666666666 {'ewt': 'pass', 'domain': 'fail'}

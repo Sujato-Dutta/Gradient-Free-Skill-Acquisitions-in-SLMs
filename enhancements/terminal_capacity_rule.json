@@ -1,0 +1,7 @@
+{
+  "purpose": "Close a possible residual gap between the final TinyStories ladder rung and its native MLP width.",
+  "eligibility": "Use only if the registered TinyStories sweep reaches 3032 final-layer channels (3112 total) and either corpus has no clear failure. Keep every original capacity record.",
+  "dose": {"early_slots": 80, "final_slots": 3072, "digit_prototypes": 2010, "garment_prototypes": 1060, "boolean_slots": 2},
+  "construction": "Reuse the same nested reference order, host, installer, two-thread Slurm launch, retention panels, matched reconstruction and mute controls, and all four external prototype comparisons. Keep the digit bank fixed at the preceding rung and extend the garment bank by 40 prototypes.",
+  "decision": "Report this terminal observation with separate provenance and apply the original confidence-interval decision. Stop after it even if no clear breach occurs."
+}

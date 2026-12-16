@@ -1,0 +1,5 @@
+gptbert 96 0.0125 {'ewt': 'fail', 'domain': 'fail'}
+gptbert 110 0.0234375 {'ewt': 'fail', 'domain': 'fail'}
+gptbert 128 0.0375 {'ewt': 'fail', 'domain': 'fail'}
+gptbert 154 0.0578125 {'ewt': 'fail', 'domain': 'fail'}
+gptbert 254 0.1359375 {'ewt': 'fail', 'domain': 'fail'}

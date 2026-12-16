@@ -1,0 +1,52 @@
+{
+  "host": "pythia",
+  "name": "capacity_boundaries",
+  "execution": {
+    "python": "3.12.16",
+    "platform": "Linux",
+    "torch": "2.15.0+cpu",
+    "transformers": "4.57.6",
+    "cpu_ids": [
+      39,
+      167
+    ],
+    "intra_op": 2,
+    "inter_op": 1,
+    "slurm_job": "46662"
+  },
+  "protocol_sha256": "b6c8ab9cd8e9bfd9baadc98fd65548e4e13305061bfd567e12beb069a40d6b62",
+  "amendment_sha256": "ae17f0aa157281e2078fd2c85741d9260dcd73fa3984dc367c4082ba01335044",
+  "doses": [
+    "capaxis_96.json",
+    "capaxis_110.json",
+    "capaxis_128.json",
+    "capaxis_154.json",
+    "capaxis_254.json"
+  ],
+  "boundaries": {
+    "ewt": {
+      "last_passing": 128,
+      "first_failing": 254,
+      "first_not_certified": 154,
+      "classifications": {
+        "96": "pass",
+        "110": "pass",
+        "128": "pass",
+        "154": "inconclusive",
+        "254": "fail"
+      }
+    },
+    "domain": {
+      "last_passing": null,
+      "first_failing": 96,
+      "first_not_certified": 96,
+      "classifications": {
+        "96": "fail",
+        "110": "fail",
+        "128": "fail",
+        "154": "fail",
+        "254": "fail"
+      }
+    }
+  }
+}

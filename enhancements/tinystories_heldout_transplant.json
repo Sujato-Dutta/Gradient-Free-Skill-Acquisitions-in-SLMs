@@ -1,0 +1,56 @@
+{
+  "cohort_sha256": "2ff55d1cb54da543d057c093e6826572d20acb1431131a7d793ff3d028d60cbc",
+  "execution": {
+    "python": "3.12.16",
+    "platform": "Linux",
+    "torch": "2.15.0+cpu",
+    "transformers": "4.57.6",
+    "cpu_ids": [
+      39,
+      167
+    ],
+    "intra_op": 2,
+    "inter_op": 1,
+    "slurm_job": "46659"
+  },
+  "results": {
+    "image_only": {
+      "n": 120,
+      "greedy": 94,
+      "forced": 94
+    },
+    "mixed_at_image": {
+      "n": 120,
+      "greedy": 94,
+      "forced": 94
+    },
+    "mixed_at_answer": {
+      "n": 120,
+      "greedy": 0,
+      "forced": 18
+    },
+    "correct_donor": {
+      "n": 120,
+      "greedy": 95,
+      "forced": 95
+    },
+    "wrong_class_donor": {
+      "n": 120,
+      "greedy": 4,
+      "forced": 5
+    },
+    "only_other_directions": {
+      "n": 120,
+      "greedy": 4,
+      "forced": 19
+    }
+  },
+  "correct_minus_wrong_donor": {
+    "delta": 0.7583333333333333,
+    "ci95": [
+      0.675,
+      0.8416666666666667
+    ]
+  },
+  "image_state_max_abs_difference": 0.0
+}

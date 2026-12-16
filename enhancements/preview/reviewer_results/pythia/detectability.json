@@ -1,0 +1,94 @@
+{
+  "host": "pythia",
+  "name": "norm_audit",
+  "execution": {
+    "python": "3.12.16",
+    "platform": "Linux",
+    "torch": "2.15.0+cpu",
+    "transformers": "4.57.6",
+    "cpu_ids": [
+      49,
+      177
+    ],
+    "intra_op": 2,
+    "inter_op": 1,
+    "slurm_job": "46632"
+  },
+  "protocol_sha256": "b6c8ab9cd8e9bfd9baadc98fd65548e4e13305061bfd567e12beb069a40d6b62",
+  "overlays": {
+    "joint": {
+      "4": {
+        "read": {
+          "absolute": {
+            "auroc": 1.0,
+            "precision_at_installed_count": 1.0,
+            "installed_above_native_p99": 1.0,
+            "native_p99": 0.5620724192919794,
+            "installed_max": 56.19248806748086
+          },
+          "paired_change": {
+            "auroc": 1.0,
+            "precision_at_installed_count": 1.0,
+            "installed_above_native_p99": 1.0,
+            "native_p99": 0.0,
+            "installed_max": 56.22097831322742
+          }
+        },
+        "write": {
+          "absolute": {
+            "auroc": 0.03900462962962963,
+            "precision_at_installed_count": 0.0,
+            "installed_above_native_p99": 0.0,
+            "native_p99": 0.3488759251550575,
+            "installed_max": 0.20000000585291983
+          },
+          "paired_change": {
+            "auroc": 0.9997685185185186,
+            "precision_at_installed_count": 0.9875,
+            "installed_above_native_p99": 1.0,
+            "native_p99": 0.0,
+            "installed_max": 0.3864827631358337
+          }
+        }
+      },
+      "5": {
+        "read": {
+          "absolute": {
+            "auroc": 1.0,
+            "precision_at_installed_count": 1.0,
+            "installed_above_native_p99": 1.0,
+            "native_p99": 0.47389290264416395,
+            "installed_max": 322.6285950429577
+          },
+          "paired_change": {
+            "auroc": 1.0,
+            "precision_at_installed_count": 1.0,
+            "installed_above_native_p99": 1.0,
+            "native_p99": 0.0,
+            "installed_max": 322.65382864560996
+          }
+        },
+        "write": {
+          "absolute": {
+            "auroc": 1.0,
+            "precision_at_installed_count": 1.0,
+            "installed_above_native_p99": 1.0,
+            "native_p99": 0.4820653152034572,
+            "installed_max": 959.9999998324951
+          },
+          "paired_change": {
+            "auroc": 1.0,
+            "precision_at_installed_count": 1.0,
+            "installed_above_native_p99": 1.0,
+            "native_p99": 0.0,
+            "installed_max": 960.0483300098123
+          }
+        },
+        "boolean_write_ranks_descending": [
+          2,
+          1
+        ]
+      }
+    }
+  }
+}

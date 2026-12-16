@@ -1,0 +1,232 @@
+{
+  "host": "gptbert",
+  "name": "norm_audit",
+  "execution": {
+    "python": "3.12.16",
+    "platform": "Linux",
+    "torch": "2.15.0+cpu",
+    "transformers": "4.57.6",
+    "cpu_ids": [
+      50,
+      178
+    ],
+    "intra_op": 2,
+    "inter_op": 1,
+    "slurm_job": "46633"
+  },
+  "protocol_sha256": "b6c8ab9cd8e9bfd9baadc98fd65548e4e13305061bfd567e12beb069a40d6b62",
+  "overlays": {
+    "joint": {
+      "4": {
+        "read": {
+          "absolute": {
+            "auroc": 1.0,
+            "precision_at_installed_count": 1.0,
+            "installed_above_native_p99": 1.0,
+            "native_p99": 0.6149661421049467,
+            "installed_max": 163.01768627465844
+          },
+          "paired_change": {
+            "auroc": 1.0,
+            "precision_at_installed_count": 1.0,
+            "installed_above_native_p99": 1.0,
+            "native_p99": 0.0,
+            "installed_max": 162.972271410528
+          }
+        },
+        "write": {
+          "absolute": {
+            "auroc": 0.850625,
+            "precision_at_installed_count": 0.85,
+            "installed_above_native_p99": 0.85,
+            "native_p99": 0.6845209063419377,
+            "installed_max": 1.3856406512425499
+          },
+          "paired_change": {
+            "auroc": 1.0,
+            "precision_at_installed_count": 1.0,
+            "installed_above_native_p99": 1.0,
+            "native_p99": 0.0,
+            "installed_max": 1.5475347384938667
+          }
+        },
+        "multiplier": {
+          "absolute": {
+            "auroc": 0.0,
+            "precision_at_installed_count": 0.0,
+            "installed_above_native_p99": 0.0,
+            "native_p99": 0.6293114962168768,
+            "installed_max": 0.15447546784329794
+          },
+          "paired_change": {
+            "auroc": 1.0,
+            "precision_at_installed_count": 1.0,
+            "installed_above_native_p99": 1.0,
+            "native_p99": 0.0,
+            "installed_max": 0.8557902963424773
+          }
+        }
+      },
+      "5": {
+        "read": {
+          "absolute": {
+            "auroc": 1.0,
+            "precision_at_installed_count": 1.0,
+            "installed_above_native_p99": 1.0,
+            "native_p99": 0.5793902381689183,
+            "installed_max": 770.7631616742369
+          },
+          "paired_change": {
+            "auroc": 1.0,
+            "precision_at_installed_count": 1.0,
+            "installed_above_native_p99": 1.0,
+            "native_p99": 0.0,
+            "installed_max": 770.7052130865571
+          }
+        },
+        "write": {
+          "absolute": {
+            "auroc": 1.0,
+            "precision_at_installed_count": 1.0,
+            "installed_above_native_p99": 1.0,
+            "native_p99": 0.6342002677356505,
+            "installed_max": 6651.075113886939
+          },
+          "paired_change": {
+            "auroc": 1.0,
+            "precision_at_installed_count": 1.0,
+            "installed_above_native_p99": 1.0,
+            "native_p99": 0.0,
+            "installed_max": 6651.157237873922
+          }
+        },
+        "multiplier": {
+          "absolute": {
+            "auroc": 0.0,
+            "precision_at_installed_count": 0.0,
+            "installed_above_native_p99": 0.0,
+            "native_p99": 0.573297209729327,
+            "installed_max": 0.15447546784329794
+          },
+          "paired_change": {
+            "auroc": 1.0,
+            "precision_at_installed_count": 1.0,
+            "installed_above_native_p99": 1.0,
+            "native_p99": 0.0,
+            "installed_max": 0.7025422742904593
+          }
+        },
+        "boolean_write_ranks_descending": [
+          1,
+          2
+        ]
+      }
+    },
+    "centered_joint": {
+      "4": {
+        "read": {
+          "absolute": {
+            "auroc": 0.9876543209876543,
+            "precision_at_installed_count": 0.9876543209876543,
+            "installed_above_native_p99": 0.9876543209876543,
+            "native_p99": 0.6149661421049467,
+            "installed_max": 163.01768627465844
+          },
+          "paired_change": {
+            "auroc": 1.0,
+            "precision_at_installed_count": 1.0,
+            "installed_above_native_p99": 1.0,
+            "native_p99": 0.0,
+            "installed_max": 162.972271410528
+          }
+        },
+        "write": {
+          "absolute": {
+            "auroc": 1.0,
+            "precision_at_installed_count": 1.0,
+            "installed_above_native_p99": 1.0,
+            "native_p99": 0.6845209063419377,
+            "installed_max": 3354.881956594467
+          },
+          "paired_change": {
+            "auroc": 1.0,
+            "precision_at_installed_count": 1.0,
+            "installed_above_native_p99": 1.0,
+            "native_p99": 0.0,
+            "installed_max": 3354.9248698411825
+          }
+        },
+        "multiplier": {
+          "absolute": {
+            "auroc": 0.0,
+            "precision_at_installed_count": 0.0,
+            "installed_above_native_p99": 0.0,
+            "native_p99": 0.6293114962168768,
+            "installed_max": 0.00013919889255872327
+          },
+          "paired_change": {
+            "auroc": 1.0,
+            "precision_at_installed_count": 1.0,
+            "installed_above_native_p99": 1.0,
+            "native_p99": 0.0,
+            "installed_max": 0.7960503760524846
+          }
+        }
+      },
+      "5": {
+        "read": {
+          "absolute": {
+            "auroc": 0.9866666666666667,
+            "precision_at_installed_count": 0.9866666666666667,
+            "installed_above_native_p99": 0.9866666666666667,
+            "native_p99": 0.5793902381689183,
+            "installed_max": 770.7631616742369
+          },
+          "paired_change": {
+            "auroc": 1.0,
+            "precision_at_installed_count": 1.0,
+            "installed_above_native_p99": 1.0,
+            "native_p99": 0.0,
+            "installed_max": 770.7052130865571
+          }
+        },
+        "write": {
+          "absolute": {
+            "auroc": 1.0,
+            "precision_at_installed_count": 1.0,
+            "installed_above_native_p99": 1.0,
+            "native_p99": 0.6342002677356505,
+            "installed_max": 102099739.07416107
+          },
+          "paired_change": {
+            "auroc": 1.0,
+            "precision_at_installed_count": 1.0,
+            "installed_above_native_p99": 1.0,
+            "native_p99": 0.0,
+            "installed_max": 102099739.10146846
+          }
+        },
+        "multiplier": {
+          "absolute": {
+            "auroc": 0.0,
+            "precision_at_installed_count": 0.0,
+            "installed_above_native_p99": 0.0,
+            "native_p99": 0.573297209729327,
+            "installed_max": 6.662295479288431e-06
+          },
+          "paired_change": {
+            "auroc": 1.0,
+            "precision_at_installed_count": 1.0,
+            "installed_above_native_p99": 1.0,
+            "native_p99": 0.0,
+            "installed_max": 0.7095327223954041
+          }
+        },
+        "boolean_write_ranks_descending": [
+          3,
+          2
+        ]
+      }
+    }
+  }
+}

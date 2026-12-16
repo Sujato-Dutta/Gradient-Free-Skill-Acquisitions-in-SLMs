@@ -1,0 +1,16 @@
+{
+  "reason": "Report separate in-domain and common EWT boundaries and separate recovery from active-circuit interference.",
+  "hosts": ["pythia", "gptbert", "tinystories", "babyllama"],
+  "low_doses": {"prototypes_digit_garment": [[10,4],[20,8],[30,16]], "bank_seed": 27501,
+    "source": "Identical to the reviewed low-dose reference-bank runs. Compute matched domain evaluation and row-state comparisons here."},
+  "main_ladder": "Reuse the original registered reviewer capacity ladder, seed, sampler and frozen held-out cohorts through the native final-layer width.",
+  "stopping_rule": "Run at least through 254 total slots. Stop after both EWT and the domain sample have at least one unambiguous failure (paired lower 95% PPL ratio >1.05), or on exhausting native final-layer width. A dose meets the margin when the paired upper bound is at most 1.05. The intervening region is inconclusive. Keep every observed dose and report the largest passing dose and first clearly failing dose separately for each corpus. Do not interpolate a boundary.",
+  "layer_normalization": "Express early rewritten slots as 80 divided by layer width, and final rewritten slots as the varying count divided by that layer's width. Do not divide the sum across layers by a single layer's width.",
+  "matched_arms": {
+    "reconstruction_only": "Apply the same ridge survivor reconstruction and set selected down-projection columns to zero. Leave native input/gate rows unchanged.",
+    "matched_muted": "Apply the complete analytical lowering, including new reads, then set only the selected down-projection columns to zero.",
+    "active": "Apply the complete original analytical lowering."
+  },
+  "contrasts": "On the same text panel report paired active/native, reconstruction/native, matched-muted/native, matched-muted/reconstruction, and active/matched-muted ratios. Their log-ratio sums decompose the total. Later-layer interactions are included in each end-to-end contrast.",
+  "external": "Use exactly each dose's prototype bank in all four matched external classifiers. Evaluate the same clean garment and digit images and use forced choice for matched comparisons. Arithmetic is scored separately on the original uniform operand panel."
+}

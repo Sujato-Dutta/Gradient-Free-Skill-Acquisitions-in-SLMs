@@ -1,0 +1,5 @@
+pythia 96 0.03125 {'ewt': 'pass', 'domain': 'fail'}
+pythia 110 0.05859375 {'ewt': 'pass', 'domain': 'fail'}
+pythia 128 0.09375 {'ewt': 'pass', 'domain': 'fail'}
+pythia 154 0.14453125 {'ewt': 'inconclusive', 'domain': 'fail'}
+pythia 254 0.33984375 {'ewt': 'fail', 'domain': 'fail'}

@@ -1,0 +1,44 @@
+{
+  "registered_scope": "One primary round on BabyLlama and TinyStories. No model or checkpoint additions. Replicate on the other two existing architectures only if both primary hosts meet the composite integration gate.",
+  "hosts": ["babyllama", "tinystories"],
+  "seeds": {"visual_development": 48161, "visual_test": 48163, "permutation": 48169, "bootstrap": 48173, "norm_simulation": 48179},
+  "input": "The existing label-free raster packer emits a single image embedding. A question follows through the stock tokenizer and embedding table, with the same suffix ' Answer:' for all tasks. Runtime never emits or re-inserts an intermediate digit or supplies an operator, threshold, answer, or class ID. The output is one full-vocabulary next token.",
+  "development": {
+    "images": "First 4 per class of the seeded OptDigits training sampler outside the frozen 160-reference superset and primary 180 writer-pool examples.",
+    "questions": ["Which digit is shown?", "Is it even?", "Is it odd?", "Is it greater than {k}?", "Is it less than {k}?"],
+    "lexical_events": ["digit", "even", "odd", "greater", "less", "0–9"],
+    "constraints": "Use the original calibration text for blank/background statistics and established prototypes for image scoring. The visual development labels may be used for descriptive accuracy checks only. Token-id-derived lexical prototypes are permitted on development question formulations."
+  },
+  "heldout": {
+    "images": "Separate official OptDigits test split. Seeded 12 per digit, shared across arms. Separation is from construction and calibration, with no assertion that every raster was absent from historical pilots.",
+    "question_forms": [
+      ["What digit appears in this picture?", "Identify the displayed digit."],
+      ["Does the digit shown count as even?", "Looking at this image, is the number even?"],
+      ["Does the digit shown count as odd?", "Looking at this image, is the number odd?"],
+      ["Is the displayed number strictly greater than {k}?", "Would the digit shown be greater than {k}?"],
+      ["Is the displayed number strictly less than {k}?", "Would the digit shown be less than {k}?"]
+    ],
+    "lexical_transfer": ["What numeral is pictured?", "Does this number have even parity?", "Is it above {k}?", "Is it below {k}?"],
+    "thresholds": [3, 6],
+    "counterfactual_pairs": "Even/odd for each image. Greater/less at the same cut for each image with true digit unequal to cut.",
+    "separation": "Freeze image IDs, strings and index-to-image permutation before editing. Holdout runs once after the pilot arms are fixed. Retain image-level paired cluster bootstrap intervals."
+  },
+  "arming": {
+    "unmodified": ["frozen joint full raster-to-text sequence", "frozen joint raster-only", "frozen joint image-only state replay at the final query as a diagnostic intervention"],
+    "primary": "Install label-free prototype evidence and internal lexical event codes in existing MLP slots. Reuse one stock causal attention head as a code relay. Compile sign comparisons and identity in the final MLP. The relay initially uses uniform causal averaging.",
+    "single_alternative": "Keep the same MLP construction, slots and value/output mappings, and restore the chosen head's pretrained query/key scores. Run both variants without tuning on held-out outcomes.",
+    "controls": ["same installed checkpoint with shuffled class blocks under unchanged text", "same installed checkpoint with image omitted", "same slots with relay writes muted", "same slots with visual evidence writes muted", "same slots with operator-event writes muted", "binary sign branch compiled from the frozen numerical readout axis, with that branch muted for a composition check"],
+    "budget": "At most one selected attention head and 200 additional existing MLP channels across two layers. No optimizer or head edits. Diagnostic activation patches do not count as installed capability. No additional construction variants or search."
+  },
+  "integration_gate": {
+    "absolute": "Each of identity, parity and comparison must reach at least 65% unrestricted accuracy on each host.",
+    "control_gap": "Each task family's lower paired 95% improvement bound must exceed 10 percentage points versus each of the frozen joint, shuffled-image, and text-only controls.",
+    "paired_counterfactual": "At least 50% of eligible same-image instruction pairs must have both answers correct, separately for parity and comparisons.",
+    "causal": "Matched relay or image-write muting must lower unrestricted identity and comparison point estimates by at least 15 points. Operator muting must lower parity and comparison by at least 15 points.",
+    "retention": "For each original task, retain at least 95% of frozen joint whole-vocabulary accuracy. The upper paired 95% perplexity ratio versus the native checkpoint must be at most 1.05 on each of the frozen EWT and GUM corpora.",
+    "uncertainty": "3,000 percentile bootstrap samples paired by image for accuracy and by the original sentence/document unit for language. Each host is assessed independently. No integration if any primary requirement fails."
+  },
+  "normalization": "Derive the exact post-activation LayerNorm mean term, a finite-precision cancellation bound and the denominator contribution. Validate against frozen GPT-BERT diagnostics and synthetic inputs without editing GPT-BERT.",
+  "inference_invariants": ["fixed model parameter counts", "bitwise fixed vocabulary head", "no gradient steps", "no external answer or operator inference"],
+  "archive": "All original artifacts remain byte-identical. Preserve the one-round protocol, quantitative evidence and source audit; archive unsuccessful candidate weights and do not wire the branch into the manuscript."
+}

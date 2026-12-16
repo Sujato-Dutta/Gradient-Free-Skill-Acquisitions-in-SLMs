@@ -1,0 +1,77 @@
+{
+  "host": "tinystories",
+  "name": "capacity_boundaries",
+  "execution": {
+    "python": "3.12.16",
+    "platform": "Linux",
+    "torch": "2.15.0+cpu",
+    "transformers": "4.57.6",
+    "cpu_ids": [
+      20,
+      148
+    ],
+    "intra_op": 2,
+    "inter_op": 1,
+    "slurm_job": "46665"
+  },
+  "protocol_sha256": "b6c8ab9cd8e9bfd9baadc98fd65548e4e13305061bfd567e12beb069a40d6b62",
+  "amendment_sha256": "ae17f0aa157281e2078fd2c85741d9260dcd73fa3984dc367c4082ba01335044",
+  "terminal_rule_sha256": "61ea38ae4bac2a780ba126c9e53586ab2a5d89cb4d941205708424b2abd269cc",
+  "doses": [
+    "capaxis_96.json",
+    "capaxis_110.json",
+    "capaxis_128.json",
+    "capaxis_154.json",
+    "capaxis_254.json",
+    "capaxis_382.json",
+    "capaxis_504.json",
+    "capaxis_718.json",
+    "capaxis_1022.json",
+    "capaxis_1510.json",
+    "capaxis_2442.json",
+    "capaxis_3112.json",
+    "capaxis_3152.json"
+  ],
+  "boundaries": {
+    "ewt": {
+      "last_passing": 3152,
+      "first_failing": null,
+      "first_not_certified": 1022,
+      "classifications": {
+        "96": "pass",
+        "110": "pass",
+        "128": "pass",
+        "154": "pass",
+        "254": "pass",
+        "382": "pass",
+        "504": "pass",
+        "718": "pass",
+        "1022": "inconclusive",
+        "1510": "inconclusive",
+        "2442": "inconclusive",
+        "3112": "pass",
+        "3152": "pass"
+      }
+    },
+    "domain": {
+      "last_passing": 154,
+      "first_failing": 382,
+      "first_not_certified": 254,
+      "classifications": {
+        "96": "pass",
+        "110": "pass",
+        "128": "pass",
+        "154": "pass",
+        "254": "inconclusive",
+        "382": "fail",
+        "504": "fail",
+        "718": "fail",
+        "1022": "fail",
+        "1510": "fail",
+        "2442": "fail",
+        "3112": "fail",
+        "3152": "fail"
+      }
+    }
+  }
+}

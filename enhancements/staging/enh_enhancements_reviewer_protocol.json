@@ -1,0 +1,37 @@
+{
+  "scope": ["pythia", "gptbert", "tinystories", "babyllama"],
+  "source": "Frozen original multimodal checkpoints, original 76 calibration EWT sentences and 160 held-out EWT sentences. Pile first eligible validation rows, official TinyStories validation, and BabyLM development-component proxy follow the reviewed cohort selection. The paired GUM bootstrap uses documents.",
+  "gptbert": {
+    "checkpoint_variants": ["native", "original joint", "zero-sum plus rescaling"],
+    "panel": "The enhancement development OptDigits images and the fixed original writer-pool digit evaluation. Use no answer label in residual interventions.",
+    "controls": ["on-input raw GeGLU and normalized selected-slot activation audit", "swap compiled normalized writes for the direct term using an ephemeral matched down-projection diagnostic", "nonlinear vocabulary head response to each frozen lexical axis at 0.25, 0.5, 1, 2, 4 and 16 times sqrt(d)", "substitute the analytic localized optical features at the final reader while preserving unrelated channels"],
+    "interpretation": "Axis injection is a diagnostic control, not installed recognition. Distinguish absent selective preactivation, loss by normalization, and nonlinear output-ID competition."
+  },
+  "slot_comparison": {
+    "budget": 154, "conditional": "Existing singleton conditional score", "magnitude": "Ascending squared native down-column L2 norm", "random_seeds": [48203, 48211, 48221],
+    "match": "The same 80/74 slots, exact ridge recovery objective, same circuits, input packing and calibration. Report EWT and domain uncertainty and unrestricted and forced-choice results for all tasks."
+  },
+  "capacity": {
+    "seed": 48239,
+    "budget_digits_garments": [[40,32],[100,72],[180,120],[250,172],[400,236],[620,320],[900,528],[1600,760],[2010,1020]],
+    "fixed": "80 early slots and two late Boolean slots. If a requested vote count exceeds a host's native final MLP width, append the largest balanced bank at or below its exact width and end the ladder.",
+    "inputs": "At 154 use the frozen banks. Other doses use nested balanced references from OptDigits training and fresh Fashion-MNIST training rasters. Exclude the original OptDigits held-out writer-pool images. Garment votes average eight unit-normalized images. Score the same frozen held-out inputs at all doses.",
+    "external": "On exactly the same digit and garment references at each dose, score pixel cosine 1-NN, frequency cosine 1-NN, geometric cosine 1-NN, and geometric threshold vote. No external rule is used by the edited checkpoints.",
+    "stop": "Proceed through the first dose with a paired lower 95% perplexity ratio limit above 1.05 on EWT or the domain cohort, or through the architecture maximum. Record the first upper-limit exceedance separately. If 154 already fails on either sample, still run the next dose once."
+  },
+  "gradient": {
+    "protocol": "Same 154 slots, fixed head and interface, and the original optimizer minibatches. Train only selected entries. Cold starts randomly; warm starts from the immutable original joint overlay. Keep held-out data out of snapshot selection.",
+    "seeds": [48241, 48253, 48259], "evaluated_steps": [0, 128, 256],
+    "learning_rate_and_kl": [[0.0003,2.0],[0.001,0.5],[0.001,2.0],[0.003,2.0],[0.01,8.0]],
+    "selection": "Within each initialization and seed, maximize calibration whole-vocabulary macro task accuracy among snapshots meeting the 5% EWT upper limit. If none pass, select the lowest calibration upper limit and mark ineligible. Report all calibration evaluations plus held-out EWT and domain results of the selected snapshots."
+  },
+  "padding": {
+    "seed": 48271, "samples": 5000, "estimator": "Paired image-level bootstrap for full minus frequency-only and full minus shared-write mute under clean, padded clean, padded right and padded down. Also report difference-in-differences for padded clean minus clean, and mean lossless shift minus padded clean. Preserve cross-condition alignment. Evaluate garment recognition and OptDigits-to-MNIST transfer on the recorded panels."
+  },
+  "detectability": {
+    "checkpoint": "Frozen original joint overlay for all four hosts; include repaired GPT-BERT where the exact matched guard slots are identified.",
+    "metrics": "Rank AUROC and precision among the top |installed| slots for absolute input and output row L2 norms. Same metrics for paired native-to-overlay L2 change. Report installed fractions above the native 99th percentile and separate early, late, and the Boolean readout. Treat compensated survivor columns as negatives for detecting the installed circuit."
+  },
+  "accounting": "Measure exact JSON bytes and dense in-memory layout bytes at both Float32 and Float64. Count token IDs, report conventions, and distinguish the experimental portability snapshot from actual inference assets.",
+  "preservation": "No original files are modified. Save all new run outputs under enhancements only. Retain exact source and result hashes and manuscript remains untouched until verification and user decision."
+}

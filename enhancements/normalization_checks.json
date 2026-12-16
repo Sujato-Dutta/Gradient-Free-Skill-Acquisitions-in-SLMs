@@ -1,0 +1,16 @@
+{
+  "seed": 48179,
+  "tokens": 64,
+  "simulated_channels": 1280,
+  "compiled_channels": 74,
+  "max_survivor_decomposition_error": 2.55351295663786e-15,
+  "max_survivor_effect": 1.2416194498085877,
+  "max_survivor_bound_ratio": 0.18785565758343306,
+  "max_normalizer_bound_ratio": 0.13514554975399698,
+  "max_guard_one_coordinate_residual": 2.1123560145497322e-07,
+  "max_guard_bound_ratio": 0.8084096654039161,
+  "mean_term_rms_before": 0.6787006952627128,
+  "mean_term_rms_after": 1.6823628905026805e-08,
+  "survivor_shift_rms_after_mean_cancellation": 0.10945705940896629,
+  "one_source_payload_ratio_max_error": 4.440892098500626e-16
+}

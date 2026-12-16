@@ -1,0 +1,676 @@
+{
+  "host": "gptbert",
+  "name": "gptbert_causal_recognition",
+  "execution": {
+    "python": "3.12.16",
+    "platform": "Linux",
+    "torch": "2.15.0+cpu",
+    "transformers": "4.57.6",
+    "cpu_ids": [
+      51,
+      179
+    ],
+    "intra_op": 2,
+    "inter_op": 1,
+    "slurm_job": "46645"
+  },
+  "protocol_sha256": "b6c8ab9cd8e9bfd9baadc98fd65548e4e13305061bfd567e12beb069a40d6b62",
+  "vocabulary": [
+    9027,
+    425,
+    645,
+    866,
+    1042,
+    1210,
+    1304,
+    1999,
+    1535,
+    2283
+  ],
+  "analytic_axis_margins": [
+    15.700614929199219,
+    11.786643028259277,
+    7.163708686828613,
+    5.689456939697266,
+    5.894991874694824,
+    7.133898735046387,
+    7.824943542480469,
+    8.051615715026855,
+    6.750170707702637,
+    7.856654167175293
+  ],
+  "arms": {
+    "native": {
+      "development": {
+        "checkpoint": {
+          "n": 40,
+          "greedy": 0,
+          "forced": 3
+        },
+        "activation_probe": {
+          "4": {
+            "pre_normalization_rms": 0.5994426741006899,
+            "median_denominator": 0.17122747542355463,
+            "mean_write_rms": 0.00860221314940765,
+            "direct_write_rms": 0.14729559508776413,
+            "projected_rms": 0.14771736216955245
+          },
+          "5": {
+            "pre_normalization_rms": 0.1353427032583732,
+            "median_denominator": 0.1465007393575465,
+            "mean_write_rms": 0.007035496077794126,
+            "direct_write_rms": 0.2332702887518672,
+            "projected_rms": 0.23394600143033642
+          }
+        },
+        "head_axis_diagnostic": {
+          "0.25": {
+            "isolated_head_axis": {
+              "n": 40,
+              "greedy": 40,
+              "forced": 40
+            },
+            "injected_head_axis": {
+              "n": 40,
+              "greedy": 19,
+              "forced": 39
+            }
+          },
+          "0.5": {
+            "isolated_head_axis": {
+              "n": 40,
+              "greedy": 40,
+              "forced": 40
+            },
+            "injected_head_axis": {
+              "n": 40,
+              "greedy": 40,
+              "forced": 40
+            }
+          },
+          "1.0": {
+            "isolated_head_axis": {
+              "n": 40,
+              "greedy": 40,
+              "forced": 40
+            },
+            "injected_head_axis": {
+              "n": 40,
+              "greedy": 40,
+              "forced": 40
+            }
+          },
+          "2.0": {
+            "isolated_head_axis": {
+              "n": 40,
+              "greedy": 40,
+              "forced": 40
+            },
+            "injected_head_axis": {
+              "n": 40,
+              "greedy": 40,
+              "forced": 40
+            }
+          },
+          "4.0": {
+            "isolated_head_axis": {
+              "n": 40,
+              "greedy": 40,
+              "forced": 40
+            },
+            "injected_head_axis": {
+              "n": 40,
+              "greedy": 40,
+              "forced": 40
+            }
+          },
+          "16.0": {
+            "isolated_head_axis": {
+              "n": 40,
+              "greedy": 40,
+              "forced": 40
+            },
+            "injected_head_axis": {
+              "n": 40,
+              "greedy": 40,
+              "forced": 40
+            }
+          }
+        }
+      },
+      "writer_pool": {
+        "checkpoint": {
+          "n": 180,
+          "greedy": 0,
+          "forced": 17
+        },
+        "activation_probe": {
+          "4": {
+            "pre_normalization_rms": 0.6028522601237846,
+            "median_denominator": 0.17320244301575297,
+            "mean_write_rms": 0.008582917424166885,
+            "direct_write_rms": 0.14724725339377778,
+            "projected_rms": 0.14770686824609322
+          },
+          "5": {
+            "pre_normalization_rms": 0.13682885134726316,
+            "median_denominator": 0.14609839244170883,
+            "mean_write_rms": 0.00735753333718824,
+            "direct_write_rms": 0.23747299813618555,
+            "projected_rms": 0.23824553316330066
+          }
+        },
+        "head_axis_diagnostic": {
+          "0.25": {
+            "isolated_head_axis": {
+              "n": 180,
+              "greedy": 180,
+              "forced": 180
+            },
+            "injected_head_axis": {
+              "n": 180,
+              "greedy": 91,
+              "forced": 173
+            }
+          },
+          "0.5": {
+            "isolated_head_axis": {
+              "n": 180,
+              "greedy": 180,
+              "forced": 180
+            },
+            "injected_head_axis": {
+              "n": 180,
+              "greedy": 180,
+              "forced": 180
+            }
+          },
+          "1.0": {
+            "isolated_head_axis": {
+              "n": 180,
+              "greedy": 180,
+              "forced": 180
+            },
+            "injected_head_axis": {
+              "n": 180,
+              "greedy": 180,
+              "forced": 180
+            }
+          },
+          "2.0": {
+            "isolated_head_axis": {
+              "n": 180,
+              "greedy": 180,
+              "forced": 180
+            },
+            "injected_head_axis": {
+              "n": 180,
+              "greedy": 180,
+              "forced": 180
+            }
+          },
+          "4.0": {
+            "isolated_head_axis": {
+              "n": 180,
+              "greedy": 180,
+              "forced": 180
+            },
+            "injected_head_axis": {
+              "n": 180,
+              "greedy": 180,
+              "forced": 180
+            }
+          },
+          "16.0": {
+            "isolated_head_axis": {
+              "n": 180,
+              "greedy": 180,
+              "forced": 180
+            },
+            "injected_head_axis": {
+              "n": 180,
+              "greedy": 180,
+              "forced": 180
+            }
+          }
+        }
+      }
+    },
+    "joint": {
+      "development": {
+        "checkpoint": {
+          "n": 40,
+          "greedy": 0,
+          "forced": 4
+        },
+        "activation_probe": {
+          "4": {
+            "pre_normalization_rms": 16.505980775241458,
+            "median_denominator": 4.040707948350608,
+            "mean_write_rms": 0.055417564308408516,
+            "direct_write_rms": 2.541370400482708,
+            "projected_rms": 2.492983497285098
+          },
+          "5": {
+            "pre_normalization_rms": 578.4062938293696,
+            "median_denominator": 138.54525034729573,
+            "mean_write_rms": 52.937215270149956,
+            "direct_write_rms": 14144.506772341303,
+            "projected_rms": 14095.558570956206
+          }
+        },
+        "head_axis_diagnostic": {
+          "0.25": {
+            "isolated_head_axis": {
+              "n": 40,
+              "greedy": 40,
+              "forced": 40
+            },
+            "injected_head_axis": {
+              "n": 40,
+              "greedy": 0,
+              "forced": 4
+            }
+          },
+          "0.5": {
+            "isolated_head_axis": {
+              "n": 40,
+              "greedy": 40,
+              "forced": 40
+            },
+            "injected_head_axis": {
+              "n": 40,
+              "greedy": 0,
+              "forced": 4
+            }
+          },
+          "1.0": {
+            "isolated_head_axis": {
+              "n": 40,
+              "greedy": 40,
+              "forced": 40
+            },
+            "injected_head_axis": {
+              "n": 40,
+              "greedy": 0,
+              "forced": 4
+            }
+          },
+          "2.0": {
+            "isolated_head_axis": {
+              "n": 40,
+              "greedy": 40,
+              "forced": 40
+            },
+            "injected_head_axis": {
+              "n": 40,
+              "greedy": 0,
+              "forced": 4
+            }
+          },
+          "4.0": {
+            "isolated_head_axis": {
+              "n": 40,
+              "greedy": 40,
+              "forced": 40
+            },
+            "injected_head_axis": {
+              "n": 40,
+              "greedy": 0,
+              "forced": 4
+            }
+          },
+          "16.0": {
+            "isolated_head_axis": {
+              "n": 40,
+              "greedy": 40,
+              "forced": 40
+            },
+            "injected_head_axis": {
+              "n": 40,
+              "greedy": 0,
+              "forced": 4
+            }
+          }
+        },
+        "direct_only": {
+          "n": 40,
+          "greedy": 0,
+          "forced": 4
+        },
+        "ideal_feature_rowspace_patch": {
+          "n": 40,
+          "greedy": 32,
+          "forced": 32
+        },
+        "ideal_gate_absolute_residual": 3.7386418736292934e-11
+      },
+      "writer_pool": {
+        "checkpoint": {
+          "n": 180,
+          "greedy": 0,
+          "forced": 18
+        },
+        "activation_probe": {
+          "4": {
+            "pre_normalization_rms": 15.954476610055023,
+            "median_denominator": 3.9666792112984472,
+            "mean_write_rms": 0.054786124827148786,
+            "direct_write_rms": 2.5410754836481697,
+            "projected_rms": 2.4937800364510436
+          },
+          "5": {
+            "pre_normalization_rms": 578.3937384370372,
+            "median_denominator": 138.79090215587277,
+            "mean_write_rms": 53.049331444407194,
+            "direct_write_rms": 14145.111786945457,
+            "projected_rms": 14096.06016679094
+          }
+        },
+        "head_axis_diagnostic": {
+          "0.25": {
+            "isolated_head_axis": {
+              "n": 180,
+              "greedy": 180,
+              "forced": 180
+            },
+            "injected_head_axis": {
+              "n": 180,
+              "greedy": 0,
+              "forced": 18
+            }
+          },
+          "0.5": {
+            "isolated_head_axis": {
+              "n": 180,
+              "greedy": 180,
+              "forced": 180
+            },
+            "injected_head_axis": {
+              "n": 180,
+              "greedy": 0,
+              "forced": 18
+            }
+          },
+          "1.0": {
+            "isolated_head_axis": {
+              "n": 180,
+              "greedy": 180,
+              "forced": 180
+            },
+            "injected_head_axis": {
+              "n": 180,
+              "greedy": 0,
+              "forced": 18
+            }
+          },
+          "2.0": {
+            "isolated_head_axis": {
+              "n": 180,
+              "greedy": 180,
+              "forced": 180
+            },
+            "injected_head_axis": {
+              "n": 180,
+              "greedy": 0,
+              "forced": 18
+            }
+          },
+          "4.0": {
+            "isolated_head_axis": {
+              "n": 180,
+              "greedy": 180,
+              "forced": 180
+            },
+            "injected_head_axis": {
+              "n": 180,
+              "greedy": 0,
+              "forced": 18
+            }
+          },
+          "16.0": {
+            "isolated_head_axis": {
+              "n": 180,
+              "greedy": 180,
+              "forced": 180
+            },
+            "injected_head_axis": {
+              "n": 180,
+              "greedy": 0,
+              "forced": 18
+            }
+          }
+        },
+        "direct_only": {
+          "n": 180,
+          "greedy": 0,
+          "forced": 18
+        },
+        "ideal_feature_rowspace_patch": {
+          "n": 180,
+          "greedy": 142,
+          "forced": 142
+        },
+        "ideal_gate_absolute_residual": 5.077702513139843e-11
+      }
+    },
+    "centered_joint": {
+      "development": {
+        "checkpoint": {
+          "n": 40,
+          "greedy": 0,
+          "forced": 4
+        },
+        "activation_probe": {
+          "4": {
+            "pre_normalization_rms": 0.014781553184016197,
+            "median_denominator": 0.08545017350741514,
+            "mean_write_rms": 6.582029512553858e-08,
+            "direct_write_rms": 34.272222011017256,
+            "projected_rms": 34.272222007509
+          },
+          "5": {
+            "pre_normalization_rms": 0.007295367690780392,
+            "median_denominator": 0.10591840356380153,
+            "mean_write_rms": 0.0030009979914346735,
+            "direct_write_rms": 1632265.8742114685,
+            "projected_rms": 1632265.8741610022
+          }
+        },
+        "head_axis_diagnostic": {
+          "0.25": {
+            "isolated_head_axis": {
+              "n": 40,
+              "greedy": 40,
+              "forced": 40
+            },
+            "injected_head_axis": {
+              "n": 40,
+              "greedy": 0,
+              "forced": 4
+            }
+          },
+          "0.5": {
+            "isolated_head_axis": {
+              "n": 40,
+              "greedy": 40,
+              "forced": 40
+            },
+            "injected_head_axis": {
+              "n": 40,
+              "greedy": 0,
+              "forced": 4
+            }
+          },
+          "1.0": {
+            "isolated_head_axis": {
+              "n": 40,
+              "greedy": 40,
+              "forced": 40
+            },
+            "injected_head_axis": {
+              "n": 40,
+              "greedy": 0,
+              "forced": 4
+            }
+          },
+          "2.0": {
+            "isolated_head_axis": {
+              "n": 40,
+              "greedy": 40,
+              "forced": 40
+            },
+            "injected_head_axis": {
+              "n": 40,
+              "greedy": 0,
+              "forced": 4
+            }
+          },
+          "4.0": {
+            "isolated_head_axis": {
+              "n": 40,
+              "greedy": 40,
+              "forced": 40
+            },
+            "injected_head_axis": {
+              "n": 40,
+              "greedy": 0,
+              "forced": 4
+            }
+          },
+          "16.0": {
+            "isolated_head_axis": {
+              "n": 40,
+              "greedy": 40,
+              "forced": 40
+            },
+            "injected_head_axis": {
+              "n": 40,
+              "greedy": 0,
+              "forced": 4
+            }
+          }
+        },
+        "direct_only": {
+          "n": 40,
+          "greedy": 0,
+          "forced": 4
+        },
+        "ideal_feature_rowspace_patch": {
+          "n": 40,
+          "greedy": 32,
+          "forced": 32
+        },
+        "ideal_gate_absolute_residual": 5.78211962171698e-11
+      },
+      "writer_pool": {
+        "checkpoint": {
+          "n": 180,
+          "greedy": 0,
+          "forced": 18
+        },
+        "activation_probe": {
+          "4": {
+            "pre_normalization_rms": 0.01428766683837452,
+            "median_denominator": 0.0842553166587993,
+            "mean_write_rms": 6.652608339870008e-08,
+            "direct_write_rms": 33.1333721270581,
+            "projected_rms": 33.13337212337654
+          },
+          "5": {
+            "pre_normalization_rms": 0.007735353596900184,
+            "median_denominator": 0.10562216477482458,
+            "mean_write_rms": 0.0030087522283803406,
+            "direct_write_rms": 1740634.3962004124,
+            "projected_rms": 1740634.3961523015
+          }
+        },
+        "head_axis_diagnostic": {
+          "0.25": {
+            "isolated_head_axis": {
+              "n": 180,
+              "greedy": 180,
+              "forced": 180
+            },
+            "injected_head_axis": {
+              "n": 180,
+              "greedy": 0,
+              "forced": 18
+            }
+          },
+          "0.5": {
+            "isolated_head_axis": {
+              "n": 180,
+              "greedy": 180,
+              "forced": 180
+            },
+            "injected_head_axis": {
+              "n": 180,
+              "greedy": 0,
+              "forced": 18
+            }
+          },
+          "1.0": {
+            "isolated_head_axis": {
+              "n": 180,
+              "greedy": 180,
+              "forced": 180
+            },
+            "injected_head_axis": {
+              "n": 180,
+              "greedy": 0,
+              "forced": 18
+            }
+          },
+          "2.0": {
+            "isolated_head_axis": {
+              "n": 180,
+              "greedy": 180,
+              "forced": 180
+            },
+            "injected_head_axis": {
+              "n": 180,
+              "greedy": 0,
+              "forced": 18
+            }
+          },
+          "4.0": {
+            "isolated_head_axis": {
+              "n": 180,
+              "greedy": 180,
+              "forced": 180
+            },
+            "injected_head_axis": {
+              "n": 180,
+              "greedy": 0,
+              "forced": 18
+            }
+          },
+          "16.0": {
+            "isolated_head_axis": {
+              "n": 180,
+              "greedy": 180,
+              "forced": 180
+            },
+            "injected_head_axis": {
+              "n": 180,
+              "greedy": 0,
+              "forced": 18
+            }
+          }
+        },
+        "direct_only": {
+          "n": 180,
+          "greedy": 0,
+          "forced": 18
+        },
+        "ideal_feature_rowspace_patch": {
+          "n": 180,
+          "greedy": 142,
+          "forced": 142
+        },
+        "ideal_gate_absolute_residual": 5.703787054576952e-11
+      }
+    }
+  }
+}
