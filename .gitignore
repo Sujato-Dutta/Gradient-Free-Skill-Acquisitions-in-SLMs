@@ -1,0 +1,17 @@
+.venv/
+assets/
+__pycache__/
+results/*.log
+results/*.safetensors
+results/checkpoints/
+results/scope/*_checkpoint/
+results/interference/checkpoints/
+results/fixed_capacity/checkpoints/
+results/validation/frozen_joint/
+results/gate_round/checkpoints/
+results/replication/*/*_overlay.safetensors
+results/multimodal/*/*_overlay.safetensors
+acl_paper/
+tmp/
+acl_paper.zip
+
