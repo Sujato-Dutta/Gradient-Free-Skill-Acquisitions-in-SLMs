@@ -1,0 +1,58 @@
+{
+  "joint": {
+    "apparel": {
+      "greedy": {
+        "n": 256,
+        "correct": 196
+      },
+      "choice": {
+        "n": 256,
+        "correct": 201
+      }
+    },
+    "digit": {
+      "greedy": {
+        "n": 180,
+        "correct": 147
+      },
+      "choice": {
+        "n": 180,
+        "correct": 148
+      }
+    },
+    "dot": {
+      "greedy": {
+        "n": 240,
+        "correct": 234
+      },
+      "choice": {
+        "n": 240,
+        "correct": 240
+      }
+    }
+  },
+  "ewt": {
+    "ppl_ratio": 1.006371643291792,
+    "ci95": [
+      0.9935712860090572,
+      1.0193467572525685
+    ],
+    "nll_delta": 0.006351430187697336,
+    "native_ppl": 16561.79920980421,
+    "edited_ppl": 16667.325086639335,
+    "scored_tokens": 2905
+  },
+  "execution": {
+    "python": "3.12.16",
+    "platform": "Linux",
+    "torch": "2.15.0+cpu",
+    "transformers": "4.57.6",
+    "cpu_ids": [
+      40,
+      168
+    ],
+    "intra_op": 2,
+    "inter_op": 1,
+    "slurm_job": "46553"
+  }
+}

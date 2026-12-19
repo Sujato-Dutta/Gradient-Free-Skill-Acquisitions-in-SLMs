@@ -1,0 +1,50 @@
+{
+  "source": "UD_English-GUM r2.17 test split",
+  "source_sha256": "b878a09cd66bac2a714cd15bc3d5eb81bfcb6f2f35c414168b161b029d31435b",
+  "cpu_ids": [
+    0,
+    1
+  ],
+  "code_sha256": "30a2dbd49e5f82a8dc72f8c6ac4c38f3c1df8dba02891baf1e074d3fa3f48057",
+  "models": [
+    "pythia",
+    "gptbert",
+    "tinystories",
+    "babyllama"
+  ],
+  "document_ids": [
+    "GUM_academic_discrimination",
+    "GUM_academic_eegimaa",
+    "GUM_bio_dvorak",
+    "GUM_bio_jespersen",
+    "GUM_conversation_lambada",
+    "GUM_conversation_retirement",
+    "GUM_court_insanity",
+    "GUM_court_mitigation",
+    "GUM_essay_fear",
+    "GUM_essay_system",
+    "GUM_fiction_falling",
+    "GUM_fiction_teeth",
+    "GUM_interview_hill",
+    "GUM_interview_libertarian",
+    "GUM_letter_attorney",
+    "GUM_letter_mandela",
+    "GUM_news_nasa",
+    "GUM_news_sensitive",
+    "GUM_podcast_bezos",
+    "GUM_podcast_multitasking",
+    "GUM_speech_austria",
+    "GUM_speech_newzealand",
+    "GUM_textbook_chemistry",
+    "GUM_textbook_union",
+    "GUM_vlog_london",
+    "GUM_vlog_studying",
+    "GUM_voyage_oakland",
+    "GUM_voyage_vavau",
+    "GUM_whow_cactus",
+    "GUM_whow_mice"
+  ],
+  "sentence_count": 300,
+  "data_sha256": "e8eb3818c6bd9122b3c95ea7b0d77ca53c65b5cbe07802d74cde96331d27bc73",
+  "criterion": "same +5% PPL retention margin, independent document bootstrap; no model selection or weight refit"
+}

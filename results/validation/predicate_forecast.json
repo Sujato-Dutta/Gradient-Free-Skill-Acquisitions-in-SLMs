@@ -1,0 +1,16 @@
+{
+  "source_sha256": "865367eaf10c2217fea51f640ca631b3d07a2812305d1b474fb3b92779a2099e",
+  "cpu_ids": [
+    0,
+    1
+  ],
+  "input": "raw pixels and typed even/odd bit",
+  "early_write_scale": 0.25,
+  "early_read_inverse_scale": 4,
+  "vote_gain": 18,
+  "emission_multiplier": 4,
+  "holdout_seed": 670101,
+  "images": 250,
+  "marker_calibration": "unlabelled train-image lower 10% quantile before the final gate",
+  "hypothesis": "accounting for modal LayerNorm drift recovers the effect of the image and query in the final decision"
+}

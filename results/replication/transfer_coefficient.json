@@ -1,0 +1,10 @@
+{
+  "coefficient": 14.24625819722206,
+  "width_only": {
+    "0.08": 0.03979474075103132,
+    "0.24": 0.17043762082869673,
+    "0.48": 0.4648813163788544,
+    "0.72": 1.0073041234998195
+  },
+  "fit_source": "pre-edit virtual host-only interventions on Pythia, 40 training-split probe sentences"
+}

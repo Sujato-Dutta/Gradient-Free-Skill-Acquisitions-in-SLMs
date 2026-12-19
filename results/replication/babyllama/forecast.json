@@ -1,0 +1,229 @@
+{
+  "model": {
+    "repo": "babylm/babyllama-10m-2024",
+    "revision": "073b4258651a7a6268fc48e708cdbad6a20bddab",
+    "folder": "assets/replication/babyllama",
+    "model_type": "llama",
+    "checkpoint_sha256": "2360365ace2e8e88558b792dbbaf4c7347dc6e8680461260aaa7e88df7fd054d",
+    "config_sha256": "763dc7e553e96dec8a6aa1c55cd20ae6a2d451c65d44081f20b707600ad648b7",
+    "tokenizer_sha256": "925a0e5fbbb3a66c7481a9777c6acd06320f5367b2cf4a28b6be4f419dc2669c",
+    "parameters": 58343936,
+    "stored_tensor_scalars": 58343936,
+    "other_serialized_tensors": {},
+    "tied_parameters": [],
+    "width": 512,
+    "layers": 16,
+    "config": {
+      "vocab_size": 16000,
+      "max_position_embeddings": 256,
+      "hidden_size": 512,
+      "intermediate_size": 1024,
+      "num_hidden_layers": 16,
+      "num_attention_heads": 8,
+      "num_key_value_heads": 8,
+      "hidden_act": "silu",
+      "initializer_range": 0.02,
+      "rms_norm_eps": 1e-06,
+      "pretraining_tp": 1,
+      "use_cache": true,
+      "rope_theta": 10000.0,
+      "rope_scaling": null,
+      "attention_bias": false,
+      "attention_dropout": 0.0,
+      "mlp_bias": false,
+      "head_dim": 64,
+      "return_dict": true,
+      "output_hidden_states": false,
+      "torchscript": false,
+      "dtype": "float32",
+      "pruned_heads": {},
+      "tie_word_embeddings": false,
+      "chunk_size_feed_forward": 0,
+      "is_encoder_decoder": false,
+      "is_decoder": false,
+      "cross_attention_hidden_size": null,
+      "add_cross_attention": false,
+      "tie_encoder_decoder": false,
+      "architectures": [
+        "LlamaForCausalLM"
+      ],
+      "finetuning_task": null,
+      "id2label": {
+        "0": "LABEL_0",
+        "1": "LABEL_1"
+      },
+      "label2id": {
+        "LABEL_0": 0,
+        "LABEL_1": 1
+      },
+      "task_specific_params": null,
+      "problem_type": null,
+      "tokenizer_class": null,
+      "prefix": null,
+      "bos_token_id": 1,
+      "pad_token_id": 0,
+      "eos_token_id": 2,
+      "sep_token_id": null,
+      "decoder_start_token_id": null,
+      "max_length": 20,
+      "min_length": 0,
+      "do_sample": false,
+      "early_stopping": false,
+      "num_beams": 1,
+      "temperature": 1.0,
+      "top_k": 50,
+      "top_p": 1.0,
+      "typical_p": 1.0,
+      "repetition_penalty": 1.0,
+      "length_penalty": 1.0,
+      "no_repeat_ngram_size": 0,
+      "encoder_no_repeat_ngram_size": 0,
+      "bad_words_ids": null,
+      "num_return_sequences": 1,
+      "output_scores": false,
+      "return_dict_in_generate": false,
+      "forced_bos_token_id": null,
+      "forced_eos_token_id": null,
+      "remove_invalid_values": false,
+      "exponential_decay_length_penalty": null,
+      "suppress_tokens": null,
+      "begin_suppress_tokens": null,
+      "num_beam_groups": 1,
+      "diversity_penalty": 0.0,
+      "_name_or_path": "assets\\replication\\babyllama",
+      "transformers_version": "4.57.6",
+      "model_type": "llama",
+      "tf_legacy_loss": false,
+      "use_bfloat16": false,
+      "output_attentions": false
+    }
+  },
+  "protocol_sha256": "208aa998a6ed61a5de6cf17770a88ecbd112a02e18243551ed54d1ec7fd01c80",
+  "curve": {
+    "0.08": {
+      "counts": {
+        "3": 82,
+        "4": 82,
+        "5": 82
+      },
+      "energy": 0.004724354116213064,
+      "layer_energy": {
+        "3": {
+          "mse": 0.014190868718483756,
+          "relative_mse": 0.002145587494537278,
+          "count": 82
+        },
+        "4": {
+          "mse": 0.01396962296190296,
+          "relative_mse": 0.0016438874282949337,
+          "count": 82
+        },
+        "5": {
+          "mse": 0.01093394721667796,
+          "relative_mse": 0.0009348791933808527,
+          "count": 82
+        }
+      },
+      "predicted_ppl_ratio": 1.0696209876287264,
+      "width_only_ppl_ratio": 1.0405971600784454
+    },
+    "0.24": {
+      "counts": {
+        "3": 246,
+        "4": 246,
+        "5": 246
+      },
+      "energy": 0.0174620996807332,
+      "layer_energy": {
+        "3": {
+          "mse": 0.04960229211108034,
+          "relative_mse": 0.007499615405172341,
+          "count": 246
+        },
+        "4": {
+          "mse": 0.05160253160986495,
+          "relative_mse": 0.006072372404966716,
+          "count": 246
+        },
+        "5": {
+          "mse": 0.045497084715544665,
+          "relative_mse": 0.0038901118705941427,
+          "count": 246
+        }
+      },
+      "predicted_ppl_ratio": 1.2824464986204571,
+      "width_only_ppl_ratio": 1.1858236789282623
+    },
+    "0.48": {
+      "counts": {
+        "3": 492,
+        "4": 492,
+        "5": 492
+      },
+      "energy": 0.03753168504278175,
+      "layer_energy": {
+        "3": {
+          "mse": 0.10217985496322797,
+          "relative_mse": 0.015449076681061661,
+          "count": 492
+        },
+        "4": {
+          "mse": 0.1109045922546712,
+          "relative_mse": 0.01305079352856024,
+          "count": 492
+        },
+        "5": {
+          "mse": 0.10563224356234929,
+          "relative_mse": 0.009031814833159851,
+          "count": 492
+        }
+      },
+      "predicted_ppl_ratio": 1.7069123168780358,
+      "width_only_ppl_ratio": 1.5918252540902036
+    },
+    "0.72": {
+      "counts": {
+        "3": 737,
+        "4": 737,
+        "5": 737
+      },
+      "energy": 0.06282607273795886,
+      "layer_energy": {
+        "3": {
+          "mse": 0.1638079472384468,
+          "relative_mse": 0.024766932178214556,
+          "count": 737
+        },
+        "4": {
+          "mse": 0.18790859469506352,
+          "relative_mse": 0.022112305917646912,
+          "count": 737
+        },
+        "5": {
+          "mse": 0.18650735783222486,
+          "relative_mse": 0.01594683464209739,
+          "count": 737
+        }
+      },
+      "predicted_ppl_ratio": 2.447425005636907,
+      "width_only_ppl_ratio": 2.7382091819729912
+    }
+  },
+  "pretrained_properties": {
+    "3": {
+      "activation_effective_rank": 308.61074189633945,
+      "residual_rms": 2.630235041098017,
+      "intermediate_size": 1024
+    },
+    "4": {
+      "activation_effective_rank": 271.9388434752618,
+      "residual_rms": 2.981535594471709,
+      "intermediate_size": 1024
+    },
+    "5": {
+      "activation_effective_rank": 218.63830809025913,
+      "residual_rms": 3.506233858618859,
+      "intermediate_size": 1024
+    }
+  }
+}

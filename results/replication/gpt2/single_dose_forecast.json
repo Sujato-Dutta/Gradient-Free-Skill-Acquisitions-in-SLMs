@@ -1,0 +1,18 @@
+{
+  "cpu_ids": [
+    0,
+    1
+  ],
+  "model": "gpt2",
+  "code_sha256": "4ac2e07560c654f1ad3ac7ae0c90b755bb354383bb0241b13fa47cd1d60b63bb",
+  "anchor": 0.24,
+  "probe_delta_nll": 0.01740910611860738,
+  "coefficient": 2.5727401472352533,
+  "selection_conditional_on": "Pythia and BabyLlama observations only; this host has no capacity outcomes",
+  "predict_ppl_ratio": {
+    "0.08": 1.0045692872890672,
+    "0.24": 1.0175615278304213,
+    "0.48": 1.0643591754121853,
+    "0.72": 1.0727749791446668
+  }
+}

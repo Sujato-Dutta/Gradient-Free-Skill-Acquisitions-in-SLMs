@@ -1,0 +1,31 @@
+{
+  "prior_panel": "gate_round MNIST audit, seed 67719",
+  "prior_panel_n": 100,
+  "overlap": [
+    [
+      43,
+      3165
+    ],
+    [
+      49,
+      9898
+    ],
+    [
+      68,
+      7257
+    ],
+    [
+      83,
+      5586
+    ],
+    [
+      101,
+      5896
+    ],
+    [
+      137,
+      9152
+    ]
+  ],
+  "nonoverlap_n": 234
+}

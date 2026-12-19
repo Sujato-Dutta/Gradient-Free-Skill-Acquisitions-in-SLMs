@@ -1,0 +1,12 @@
+{
+  "ppl_ratio": 1.0060180220846238,
+  "ci95": [
+    0.9981084400606389,
+    1.0132785464346348
+  ],
+  "tokens": 6951,
+  "documents": 30,
+  "sentences": 300,
+  "protocol_sha256": "24ec235fb7a0d72ff0c68a3a70601b90ac787c5d932bcb964ac6d34aa09ecccb",
+  "overlay_sha256": "b37dd1cbf26efb6621aaa5b0678d4709312ee2d371f7c97a1ac7dd65e5d7a4ec"
+}

@@ -1,0 +1,158 @@
+{
+  "seed": 27501,
+  "slots": {
+    "4": 80,
+    "5": 16
+  },
+  "bank_sources": {
+    "digit_reference_ids": [
+      965,
+      1607,
+      3435,
+      1196,
+      2290,
+      3178,
+      930,
+      3402,
+      1121,
+      1835
+    ],
+    "garment_reference_ids": [
+      [
+        [
+          45233,
+          427,
+          33772,
+          443,
+          17923,
+          2443,
+          57447,
+          12186
+        ]
+      ],
+      [
+        [
+          27505,
+          48478,
+          47297,
+          7627,
+          13865,
+          12779,
+          27145,
+          18265
+        ]
+      ],
+      [
+        [
+          43801,
+          10407,
+          48084,
+          32236,
+          22982,
+          40842,
+          41563,
+          34483
+        ]
+      ],
+      [
+        [
+          16185,
+          12689,
+          2235,
+          33489,
+          587,
+          22950,
+          17152,
+          38803
+        ]
+      ]
+    ]
+  },
+  "primary": {
+    "apparel": {
+      "greedy": {
+        "n": 256,
+        "correct": 178
+      },
+      "choice": {
+        "n": 256,
+        "correct": 209
+      }
+    },
+    "digit": {
+      "greedy": {
+        "n": 180,
+        "correct": 105
+      },
+      "choice": {
+        "n": 180,
+        "correct": 106
+      }
+    },
+    "dot": {
+      "greedy": {
+        "n": 240,
+        "correct": 230
+      },
+      "choice": {
+        "n": 240,
+        "correct": 239
+      }
+    }
+  },
+  "ewt": {
+    "ppl_ratio": 1.0011361070523837,
+    "ci95": [
+      0.9993200837121642,
+      1.002937991587305
+    ],
+    "nll_delta": 0.001135462171156304,
+    "native_ppl": 228.7415247171264,
+    "edited_ppl": 229.00139957653047,
+    "scored_tokens": 3297
+  },
+  "gate_calibration": {
+    "4": {
+      "visual": {
+        "slope": 1.25,
+        "separation_fraction": 1.0,
+        "positive_calibration_fraction": 0.0
+      },
+      "dot": {
+        "slope": 1.25,
+        "separation_fraction": 1.0,
+        "positive_calibration_fraction": 0.0
+      }
+    },
+    "5": {
+      "digit": {
+        "slope": 1.25,
+        "separation_fraction": 1.0,
+        "positive_calibration_fraction": 0.0
+      },
+      "apparel": {
+        "slope": 1.25,
+        "separation_fraction": 1.0,
+        "positive_calibration_fraction": 0.0
+      },
+      "dot": {
+        "slope": 1.25,
+        "separation_fraction": 1.0,
+        "positive_calibration_fraction": 0.0
+      }
+    }
+  },
+  "execution": {
+    "python": "3.12.16",
+    "platform": "Linux",
+    "torch": "2.15.0+cpu",
+    "transformers": "4.57.6",
+    "cpu_ids": [
+      51,
+      179
+    ],
+    "intra_op": 2,
+    "inter_op": 1,
+    "slurm_job": "46599"
+  }
+}

@@ -1,0 +1,25 @@
+{
+  "code": "a00b051959b3a58b4fa18d8b276ae362807e0f8b6234915b6b3df896ab07742c",
+  "core_ids": [
+    0
+  ],
+  "source_sha256": "116a02532db461f91386a5b20f942ff2c8d4de7341e21b55caafc3d7b25f49a1",
+  "screen_sha256": "84e97647a81239fae51fc86153ffd9a45da4aab00753710474439adc402f077d",
+  "holdout_sha256": "bb0f1d02feddcf54a4082c9bc695a78974572ffc2b6fe940cf495ad09fb54d4b",
+  "candidates": [
+    0.5,
+    0.85
+  ],
+  "controls": [
+    "zip",
+    "singleton"
+  ],
+  "n_screen_text": 140,
+  "n_holdout_text": 220,
+  "compensation": "matched native centered surviving-neuron ridge",
+  "gate": "from earlier installed checkpoints and reports, held fixed for every arm per capability",
+  "acceptance": "Best candidate on screen risk among two proposals with at most 3pp below best control screen task accuracy; otherwise lowest risk and flag.",
+  "primary": "Upper Bonferroni paired confidence bound on host PPL ratio versus each control < 1 and lower paired retention bound >= 0.95.",
+  "visual_holdout": "320 new affine OptDigits inputs from reused sources and 100 MNIST images disjoint from past test samples.",
+  "scope_holdout": "384 new carrier/depth examples; dot holdout 420 fresh uniform operand pairs."
+}

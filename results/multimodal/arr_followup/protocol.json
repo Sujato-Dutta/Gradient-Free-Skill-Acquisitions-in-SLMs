@@ -1,0 +1,98 @@
+{
+  "models": [
+    "pythia",
+    "gptbert",
+    "tinystories",
+    "babyllama"
+  ],
+  "cpu_ids": [
+    0,
+    1
+  ],
+  "training_attribution": "No gradient update to analytical edits.",
+  "base_study_sha256": "f5e302b49bc253ddf63550a44dbb877b4ec702a250ba122bb7e2be182c5fceae",
+  "bank_seeds": [
+    27501,
+    27503,
+    27509,
+    27511,
+    27527
+  ],
+  "budget_digits_and_garments": [
+    [
+      10,
+      4
+    ],
+    [
+      20,
+      8
+    ],
+    [
+      30,
+      16
+    ],
+    [
+      40,
+      32
+    ]
+  ],
+  "slot_fixed": {
+    "penultimate": 80,
+    "last_boolean": 2
+  },
+  "accuracy_cohorts": {
+    "apparel": "clean",
+    "digit": "optdigits_writer_pool",
+    "dot": "uniform"
+  },
+  "margin_edges": [
+    0.0,
+    0.025,
+    0.075,
+    0.15,
+    0.3,
+    "infinity"
+  ],
+  "text_margin": 1.05,
+  "mixed_prompt_pairs": {
+    "apparel": [
+      "Identify the garment:",
+      " What garment is shown?"
+    ],
+    "digit": [
+      "Identify the digit:",
+      " What digit is shown?"
+    ]
+  },
+  "mixed_examples_per_class": 12,
+  "mixed_shuffle": "roll by 12 examples across class blocks",
+  "language": {
+    "kl_positions_per_sentence": 2,
+    "sample_seed": 27531,
+    "blimp_per_phenomenon": 96,
+    "piqa_pairs": 192,
+    "extra_public_choice_items": 96
+  },
+  "gradient": {
+    "steps": [
+      48,
+      96
+    ],
+    "learning_rates": [
+      0.001,
+      0.003
+    ],
+    "kl_weight": 2.0,
+    "seed": 27533,
+    "modality_batch": 18,
+    "text_sentences": 2,
+    "evaluation_constraint": "paired 95% EWT PPL upper bound at most 1.05",
+    "calibration_constraint": "same 76 text sentences, apply the same bound for checkpoint selection",
+    "initializations": [
+      "random_slots",
+      "analytic_slots"
+    ],
+    "task_examples": "same frozen modality prototypes and 24 protected dot operands with derived labels",
+    "selection": "highest calibration task macro accuracy among eligible snapshots, otherwise lowest calibration PPL upper bound"
+  }
+}

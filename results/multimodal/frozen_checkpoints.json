@@ -1,0 +1,140 @@
+{
+  "files": {
+    "pythia/layout": {
+      "path": "results/multimodal/pythia/layout.json",
+      "sha256": "4998fc13bc4d20d812d169c4369f43c0c77c77dea28fca680b3f957282d9d2f1",
+      "bytes": 479090
+    },
+    "pythia/digit": {
+      "path": "results/multimodal/pythia/digit_overlay.safetensors",
+      "sha256": "1e10dd058d035a51244e692e01b8ffbdc0456914b590ee7ea2e7faa2015a387b",
+      "bytes": 1054448
+    },
+    "pythia/apparel": {
+      "path": "results/multimodal/pythia/apparel_overlay.safetensors",
+      "sha256": "bef82f25d3236c7ce2c0455109c200ea67c07c5e37b92453cbb5f4e771c15a8e",
+      "bytes": 1054448
+    },
+    "pythia/dot": {
+      "path": "results/multimodal/pythia/dot_overlay.safetensors",
+      "sha256": "527c7eb8c68559e9c134b89b46d4d8154307f54fed7581ec41dfefb791ede605",
+      "bytes": 1054448
+    },
+    "pythia/joint": {
+      "path": "results/multimodal/pythia/joint_overlay.safetensors",
+      "sha256": "210b7b00166832daf35eb73595c62a52713f047aa64d879cb06ad397cd18dde3",
+      "bytes": 1054448
+    },
+    "gptbert/layout": {
+      "path": "results/multimodal/gptbert/layout.json",
+      "sha256": "febe7cf34157c4f5dace24bcde1538d0f36b0d9a8f96e7978caa4e836dc6d27b",
+      "bytes": 1718677
+    },
+    "gptbert/digit": {
+      "path": "results/multimodal/gptbert/digit_overlay.safetensors",
+      "sha256": "af54cd34aace880aa40c460edd8ed959d3fc8a0e15b6777e9e554d6e39a995db",
+      "bytes": 11796856
+    },
+    "gptbert/apparel": {
+      "path": "results/multimodal/gptbert/apparel_overlay.safetensors",
+      "sha256": "a7c54a44e02f39013ce9a4283da96e1228a9549399ed97f62315bfed435b64e2",
+      "bytes": 11796856
+    },
+    "gptbert/dot": {
+      "path": "results/multimodal/gptbert/dot_overlay.safetensors",
+      "sha256": "6f24baa22c601128888ee7fb8d31bac24228b3fb7680e7cb84d6a48ce7724bfe",
+      "bytes": 11796856
+    },
+    "gptbert/joint": {
+      "path": "results/multimodal/gptbert/joint_overlay.safetensors",
+      "sha256": "8db9e485052e44959590b48f7d10049deec5ebea4b83f3fa8ab21d7b2f1b6330",
+      "bytes": 11796856
+    },
+    "tinystories/layout": {
+      "path": "results/multimodal/tinystories/layout.json",
+      "sha256": "16cdcabf397d0d5a7a2e9a86b729218be1ac0b37db794cf6427af31b0045bd76",
+      "bytes": 3152196
+    },
+    "tinystories/digit": {
+      "path": "results/multimodal/tinystories/digit_overlay.safetensors",
+      "sha256": "c7cb8ae8a055a049e8ed329ac9a9e2b72e53d9ebe3dc3193b8a7d34b8fc61bcf",
+      "bytes": 37780176
+    },
+    "tinystories/apparel": {
+      "path": "results/multimodal/tinystories/apparel_overlay.safetensors",
+      "sha256": "0225bb33d74ef198bc4ac8087fa67603c09ddad3347ae041c1674ed1bd191ee6",
+      "bytes": 37780176
+    },
+    "tinystories/dot": {
+      "path": "results/multimodal/tinystories/dot_overlay.safetensors",
+      "sha256": "ac966fd2bcbc3e51995fc264b2f875ff741a27ffd6a53f0a1f54a7603b7bd949",
+      "bytes": 37780176
+    },
+    "tinystories/joint": {
+      "path": "results/multimodal/tinystories/joint_overlay.safetensors",
+      "sha256": "b37dd1cbf26efb6621aaa5b0678d4709312ee2d371f7c97a1ac7dd65e5d7a4ec",
+      "bytes": 37780176
+    },
+    "babyllama/layout": {
+      "path": "results/multimodal/babyllama/layout.json",
+      "sha256": "65ff744a548ec4a9e8f6d09d0b72666485fcf380108004bd9b8438d3673f619d",
+      "bytes": 2202756
+    },
+    "babyllama/digit": {
+      "path": "results/multimodal/babyllama/digit_overlay.safetensors",
+      "sha256": "43e1af149f4c4604095396afb4c5ca725bb35434022215c6d475324191ded263",
+      "bytes": 12583496
+    },
+    "babyllama/apparel": {
+      "path": "results/multimodal/babyllama/apparel_overlay.safetensors",
+      "sha256": "1c22dce8bd280dfb1fdf1b47d26a3157ba30067cd80df799a19365642226aa18",
+      "bytes": 12583496
+    },
+    "babyllama/dot": {
+      "path": "results/multimodal/babyllama/dot_overlay.safetensors",
+      "sha256": "18606abf2b8ba02e620167c23df6c76015fbe06af3ab2d803367dd9a9bb4ef26",
+      "bytes": 12583496
+    },
+    "babyllama/joint": {
+      "path": "results/multimodal/babyllama/joint_overlay.safetensors",
+      "sha256": "182241bd6364fde2c2608b5d2fe13467f0165cae461d869af42b52cbf317419c",
+      "bytes": 12583496
+    },
+    "gptbert/centered_joint": {
+      "path": "results/multimodal/gptbert/centered_joint_overlay.safetensors",
+      "sha256": "95bbd478ef2c6109a4682f4c6cbc9296a8e765a462fb869a1a72e5710ef8f6a8",
+      "bytes": 11796856
+    }
+  },
+  "sources": {
+    "pythia": {
+      "repo": "EleutherAI/pythia-14m",
+      "sha256": "116a02532db461f91386a5b20f942ff2c8d4de7341e21b55caafc3d7b25f49a1",
+      "parameters": 14067712
+    },
+    "gptbert": {
+      "repo": "BabyLM-community/babylm-baseline-10m-gpt-bert-causal-focus",
+      "sha256": "95123ad2d1c7e4273c7b078218921a24860af53b64bd35070feaa61380b1c7d5",
+      "parameters": 33046084
+    },
+    "tinystories": {
+      "repo": "roneneldan/TinyStories-33M",
+      "sha256": "41316d3bad3cf7766cbc36443a71c5ef05321a1c4fa14855df537998c6dad302",
+      "parameters": 68514048
+    },
+    "babyllama": {
+      "repo": "babylm/babyllama-10m-2024",
+      "sha256": "2360365ace2e8e88558b792dbbaf4c7347dc6e8680461260aaa7e88df7fd054d",
+      "parameters": 58343936
+    }
+  },
+  "visual_coexistence": [
+    "pythia",
+    "tinystories",
+    "babyllama"
+  ],
+  "confirmed_text_retention": [
+    "tinystories",
+    "babyllama"
+  ]
+}

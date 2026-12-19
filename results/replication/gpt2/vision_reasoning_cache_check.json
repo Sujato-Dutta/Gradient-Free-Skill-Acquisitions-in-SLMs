@@ -1,0 +1,8 @@
+{
+  "partition_max_logit_difference": {
+    "text": 0.0,
+    "pixels": 0.0
+  },
+  "frozen_protocol_sha256": "938aaac53cab63c5585cdcf8a3c77f16cc289779c0aced3e4a431cdfff4215ed",
+  "engine_sha256": "7d0ab9f11199b888066b3a412f347ce9f61ee86d11638ff747a1d6c628a7a15e"
+}

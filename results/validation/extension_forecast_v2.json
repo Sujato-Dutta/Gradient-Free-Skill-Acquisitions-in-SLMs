@@ -1,0 +1,55 @@
+{
+  "utc": "2026-12-07T04:35:17.639011+00:00",
+  "cpu_ids": [
+    0,
+    1
+  ],
+  "stage": "before any extension edits or held-out inference",
+  "config": {
+    "code_sha256": "c7e2ea0b02a1fa9111f65dfde62b8d59eb3d808af2c0206a93b4765c1e153038",
+    "data_sha256": "6d8ea3e30a7ef20b4894d092aa7af35a4188e9007e7f3c58adc47091e8aaa6db",
+    "installer_sha256": "edd771db17ee34ca7ca5ce385ef9bb4b6e9e99bb9b41b9a095f629c0750d774e",
+    "transport_amendment": "Canonical MNIST gzip replaces a truncated mirror copy; first attempt stopped before edits",
+    "canonical_mnist_train_sha256": {
+      "train-images-idx3-ubyte.gz": "440fcabf73cc546fa21475e81ea370265605f56be210a4024d2ca8f203523609",
+      "train-labels-idx1-ubyte.gz": "3552534a0a558bbed6aed32b30c495cca23d567ec52cac8be1a0730e8010255c"
+    },
+    "digit_transfer": {
+      "old_cover_per_digit": 4,
+      "mnist_cover_per_digit": 4,
+      "mnist_train_candidate_seed": 104707,
+      "candidates_per_digit": 32,
+      "prediction": "mixed bank improves fresh MNIST and USPS over the frozen joint bank, with fixed nominal slot count"
+    },
+    "predicate": {
+      "questions": [
+        "Is the digit even?",
+        "Is the digit odd?"
+      ],
+      "encoding": "the user selects signed even/odd query bits; natural prompt prefix is a separate control",
+      "prediction": "changing the query bit or negating the internal parity evidence changes stock greedy output"
+    },
+    "dot_product": {
+      "dimension": 3,
+      "voxel_steps": [
+        1.0,
+        0.5
+      ],
+      "hypothesis": "finer spline lowers classification error; outside ideal sign-margin band errors isolate numerical or host interference",
+      "forecasts": [
+        {
+          "step": 1.0,
+          "hidden_slots": 24,
+          "last_slots": 2,
+          "ideal_max_abs_error": 0.1875
+        },
+        {
+          "step": 0.5,
+          "hidden_slots": 48,
+          "last_slots": 2,
+          "ideal_max_abs_error": 0.046875
+        }
+      ]
+    }
+  }
+}

@@ -1,0 +1,208 @@
+{
+  "seed": 27501,
+  "slots": {
+    "4": 80,
+    "5": 30
+  },
+  "bank_sources": {
+    "digit_reference_ids": [
+      965,
+      2634,
+      1607,
+      3386,
+      3435,
+      1555,
+      1196,
+      3495,
+      2290,
+      3252,
+      3178,
+      1830,
+      930,
+      3083,
+      3402,
+      1171,
+      1121,
+      3610,
+      1835,
+      2967
+    ],
+    "garment_reference_ids": [
+      [
+        [
+          45233,
+          427,
+          33772,
+          443,
+          17923,
+          2443,
+          57447,
+          12186
+        ],
+        [
+          52401,
+          13257,
+          25424,
+          21788,
+          24899,
+          52331,
+          50500,
+          21409
+        ]
+      ],
+      [
+        [
+          27505,
+          48478,
+          47297,
+          7627,
+          13865,
+          12779,
+          27145,
+          18265
+        ],
+        [
+          5747,
+          52419,
+          6242,
+          37525,
+          25112,
+          19370,
+          39827,
+          43604
+        ]
+      ],
+      [
+        [
+          43801,
+          10407,
+          48084,
+          32236,
+          22982,
+          40842,
+          41563,
+          34483
+        ],
+        [
+          7671,
+          38896,
+          56936,
+          9517,
+          18769,
+          29290,
+          1782,
+          19163
+        ]
+      ],
+      [
+        [
+          16185,
+          12689,
+          2235,
+          33489,
+          587,
+          22950,
+          17152,
+          38803
+        ],
+        [
+          13591,
+          13485,
+          13970,
+          50315,
+          57383,
+          322,
+          55606,
+          18871
+        ]
+      ]
+    ]
+  },
+  "primary": {
+    "apparel": {
+      "greedy": {
+        "n": 256,
+        "correct": 171
+      },
+      "choice": {
+        "n": 256,
+        "correct": 184
+      }
+    },
+    "digit": {
+      "greedy": {
+        "n": 180,
+        "correct": 117
+      },
+      "choice": {
+        "n": 180,
+        "correct": 119
+      }
+    },
+    "dot": {
+      "greedy": {
+        "n": 240,
+        "correct": 234
+      },
+      "choice": {
+        "n": 240,
+        "correct": 240
+      }
+    }
+  },
+  "ewt": {
+    "ppl_ratio": 1.0008371230284492,
+    "ci95": [
+      0.9914267715899551,
+      1.0104057774789288
+    ],
+    "nll_delta": 0.0008367728363890524,
+    "native_ppl": 16561.79920980421,
+    "edited_ppl": 16575.663473315275,
+    "scored_tokens": 2905
+  },
+  "gate_calibration": {
+    "4": {
+      "visual": {
+        "slope": 1.25,
+        "separation_fraction": 1.0,
+        "positive_calibration_fraction": 0.0
+      },
+      "dot": {
+        "slope": 1.25,
+        "separation_fraction": 1.0,
+        "positive_calibration_fraction": 0.0
+      }
+    },
+    "5": {
+      "digit": {
+        "slope": 1.25,
+        "separation_fraction": 1.0,
+        "positive_calibration_fraction": 0.0
+      },
+      "apparel": {
+        "slope": 1.25,
+        "separation_fraction": 1.0,
+        "positive_calibration_fraction": 0.0
+      },
+      "dot": {
+        "slope": 1.25,
+        "separation_fraction": 1.0,
+        "positive_calibration_fraction": 0.0
+      }
+    }
+  },
+  "execution": {
+    "python": "3.12.16",
+    "platform": "Linux",
+    "torch": "2.15.0+cpu",
+    "transformers": "4.57.6",
+    "cpu_ids": [
+      41,
+      169
+    ],
+    "intra_op": 2,
+    "inter_op": 1,
+    "slurm_job": "46556"
+  }
+}

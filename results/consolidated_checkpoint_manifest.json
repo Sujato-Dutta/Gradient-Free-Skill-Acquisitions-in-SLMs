@@ -1,0 +1,1322 @@
+{
+  "path_root": "repository workspace",
+  "scope": "stored model checkpoints, including archival duplicates and comparison arms",
+  "verification": "SHA-256 of each stored file, with historical digests checked where recorded",
+  "canonical_joint": "results/validation/frozen_joint",
+  "native_checkpoint": {
+    "path": "assets/model",
+    "revision": "cf967c0a9a04383db6f7b1108d86b2962634b4ac",
+    "files": {
+      "config.json": {
+        "sha256": "f97f966a66c444890ed461fff2a51eefb15d74303df05b948124719f199b0b17",
+        "bytes": 698,
+        "read_only": false
+      },
+      "model.safetensors": {
+        "sha256": "116a02532db461f91386a5b20f942ff2c8d4de7341e21b55caafc3d7b25f49a1",
+        "bytes": 28143920,
+        "read_only": false
+      },
+      "tokenizer.json": {
+        "sha256": "870f4e2baa6b683221fa52004d5d6f40ab8c9d31961617304b78c910c2c3caf2",
+        "bytes": 2114042,
+        "read_only": false
+      },
+      "tokenizer_config.json": {
+        "sha256": "eee017c5bd133137f45907bd0a6e781e2ccd1a533734b7ed2a2f2f4446659809",
+        "bytes": 4834,
+        "read_only": false
+      }
+    }
+  },
+  "summary": {
+    "checkpoint_directories": 31,
+    "checkpoint_files": 209,
+    "historical_files_verified": 146,
+    "last_round_checkpoints_verified": 9,
+    "distinct_weight_digests": 26
+  },
+  "equal_weight_files": [
+    [
+      "results/fixed_capacity/checkpoints/joint_coallocated",
+      "results/fixed_capacity/checkpoints/joint_final_reconstruction",
+      "results/fixed_capacity/checkpoints/joint_gate_audit"
+    ],
+    [
+      "results/fixed_capacity/checkpoints/joint_folded_wide",
+      "results/validation/frozen_joint"
+    ],
+    [
+      "results/gate_round/checkpoints/dot_gate",
+      "results/gate_round/checkpoints/dot_singleton"
+    ],
+    [
+      "results/gate_round/checkpoints/vision_gate",
+      "results/gate_round/checkpoints/vision_singleton"
+    ]
+  ],
+  "checkpoints": [
+    {
+      "path": "results/checkpoints/rotary_gate",
+      "role": "preserved agreement routing repair",
+      "evidence_report": "README.md",
+      "files": {
+        "config.json": {
+          "sha256": "65ba200fabff71fd3118310dd907bf4c71749dca2783def52c349858b1613df6",
+          "bytes": 779,
+          "read_only": false
+        },
+        "edit_summary.json": {
+          "sha256": "50438421c922432f6d4d2e7a59ff836d3a57d3817d640883bdcae06de89ff868",
+          "bytes": 958,
+          "read_only": false
+        },
+        "generation_config.json": {
+          "sha256": "e840ef395db8d9704f41711cae54966a4fafc01f4057695bbf32ec9d8bf32534",
+          "bytes": 117,
+          "read_only": false
+        },
+        "model.safetensors": {
+          "sha256": "95ff77cb4e15980e73f9e9595930a415fd9e76a2cfbf047579ff6df33383236f",
+          "bytes": 56279344,
+          "read_only": false
+        },
+        "special_tokens_map.json": {
+          "sha256": "b18049dab2bbf2b0eb9dc993853577690505b425c06f1ccd5c20883f169b9436",
+          "bytes": 464,
+          "read_only": false
+        },
+        "tokenizer.json": {
+          "sha256": "d4c0d99d84af59e9126913fafe5210822963e9a3065ee43e6833b358b0c2f825",
+          "bytes": 3564303,
+          "read_only": false
+        },
+        "tokenizer_config.json": {
+          "sha256": "37e74130fc181c5d23516a0faff4827afc4d10640de160b2cefcb19ba09706f9",
+          "bytes": 5079,
+          "read_only": false
+        }
+      }
+    },
+    {
+      "path": "results/fixed_capacity/checkpoints/joint_coallocated",
+      "role": "fixed-capacity installations and matched controls",
+      "evidence_report": "CAPACITY.md",
+      "files": {
+        "config.json": {
+          "sha256": "65ba200fabff71fd3118310dd907bf4c71749dca2783def52c349858b1613df6",
+          "bytes": 779,
+          "read_only": false
+        },
+        "generation_config.json": {
+          "sha256": "e840ef395db8d9704f41711cae54966a4fafc01f4057695bbf32ec9d8bf32534",
+          "bytes": 117,
+          "read_only": false
+        },
+        "model.safetensors": {
+          "sha256": "2b615c2c99044bb5782e1e5d61be391a357e3ad0210451299b558c350de214ff",
+          "bytes": 56279344,
+          "read_only": false
+        },
+        "packed_scope_layout.json": {
+          "sha256": "a31cf802f1c711ada7308d219ec47f8ac3f3af585b6057d34ef73aa50b69cdd2",
+          "bytes": 190865,
+          "read_only": false
+        },
+        "raw_pixel_layout.json": {
+          "sha256": "88cff3699b6fb495d8d511dea390feaf814fa28979e5375b3e6818aa8d353483",
+          "bytes": 245644,
+          "read_only": false
+        },
+        "special_tokens_map.json": {
+          "sha256": "b18049dab2bbf2b0eb9dc993853577690505b425c06f1ccd5c20883f169b9436",
+          "bytes": 464,
+          "read_only": false
+        },
+        "tokenizer.json": {
+          "sha256": "d4c0d99d84af59e9126913fafe5210822963e9a3065ee43e6833b358b0c2f825",
+          "bytes": 3564303,
+          "read_only": false
+        },
+        "tokenizer_config.json": {
+          "sha256": "37e74130fc181c5d23516a0faff4827afc4d10640de160b2cefcb19ba09706f9",
+          "bytes": 5079,
+          "read_only": false
+        }
+      }
+    },
+    {
+      "path": "results/fixed_capacity/checkpoints/joint_final_reconstruction",
+      "role": "fixed-capacity installations and matched controls",
+      "evidence_report": "CAPACITY.md",
+      "files": {
+        "config.json": {
+          "sha256": "65ba200fabff71fd3118310dd907bf4c71749dca2783def52c349858b1613df6",
+          "bytes": 779,
+          "read_only": false
+        },
+        "generation_config.json": {
+          "sha256": "e840ef395db8d9704f41711cae54966a4fafc01f4057695bbf32ec9d8bf32534",
+          "bytes": 117,
+          "read_only": false
+        },
+        "model.safetensors": {
+          "sha256": "2b615c2c99044bb5782e1e5d61be391a357e3ad0210451299b558c350de214ff",
+          "bytes": 56279344,
+          "read_only": false
+        },
+        "special_tokens_map.json": {
+          "sha256": "b18049dab2bbf2b0eb9dc993853577690505b425c06f1ccd5c20883f169b9436",
+          "bytes": 464,
+          "read_only": false
+        },
+        "tokenizer.json": {
+          "sha256": "d4c0d99d84af59e9126913fafe5210822963e9a3065ee43e6833b358b0c2f825",
+          "bytes": 3564303,
+          "read_only": false
+        },
+        "tokenizer_config.json": {
+          "sha256": "37e74130fc181c5d23516a0faff4827afc4d10640de160b2cefcb19ba09706f9",
+          "bytes": 5079,
+          "read_only": false
+        }
+      }
+    },
+    {
+      "path": "results/fixed_capacity/checkpoints/joint_folded",
+      "role": "fixed-capacity installations and matched controls",
+      "evidence_report": "CAPACITY.md",
+      "files": {
+        "config.json": {
+          "sha256": "65ba200fabff71fd3118310dd907bf4c71749dca2783def52c349858b1613df6",
+          "bytes": 779,
+          "read_only": false
+        },
+        "generation_config.json": {
+          "sha256": "e840ef395db8d9704f41711cae54966a4fafc01f4057695bbf32ec9d8bf32534",
+          "bytes": 117,
+          "read_only": false
+        },
+        "model.safetensors": {
+          "sha256": "16b0799d4e688218b624aab72c852b4503badec90edbd9a12255f944e323ddeb",
+          "bytes": 56279344,
+          "read_only": false
+        },
+        "packed_scope_layout.json": {
+          "sha256": "670d846cfd27dd240869cbcdf8475a62aa77effd0d7ddeec8faacaf9d93a258b",
+          "bytes": 190865,
+          "read_only": false
+        },
+        "raw_pixel_layout.json": {
+          "sha256": "88cff3699b6fb495d8d511dea390feaf814fa28979e5375b3e6818aa8d353483",
+          "bytes": 245644,
+          "read_only": false
+        },
+        "special_tokens_map.json": {
+          "sha256": "b18049dab2bbf2b0eb9dc993853577690505b425c06f1ccd5c20883f169b9436",
+          "bytes": 464,
+          "read_only": false
+        },
+        "tokenizer.json": {
+          "sha256": "d4c0d99d84af59e9126913fafe5210822963e9a3065ee43e6833b358b0c2f825",
+          "bytes": 3564303,
+          "read_only": false
+        },
+        "tokenizer_config.json": {
+          "sha256": "37e74130fc181c5d23516a0faff4827afc4d10640de160b2cefcb19ba09706f9",
+          "bytes": 5079,
+          "read_only": false
+        }
+      }
+    },
+    {
+      "path": "results/fixed_capacity/checkpoints/joint_folded_wide",
+      "role": "original path of the strongest verified joint checkpoint",
+      "evidence_report": "CAPACITY.md",
+      "files": {
+        "config.json": {
+          "sha256": "65ba200fabff71fd3118310dd907bf4c71749dca2783def52c349858b1613df6",
+          "bytes": 779,
+          "read_only": false
+        },
+        "generation_config.json": {
+          "sha256": "e840ef395db8d9704f41711cae54966a4fafc01f4057695bbf32ec9d8bf32534",
+          "bytes": 117,
+          "read_only": false
+        },
+        "model.safetensors": {
+          "sha256": "608e4af614c6a683d9f1d709adcfa159271606dcaef48829d408aeea454b7f4a",
+          "bytes": 56279344,
+          "read_only": false
+        },
+        "packed_scope_layout.json": {
+          "sha256": "670d846cfd27dd240869cbcdf8475a62aa77effd0d7ddeec8faacaf9d93a258b",
+          "bytes": 190865,
+          "read_only": false
+        },
+        "raw_pixel_layout.json": {
+          "sha256": "88cff3699b6fb495d8d511dea390feaf814fa28979e5375b3e6818aa8d353483",
+          "bytes": 245644,
+          "read_only": false
+        },
+        "special_tokens_map.json": {
+          "sha256": "b18049dab2bbf2b0eb9dc993853577690505b425c06f1ccd5c20883f169b9436",
+          "bytes": 464,
+          "read_only": false
+        },
+        "tokenizer.json": {
+          "sha256": "d4c0d99d84af59e9126913fafe5210822963e9a3065ee43e6833b358b0c2f825",
+          "bytes": 3564303,
+          "read_only": false
+        },
+        "tokenizer_config.json": {
+          "sha256": "37e74130fc181c5d23516a0faff4827afc4d10640de160b2cefcb19ba09706f9",
+          "bytes": 5079,
+          "read_only": false
+        }
+      }
+    },
+    {
+      "path": "results/fixed_capacity/checkpoints/joint_gate_audit",
+      "role": "fixed-capacity installations and matched controls",
+      "evidence_report": "CAPACITY.md",
+      "files": {
+        "config.json": {
+          "sha256": "65ba200fabff71fd3118310dd907bf4c71749dca2783def52c349858b1613df6",
+          "bytes": 779,
+          "read_only": false
+        },
+        "generation_config.json": {
+          "sha256": "e840ef395db8d9704f41711cae54966a4fafc01f4057695bbf32ec9d8bf32534",
+          "bytes": 117,
+          "read_only": false
+        },
+        "model.safetensors": {
+          "sha256": "2b615c2c99044bb5782e1e5d61be391a357e3ad0210451299b558c350de214ff",
+          "bytes": 56279344,
+          "read_only": false
+        },
+        "special_tokens_map.json": {
+          "sha256": "b18049dab2bbf2b0eb9dc993853577690505b425c06f1ccd5c20883f169b9436",
+          "bytes": 464,
+          "read_only": false
+        },
+        "tokenizer.json": {
+          "sha256": "d4c0d99d84af59e9126913fafe5210822963e9a3065ee43e6833b358b0c2f825",
+          "bytes": 3564303,
+          "read_only": false
+        },
+        "tokenizer_config.json": {
+          "sha256": "37e74130fc181c5d23516a0faff4827afc4d10640de160b2cefcb19ba09706f9",
+          "bytes": 5079,
+          "read_only": false
+        }
+      }
+    },
+    {
+      "path": "results/fixed_capacity/checkpoints/joint_sequential",
+      "role": "fixed-capacity installations and matched controls",
+      "evidence_report": "CAPACITY.md",
+      "files": {
+        "config.json": {
+          "sha256": "65ba200fabff71fd3118310dd907bf4c71749dca2783def52c349858b1613df6",
+          "bytes": 779,
+          "read_only": false
+        },
+        "generation_config.json": {
+          "sha256": "e840ef395db8d9704f41711cae54966a4fafc01f4057695bbf32ec9d8bf32534",
+          "bytes": 117,
+          "read_only": false
+        },
+        "model.safetensors": {
+          "sha256": "7a9bdc3a3a26db5ddb768b908007fb1d3e3b6b09ae4efae05439f4ae6550912d",
+          "bytes": 56279344,
+          "read_only": false
+        },
+        "special_tokens_map.json": {
+          "sha256": "b18049dab2bbf2b0eb9dc993853577690505b425c06f1ccd5c20883f169b9436",
+          "bytes": 464,
+          "read_only": false
+        },
+        "tokenizer.json": {
+          "sha256": "d4c0d99d84af59e9126913fafe5210822963e9a3065ee43e6833b358b0c2f825",
+          "bytes": 3564303,
+          "read_only": false
+        },
+        "tokenizer_config.json": {
+          "sha256": "37e74130fc181c5d23516a0faff4827afc4d10640de160b2cefcb19ba09706f9",
+          "bytes": 5079,
+          "read_only": false
+        }
+      }
+    },
+    {
+      "path": "results/fixed_capacity/checkpoints/scope",
+      "role": "fixed-capacity installations and matched controls",
+      "evidence_report": "CAPACITY.md",
+      "files": {
+        "config.json": {
+          "sha256": "65ba200fabff71fd3118310dd907bf4c71749dca2783def52c349858b1613df6",
+          "bytes": 779,
+          "read_only": false
+        },
+        "generation_config.json": {
+          "sha256": "e840ef395db8d9704f41711cae54966a4fafc01f4057695bbf32ec9d8bf32534",
+          "bytes": 117,
+          "read_only": false
+        },
+        "model.safetensors": {
+          "sha256": "b2351018d20d120795aa631ba1ce4b4f9f72d5f5f9d3ef248ed7bfba35264efc",
+          "bytes": 56279344,
+          "read_only": false
+        },
+        "packed_scope_layout.json": {
+          "sha256": "a31cf802f1c711ada7308d219ec47f8ac3f3af585b6057d34ef73aa50b69cdd2",
+          "bytes": 190865,
+          "read_only": false
+        },
+        "special_tokens_map.json": {
+          "sha256": "b18049dab2bbf2b0eb9dc993853577690505b425c06f1ccd5c20883f169b9436",
+          "bytes": 464,
+          "read_only": false
+        },
+        "tokenizer.json": {
+          "sha256": "d4c0d99d84af59e9126913fafe5210822963e9a3065ee43e6833b358b0c2f825",
+          "bytes": 3564303,
+          "read_only": false
+        },
+        "tokenizer_config.json": {
+          "sha256": "37e74130fc181c5d23516a0faff4827afc4d10640de160b2cefcb19ba09706f9",
+          "bytes": 5079,
+          "read_only": false
+        }
+      }
+    },
+    {
+      "path": "results/fixed_capacity/checkpoints/vision",
+      "role": "fixed-capacity installations and matched controls",
+      "evidence_report": "CAPACITY.md",
+      "files": {
+        "config.json": {
+          "sha256": "65ba200fabff71fd3118310dd907bf4c71749dca2783def52c349858b1613df6",
+          "bytes": 779,
+          "read_only": false
+        },
+        "generation_config.json": {
+          "sha256": "e840ef395db8d9704f41711cae54966a4fafc01f4057695bbf32ec9d8bf32534",
+          "bytes": 117,
+          "read_only": false
+        },
+        "model.safetensors": {
+          "sha256": "acbf58d0b3e4a9c911325490b70dd7934a485d4ce6820451e6ab590cb9ad62f5",
+          "bytes": 56279344,
+          "read_only": false
+        },
+        "raw_pixel_layout.json": {
+          "sha256": "88cff3699b6fb495d8d511dea390feaf814fa28979e5375b3e6818aa8d353483",
+          "bytes": 245644,
+          "read_only": false
+        },
+        "special_tokens_map.json": {
+          "sha256": "b18049dab2bbf2b0eb9dc993853577690505b425c06f1ccd5c20883f169b9436",
+          "bytes": 464,
+          "read_only": false
+        },
+        "tokenizer.json": {
+          "sha256": "d4c0d99d84af59e9126913fafe5210822963e9a3065ee43e6833b358b0c2f825",
+          "bytes": 3564303,
+          "read_only": false
+        },
+        "tokenizer_config.json": {
+          "sha256": "37e74130fc181c5d23516a0faff4827afc4d10640de160b2cefcb19ba09706f9",
+          "bytes": 5079,
+          "read_only": false
+        }
+      }
+    },
+    {
+      "path": "results/gate_round/checkpoints/dot_gate",
+      "role": "archived dot arm using gate selection",
+      "evidence_report": "GATE_ALLOCATION.md",
+      "files": {
+        "config.json": {
+          "sha256": "65ba200fabff71fd3118310dd907bf4c71749dca2783def52c349858b1613df6",
+          "bytes": 779,
+          "read_only": true
+        },
+        "generation_config.json": {
+          "sha256": "e840ef395db8d9704f41711cae54966a4fafc01f4057695bbf32ec9d8bf32534",
+          "bytes": 117,
+          "read_only": true
+        },
+        "model.safetensors": {
+          "sha256": "26b49b2dd1990fb9ec2a015eccc4642b9dfbdbed1523c6aa9d1a526a14d38b78",
+          "bytes": 56279344,
+          "read_only": true
+        },
+        "numeric_layout.json": {
+          "sha256": "a054070e6f73afd753441a28dd5dafe46080dfb7c3c643fda4e6ba26a740b698",
+          "bytes": 31347,
+          "read_only": true
+        },
+        "special_tokens_map.json": {
+          "sha256": "b18049dab2bbf2b0eb9dc993853577690505b425c06f1ccd5c20883f169b9436",
+          "bytes": 464,
+          "read_only": true
+        },
+        "tokenizer.json": {
+          "sha256": "d4c0d99d84af59e9126913fafe5210822963e9a3065ee43e6833b358b0c2f825",
+          "bytes": 3564303,
+          "read_only": true
+        },
+        "tokenizer_config.json": {
+          "sha256": "37e74130fc181c5d23516a0faff4827afc4d10640de160b2cefcb19ba09706f9",
+          "bytes": 5079,
+          "read_only": true
+        }
+      }
+    },
+    {
+      "path": "results/gate_round/checkpoints/dot_singleton",
+      "role": "archived dot arm using singleton selection",
+      "evidence_report": "GATE_ALLOCATION.md",
+      "files": {
+        "config.json": {
+          "sha256": "65ba200fabff71fd3118310dd907bf4c71749dca2783def52c349858b1613df6",
+          "bytes": 779,
+          "read_only": true
+        },
+        "generation_config.json": {
+          "sha256": "e840ef395db8d9704f41711cae54966a4fafc01f4057695bbf32ec9d8bf32534",
+          "bytes": 117,
+          "read_only": true
+        },
+        "model.safetensors": {
+          "sha256": "26b49b2dd1990fb9ec2a015eccc4642b9dfbdbed1523c6aa9d1a526a14d38b78",
+          "bytes": 56279344,
+          "read_only": true
+        },
+        "numeric_layout.json": {
+          "sha256": "a054070e6f73afd753441a28dd5dafe46080dfb7c3c643fda4e6ba26a740b698",
+          "bytes": 31347,
+          "read_only": true
+        },
+        "special_tokens_map.json": {
+          "sha256": "b18049dab2bbf2b0eb9dc993853577690505b425c06f1ccd5c20883f169b9436",
+          "bytes": 464,
+          "read_only": true
+        },
+        "tokenizer.json": {
+          "sha256": "d4c0d99d84af59e9126913fafe5210822963e9a3065ee43e6833b358b0c2f825",
+          "bytes": 3564303,
+          "read_only": true
+        },
+        "tokenizer_config.json": {
+          "sha256": "37e74130fc181c5d23516a0faff4827afc4d10640de160b2cefcb19ba09706f9",
+          "bytes": 5079,
+          "read_only": true
+        }
+      }
+    },
+    {
+      "path": "results/gate_round/checkpoints/dot_zip",
+      "role": "archived dot arm using zip selection",
+      "evidence_report": "GATE_ALLOCATION.md",
+      "files": {
+        "config.json": {
+          "sha256": "65ba200fabff71fd3118310dd907bf4c71749dca2783def52c349858b1613df6",
+          "bytes": 779,
+          "read_only": true
+        },
+        "generation_config.json": {
+          "sha256": "e840ef395db8d9704f41711cae54966a4fafc01f4057695bbf32ec9d8bf32534",
+          "bytes": 117,
+          "read_only": true
+        },
+        "model.safetensors": {
+          "sha256": "cf4e01c50a81438bee6a4defc81a8884979d08a9e1ef8ba5e07414b5ab3b0f3d",
+          "bytes": 56279344,
+          "read_only": true
+        },
+        "numeric_layout.json": {
+          "sha256": "a054070e6f73afd753441a28dd5dafe46080dfb7c3c643fda4e6ba26a740b698",
+          "bytes": 31347,
+          "read_only": true
+        },
+        "special_tokens_map.json": {
+          "sha256": "b18049dab2bbf2b0eb9dc993853577690505b425c06f1ccd5c20883f169b9436",
+          "bytes": 464,
+          "read_only": true
+        },
+        "tokenizer.json": {
+          "sha256": "d4c0d99d84af59e9126913fafe5210822963e9a3065ee43e6833b358b0c2f825",
+          "bytes": 3564303,
+          "read_only": true
+        },
+        "tokenizer_config.json": {
+          "sha256": "37e74130fc181c5d23516a0faff4827afc4d10640de160b2cefcb19ba09706f9",
+          "bytes": 5079,
+          "read_only": true
+        }
+      }
+    },
+    {
+      "path": "results/gate_round/checkpoints/scope_gate",
+      "role": "archived scope arm using gate selection",
+      "evidence_report": "GATE_ALLOCATION.md",
+      "files": {
+        "config.json": {
+          "sha256": "65ba200fabff71fd3118310dd907bf4c71749dca2783def52c349858b1613df6",
+          "bytes": 779,
+          "read_only": true
+        },
+        "generation_config.json": {
+          "sha256": "e840ef395db8d9704f41711cae54966a4fafc01f4057695bbf32ec9d8bf32534",
+          "bytes": 117,
+          "read_only": true
+        },
+        "model.safetensors": {
+          "sha256": "6a616b1d41d0d82b196d1c92c466c9235cebf7cce7b69999eb0be3c99d0e5183",
+          "bytes": 56279344,
+          "read_only": true
+        },
+        "packed_scope_layout.json": {
+          "sha256": "670d846cfd27dd240869cbcdf8475a62aa77effd0d7ddeec8faacaf9d93a258b",
+          "bytes": 190865,
+          "read_only": true
+        },
+        "special_tokens_map.json": {
+          "sha256": "b18049dab2bbf2b0eb9dc993853577690505b425c06f1ccd5c20883f169b9436",
+          "bytes": 464,
+          "read_only": true
+        },
+        "tokenizer.json": {
+          "sha256": "d4c0d99d84af59e9126913fafe5210822963e9a3065ee43e6833b358b0c2f825",
+          "bytes": 3564303,
+          "read_only": true
+        },
+        "tokenizer_config.json": {
+          "sha256": "37e74130fc181c5d23516a0faff4827afc4d10640de160b2cefcb19ba09706f9",
+          "bytes": 5079,
+          "read_only": true
+        }
+      }
+    },
+    {
+      "path": "results/gate_round/checkpoints/scope_singleton",
+      "role": "archived scope arm using singleton selection",
+      "evidence_report": "GATE_ALLOCATION.md",
+      "files": {
+        "config.json": {
+          "sha256": "65ba200fabff71fd3118310dd907bf4c71749dca2783def52c349858b1613df6",
+          "bytes": 779,
+          "read_only": true
+        },
+        "generation_config.json": {
+          "sha256": "e840ef395db8d9704f41711cae54966a4fafc01f4057695bbf32ec9d8bf32534",
+          "bytes": 117,
+          "read_only": true
+        },
+        "model.safetensors": {
+          "sha256": "cca77dae92c7d03a28a228b7037e203def2666e9ac0f8a81136a66c07c56c775",
+          "bytes": 56279344,
+          "read_only": true
+        },
+        "packed_scope_layout.json": {
+          "sha256": "670d846cfd27dd240869cbcdf8475a62aa77effd0d7ddeec8faacaf9d93a258b",
+          "bytes": 190865,
+          "read_only": true
+        },
+        "special_tokens_map.json": {
+          "sha256": "b18049dab2bbf2b0eb9dc993853577690505b425c06f1ccd5c20883f169b9436",
+          "bytes": 464,
+          "read_only": true
+        },
+        "tokenizer.json": {
+          "sha256": "d4c0d99d84af59e9126913fafe5210822963e9a3065ee43e6833b358b0c2f825",
+          "bytes": 3564303,
+          "read_only": true
+        },
+        "tokenizer_config.json": {
+          "sha256": "37e74130fc181c5d23516a0faff4827afc4d10640de160b2cefcb19ba09706f9",
+          "bytes": 5079,
+          "read_only": true
+        }
+      }
+    },
+    {
+      "path": "results/gate_round/checkpoints/scope_zip",
+      "role": "archived scope arm using zip selection",
+      "evidence_report": "GATE_ALLOCATION.md",
+      "files": {
+        "config.json": {
+          "sha256": "65ba200fabff71fd3118310dd907bf4c71749dca2783def52c349858b1613df6",
+          "bytes": 779,
+          "read_only": true
+        },
+        "generation_config.json": {
+          "sha256": "e840ef395db8d9704f41711cae54966a4fafc01f4057695bbf32ec9d8bf32534",
+          "bytes": 117,
+          "read_only": true
+        },
+        "model.safetensors": {
+          "sha256": "adb2a9b6823c4aafc68105c3e9df382f778c5c9dc0802985d6aa160cb73b0990",
+          "bytes": 56279344,
+          "read_only": true
+        },
+        "packed_scope_layout.json": {
+          "sha256": "670d846cfd27dd240869cbcdf8475a62aa77effd0d7ddeec8faacaf9d93a258b",
+          "bytes": 190865,
+          "read_only": true
+        },
+        "special_tokens_map.json": {
+          "sha256": "b18049dab2bbf2b0eb9dc993853577690505b425c06f1ccd5c20883f169b9436",
+          "bytes": 464,
+          "read_only": true
+        },
+        "tokenizer.json": {
+          "sha256": "d4c0d99d84af59e9126913fafe5210822963e9a3065ee43e6833b358b0c2f825",
+          "bytes": 3564303,
+          "read_only": true
+        },
+        "tokenizer_config.json": {
+          "sha256": "37e74130fc181c5d23516a0faff4827afc4d10640de160b2cefcb19ba09706f9",
+          "bytes": 5079,
+          "read_only": true
+        }
+      }
+    },
+    {
+      "path": "results/gate_round/checkpoints/vision_gate",
+      "role": "archived vision arm using gate selection",
+      "evidence_report": "GATE_ALLOCATION.md",
+      "files": {
+        "config.json": {
+          "sha256": "65ba200fabff71fd3118310dd907bf4c71749dca2783def52c349858b1613df6",
+          "bytes": 779,
+          "read_only": true
+        },
+        "generation_config.json": {
+          "sha256": "e840ef395db8d9704f41711cae54966a4fafc01f4057695bbf32ec9d8bf32534",
+          "bytes": 117,
+          "read_only": true
+        },
+        "model.safetensors": {
+          "sha256": "58849afd52df124576f5eedb72a159c0566298c0f1bee9a691e4035114f58bdb",
+          "bytes": 56279344,
+          "read_only": true
+        },
+        "raw_pixel_layout.json": {
+          "sha256": "88cff3699b6fb495d8d511dea390feaf814fa28979e5375b3e6818aa8d353483",
+          "bytes": 245644,
+          "read_only": true
+        },
+        "special_tokens_map.json": {
+          "sha256": "b18049dab2bbf2b0eb9dc993853577690505b425c06f1ccd5c20883f169b9436",
+          "bytes": 464,
+          "read_only": true
+        },
+        "tokenizer.json": {
+          "sha256": "d4c0d99d84af59e9126913fafe5210822963e9a3065ee43e6833b358b0c2f825",
+          "bytes": 3564303,
+          "read_only": true
+        },
+        "tokenizer_config.json": {
+          "sha256": "37e74130fc181c5d23516a0faff4827afc4d10640de160b2cefcb19ba09706f9",
+          "bytes": 5079,
+          "read_only": true
+        }
+      }
+    },
+    {
+      "path": "results/gate_round/checkpoints/vision_singleton",
+      "role": "archived vision arm using singleton selection",
+      "evidence_report": "GATE_ALLOCATION.md",
+      "files": {
+        "config.json": {
+          "sha256": "65ba200fabff71fd3118310dd907bf4c71749dca2783def52c349858b1613df6",
+          "bytes": 779,
+          "read_only": true
+        },
+        "generation_config.json": {
+          "sha256": "e840ef395db8d9704f41711cae54966a4fafc01f4057695bbf32ec9d8bf32534",
+          "bytes": 117,
+          "read_only": true
+        },
+        "model.safetensors": {
+          "sha256": "58849afd52df124576f5eedb72a159c0566298c0f1bee9a691e4035114f58bdb",
+          "bytes": 56279344,
+          "read_only": true
+        },
+        "raw_pixel_layout.json": {
+          "sha256": "88cff3699b6fb495d8d511dea390feaf814fa28979e5375b3e6818aa8d353483",
+          "bytes": 245644,
+          "read_only": true
+        },
+        "special_tokens_map.json": {
+          "sha256": "b18049dab2bbf2b0eb9dc993853577690505b425c06f1ccd5c20883f169b9436",
+          "bytes": 464,
+          "read_only": true
+        },
+        "tokenizer.json": {
+          "sha256": "d4c0d99d84af59e9126913fafe5210822963e9a3065ee43e6833b358b0c2f825",
+          "bytes": 3564303,
+          "read_only": true
+        },
+        "tokenizer_config.json": {
+          "sha256": "37e74130fc181c5d23516a0faff4827afc4d10640de160b2cefcb19ba09706f9",
+          "bytes": 5079,
+          "read_only": true
+        }
+      }
+    },
+    {
+      "path": "results/gate_round/checkpoints/vision_zip",
+      "role": "archived vision arm using zip selection",
+      "evidence_report": "GATE_ALLOCATION.md",
+      "files": {
+        "config.json": {
+          "sha256": "65ba200fabff71fd3118310dd907bf4c71749dca2783def52c349858b1613df6",
+          "bytes": 779,
+          "read_only": true
+        },
+        "generation_config.json": {
+          "sha256": "e840ef395db8d9704f41711cae54966a4fafc01f4057695bbf32ec9d8bf32534",
+          "bytes": 117,
+          "read_only": true
+        },
+        "model.safetensors": {
+          "sha256": "5b2cde272d941e0d11d5b48c1a49d192a36dbff56ab2997a4d6f2009fb01ec01",
+          "bytes": 56279344,
+          "read_only": true
+        },
+        "raw_pixel_layout.json": {
+          "sha256": "88cff3699b6fb495d8d511dea390feaf814fa28979e5375b3e6818aa8d353483",
+          "bytes": 245644,
+          "read_only": true
+        },
+        "special_tokens_map.json": {
+          "sha256": "b18049dab2bbf2b0eb9dc993853577690505b425c06f1ccd5c20883f169b9436",
+          "bytes": 464,
+          "read_only": true
+        },
+        "tokenizer.json": {
+          "sha256": "d4c0d99d84af59e9126913fafe5210822963e9a3065ee43e6833b358b0c2f825",
+          "bytes": 3564303,
+          "read_only": true
+        },
+        "tokenizer_config.json": {
+          "sha256": "37e74130fc181c5d23516a0faff4827afc4d10640de160b2cefcb19ba09706f9",
+          "bytes": 5079,
+          "read_only": true
+        }
+      }
+    },
+    {
+      "path": "results/interference/checkpoints/autonomous_vision",
+      "role": "preserved original autonomous digit baseline",
+      "evidence_report": "INTERFERENCE.md",
+      "files": {
+        "config.json": {
+          "sha256": "65ba200fabff71fd3118310dd907bf4c71749dca2783def52c349858b1613df6",
+          "bytes": 779,
+          "read_only": false
+        },
+        "generation_config.json": {
+          "sha256": "e840ef395db8d9704f41711cae54966a4fafc01f4057695bbf32ec9d8bf32534",
+          "bytes": 117,
+          "read_only": false
+        },
+        "model.safetensors": {
+          "sha256": "df0e04a014bf5f0ad2a70d00fea15937eb659f1276721258e822b7590ab009a4",
+          "bytes": 56279344,
+          "read_only": false
+        },
+        "raw_pixel_layout.json": {
+          "sha256": "88cff3699b6fb495d8d511dea390feaf814fa28979e5375b3e6818aa8d353483",
+          "bytes": 245644,
+          "read_only": false
+        },
+        "special_tokens_map.json": {
+          "sha256": "b18049dab2bbf2b0eb9dc993853577690505b425c06f1ccd5c20883f169b9436",
+          "bytes": 464,
+          "read_only": false
+        },
+        "tokenizer.json": {
+          "sha256": "d4c0d99d84af59e9126913fafe5210822963e9a3065ee43e6833b358b0c2f825",
+          "bytes": 3564303,
+          "read_only": false
+        },
+        "tokenizer_config.json": {
+          "sha256": "37e74130fc181c5d23516a0faff4827afc4d10640de160b2cefcb19ba09706f9",
+          "bytes": 5079,
+          "read_only": false
+        }
+      }
+    },
+    {
+      "path": "results/interference/checkpoints/joint",
+      "role": "autonomous visual baseline and interference controls",
+      "evidence_report": "INTERFERENCE.md",
+      "files": {
+        "config.json": {
+          "sha256": "65ba200fabff71fd3118310dd907bf4c71749dca2783def52c349858b1613df6",
+          "bytes": 779,
+          "read_only": false
+        },
+        "generation_config.json": {
+          "sha256": "e840ef395db8d9704f41711cae54966a4fafc01f4057695bbf32ec9d8bf32534",
+          "bytes": 117,
+          "read_only": false
+        },
+        "model.safetensors": {
+          "sha256": "e42a1b23a9f438d9ef1af3441a0cdaa06cbe4c2c71f8a16e29ed138e8f2c7510",
+          "bytes": 56279344,
+          "read_only": false
+        },
+        "special_tokens_map.json": {
+          "sha256": "b18049dab2bbf2b0eb9dc993853577690505b425c06f1ccd5c20883f169b9436",
+          "bytes": 464,
+          "read_only": false
+        },
+        "tokenizer.json": {
+          "sha256": "d4c0d99d84af59e9126913fafe5210822963e9a3065ee43e6833b358b0c2f825",
+          "bytes": 3564303,
+          "read_only": false
+        },
+        "tokenizer_config.json": {
+          "sha256": "37e74130fc181c5d23516a0faff4827afc4d10640de160b2cefcb19ba09706f9",
+          "bytes": 5079,
+          "read_only": false
+        }
+      }
+    },
+    {
+      "path": "results/interference/checkpoints/joint_postcompensated",
+      "role": "autonomous visual baseline and interference controls",
+      "evidence_report": "INTERFERENCE.md",
+      "files": {
+        "config.json": {
+          "sha256": "65ba200fabff71fd3118310dd907bf4c71749dca2783def52c349858b1613df6",
+          "bytes": 779,
+          "read_only": false
+        },
+        "generation_config.json": {
+          "sha256": "e840ef395db8d9704f41711cae54966a4fafc01f4057695bbf32ec9d8bf32534",
+          "bytes": 117,
+          "read_only": false
+        },
+        "model.safetensors": {
+          "sha256": "daf5e003e1fb33513974980c5e6f64ad1a2b8d857a3a02c610512d673d3bac7d",
+          "bytes": 56279344,
+          "read_only": false
+        },
+        "special_tokens_map.json": {
+          "sha256": "b18049dab2bbf2b0eb9dc993853577690505b425c06f1ccd5c20883f169b9436",
+          "bytes": 464,
+          "read_only": false
+        },
+        "tokenizer.json": {
+          "sha256": "d4c0d99d84af59e9126913fafe5210822963e9a3065ee43e6833b358b0c2f825",
+          "bytes": 3564303,
+          "read_only": false
+        },
+        "tokenizer_config.json": {
+          "sha256": "37e74130fc181c5d23516a0faff4827afc4d10640de160b2cefcb19ba09706f9",
+          "bytes": 5079,
+          "read_only": false
+        }
+      }
+    },
+    {
+      "path": "results/interference/checkpoints/replay_joint",
+      "role": "autonomous visual baseline and interference controls",
+      "evidence_report": "INTERFERENCE.md",
+      "files": {
+        "config.json": {
+          "sha256": "65ba200fabff71fd3118310dd907bf4c71749dca2783def52c349858b1613df6",
+          "bytes": 779,
+          "read_only": false
+        },
+        "generation_config.json": {
+          "sha256": "e840ef395db8d9704f41711cae54966a4fafc01f4057695bbf32ec9d8bf32534",
+          "bytes": 117,
+          "read_only": false
+        },
+        "model.safetensors": {
+          "sha256": "d81cf0dd5bee1690cf552464225588d2cae61c270ccde419342eb853a2f1cd1c",
+          "bytes": 56279344,
+          "read_only": false
+        },
+        "special_tokens_map.json": {
+          "sha256": "b18049dab2bbf2b0eb9dc993853577690505b425c06f1ccd5c20883f169b9436",
+          "bytes": 464,
+          "read_only": false
+        },
+        "tokenizer.json": {
+          "sha256": "d4c0d99d84af59e9126913fafe5210822963e9a3065ee43e6833b358b0c2f825",
+          "bytes": 3564303,
+          "read_only": false
+        },
+        "tokenizer_config.json": {
+          "sha256": "37e74130fc181c5d23516a0faff4827afc4d10640de160b2cefcb19ba09706f9",
+          "bytes": 5079,
+          "read_only": false
+        }
+      }
+    },
+    {
+      "path": "results/interference/checkpoints/replay_joint_postcompensated",
+      "role": "autonomous visual baseline and interference controls",
+      "evidence_report": "INTERFERENCE.md",
+      "files": {
+        "config.json": {
+          "sha256": "65ba200fabff71fd3118310dd907bf4c71749dca2783def52c349858b1613df6",
+          "bytes": 779,
+          "read_only": false
+        },
+        "generation_config.json": {
+          "sha256": "e840ef395db8d9704f41711cae54966a4fafc01f4057695bbf32ec9d8bf32534",
+          "bytes": 117,
+          "read_only": false
+        },
+        "model.safetensors": {
+          "sha256": "7b20c467f21b618fd6743625c4f3151bfb9b40b06973fd790547295979ad1490",
+          "bytes": 56279344,
+          "read_only": false
+        },
+        "raw_pixel_layout.json": {
+          "sha256": "4053efb8f3313769a40ac5e51d3b9ca6fa617c0938cddbd2c327b645246407c5",
+          "bytes": 245640,
+          "read_only": false
+        },
+        "special_tokens_map.json": {
+          "sha256": "b18049dab2bbf2b0eb9dc993853577690505b425c06f1ccd5c20883f169b9436",
+          "bytes": 464,
+          "read_only": false
+        },
+        "tokenizer.json": {
+          "sha256": "d4c0d99d84af59e9126913fafe5210822963e9a3065ee43e6833b358b0c2f825",
+          "bytes": 3564303,
+          "read_only": false
+        },
+        "tokenizer_config.json": {
+          "sha256": "37e74130fc181c5d23516a0faff4827afc4d10640de160b2cefcb19ba09706f9",
+          "bytes": 5079,
+          "read_only": false
+        }
+      }
+    },
+    {
+      "path": "results/interference/checkpoints/scoped_negation_frontier",
+      "role": "autonomous visual baseline and interference controls",
+      "evidence_report": "INTERFERENCE.md",
+      "files": {
+        "config.json": {
+          "sha256": "65ba200fabff71fd3118310dd907bf4c71749dca2783def52c349858b1613df6",
+          "bytes": 779,
+          "read_only": false
+        },
+        "generation_config.json": {
+          "sha256": "e840ef395db8d9704f41711cae54966a4fafc01f4057695bbf32ec9d8bf32534",
+          "bytes": 117,
+          "read_only": false
+        },
+        "model.safetensors": {
+          "sha256": "dd356aec60ad41cdde45a6c729f3c9a9532d0a7f68a8d7bce44be86b750502ed",
+          "bytes": 56279344,
+          "read_only": false
+        },
+        "special_tokens_map.json": {
+          "sha256": "b18049dab2bbf2b0eb9dc993853577690505b425c06f1ccd5c20883f169b9436",
+          "bytes": 464,
+          "read_only": false
+        },
+        "tokenizer.json": {
+          "sha256": "d4c0d99d84af59e9126913fafe5210822963e9a3065ee43e6833b358b0c2f825",
+          "bytes": 3564303,
+          "read_only": false
+        },
+        "tokenizer_config.json": {
+          "sha256": "37e74130fc181c5d23516a0faff4827afc4d10640de160b2cefcb19ba09706f9",
+          "bytes": 5079,
+          "read_only": false
+        }
+      }
+    },
+    {
+      "path": "results/interference/checkpoints/scoped_negation_repaired",
+      "role": "autonomous visual baseline and interference controls",
+      "evidence_report": "INTERFERENCE.md",
+      "files": {
+        "config.json": {
+          "sha256": "65ba200fabff71fd3118310dd907bf4c71749dca2783def52c349858b1613df6",
+          "bytes": 779,
+          "read_only": false
+        },
+        "generation_config.json": {
+          "sha256": "e840ef395db8d9704f41711cae54966a4fafc01f4057695bbf32ec9d8bf32534",
+          "bytes": 117,
+          "read_only": false
+        },
+        "model.safetensors": {
+          "sha256": "4afca1e2fa8540ca9afa62c3d41f74009d90e7093b07c197c2854db96702f92a",
+          "bytes": 56279344,
+          "read_only": false
+        },
+        "special_tokens_map.json": {
+          "sha256": "b18049dab2bbf2b0eb9dc993853577690505b425c06f1ccd5c20883f169b9436",
+          "bytes": 464,
+          "read_only": false
+        },
+        "tokenizer.json": {
+          "sha256": "d4c0d99d84af59e9126913fafe5210822963e9a3065ee43e6833b358b0c2f825",
+          "bytes": 3564303,
+          "read_only": false
+        },
+        "tokenizer_config.json": {
+          "sha256": "37e74130fc181c5d23516a0faff4827afc4d10640de160b2cefcb19ba09706f9",
+          "bytes": 5079,
+          "read_only": false
+        }
+      }
+    },
+    {
+      "path": "results/interference/checkpoints/scoped_negation_two_sided",
+      "role": "autonomous visual baseline and interference controls",
+      "evidence_report": "INTERFERENCE.md",
+      "files": {
+        "config.json": {
+          "sha256": "65ba200fabff71fd3118310dd907bf4c71749dca2783def52c349858b1613df6",
+          "bytes": 779,
+          "read_only": false
+        },
+        "generation_config.json": {
+          "sha256": "e840ef395db8d9704f41711cae54966a4fafc01f4057695bbf32ec9d8bf32534",
+          "bytes": 117,
+          "read_only": false
+        },
+        "model.safetensors": {
+          "sha256": "dbc6248f68c7832dd5e79a0306deab780eee02451c20f0055d224cf06e2dd5b8",
+          "bytes": 56279344,
+          "read_only": false
+        },
+        "special_tokens_map.json": {
+          "sha256": "b18049dab2bbf2b0eb9dc993853577690505b425c06f1ccd5c20883f169b9436",
+          "bytes": 464,
+          "read_only": false
+        },
+        "tokenizer.json": {
+          "sha256": "d4c0d99d84af59e9126913fafe5210822963e9a3065ee43e6833b358b0c2f825",
+          "bytes": 3564303,
+          "read_only": false
+        },
+        "tokenizer_config.json": {
+          "sha256": "37e74130fc181c5d23516a0faff4827afc4d10640de160b2cefcb19ba09706f9",
+          "bytes": 5079,
+          "read_only": false
+        }
+      }
+    },
+    {
+      "path": "results/interference/checkpoints/two_sided_joint",
+      "role": "autonomous visual baseline and interference controls",
+      "evidence_report": "INTERFERENCE.md",
+      "files": {
+        "config.json": {
+          "sha256": "65ba200fabff71fd3118310dd907bf4c71749dca2783def52c349858b1613df6",
+          "bytes": 779,
+          "read_only": false
+        },
+        "generation_config.json": {
+          "sha256": "e840ef395db8d9704f41711cae54966a4fafc01f4057695bbf32ec9d8bf32534",
+          "bytes": 117,
+          "read_only": false
+        },
+        "model.safetensors": {
+          "sha256": "892476f0d70a459bb9c6f5f5e88059d434d8067f443afa7ed08ff2043d0a1759",
+          "bytes": 56279344,
+          "read_only": false
+        },
+        "special_tokens_map.json": {
+          "sha256": "b18049dab2bbf2b0eb9dc993853577690505b425c06f1ccd5c20883f169b9436",
+          "bytes": 464,
+          "read_only": false
+        },
+        "tokenizer.json": {
+          "sha256": "d4c0d99d84af59e9126913fafe5210822963e9a3065ee43e6833b358b0c2f825",
+          "bytes": 3564303,
+          "read_only": false
+        },
+        "tokenizer_config.json": {
+          "sha256": "37e74130fc181c5d23516a0faff4827afc4d10640de160b2cefcb19ba09706f9",
+          "bytes": 5079,
+          "read_only": false
+        }
+      }
+    },
+    {
+      "path": "results/interference/checkpoints/two_sided_joint_postcompensated",
+      "role": "autonomous visual baseline and interference controls",
+      "evidence_report": "INTERFERENCE.md",
+      "files": {
+        "config.json": {
+          "sha256": "65ba200fabff71fd3118310dd907bf4c71749dca2783def52c349858b1613df6",
+          "bytes": 779,
+          "read_only": false
+        },
+        "generation_config.json": {
+          "sha256": "e840ef395db8d9704f41711cae54966a4fafc01f4057695bbf32ec9d8bf32534",
+          "bytes": 117,
+          "read_only": false
+        },
+        "model.safetensors": {
+          "sha256": "c54e3c88dff81e3911be074bd5cdb11b2396e7dfcf6f8e8be4f863ac48d013f5",
+          "bytes": 56279344,
+          "read_only": false
+        },
+        "special_tokens_map.json": {
+          "sha256": "b18049dab2bbf2b0eb9dc993853577690505b425c06f1ccd5c20883f169b9436",
+          "bytes": 464,
+          "read_only": false
+        },
+        "tokenizer.json": {
+          "sha256": "d4c0d99d84af59e9126913fafe5210822963e9a3065ee43e6833b358b0c2f825",
+          "bytes": 3564303,
+          "read_only": false
+        },
+        "tokenizer_config.json": {
+          "sha256": "37e74130fc181c5d23516a0faff4827afc4d10640de160b2cefcb19ba09706f9",
+          "bytes": 5079,
+          "read_only": false
+        }
+      }
+    },
+    {
+      "path": "results/scope/compact_checkpoint",
+      "role": "initial bounded scope",
+      "evidence_report": "ACQUISITION.md",
+      "files": {
+        "config.json": {
+          "sha256": "65ba200fabff71fd3118310dd907bf4c71749dca2783def52c349858b1613df6",
+          "bytes": 779,
+          "read_only": false
+        },
+        "generation_config.json": {
+          "sha256": "e840ef395db8d9704f41711cae54966a4fafc01f4057695bbf32ec9d8bf32534",
+          "bytes": 117,
+          "read_only": false
+        },
+        "model.safetensors": {
+          "sha256": "6415914c57baced155720a799403eecef101c453736f256d5c5d72e63cc4e4bc",
+          "bytes": 56279344,
+          "read_only": false
+        },
+        "special_tokens_map.json": {
+          "sha256": "b18049dab2bbf2b0eb9dc993853577690505b425c06f1ccd5c20883f169b9436",
+          "bytes": 464,
+          "read_only": false
+        },
+        "tokenizer.json": {
+          "sha256": "d4c0d99d84af59e9126913fafe5210822963e9a3065ee43e6833b358b0c2f825",
+          "bytes": 3564303,
+          "read_only": false
+        },
+        "tokenizer_config.json": {
+          "sha256": "37e74130fc181c5d23516a0faff4827afc4d10640de160b2cefcb19ba09706f9",
+          "bytes": 5079,
+          "read_only": false
+        },
+        "verification.json": {
+          "sha256": "827141eefd31db642b32248baddb5e2645f5fd1317172b2587caeb30cf610ac1",
+          "bytes": 186,
+          "read_only": false
+        }
+      }
+    },
+    {
+      "path": "results/scope/parity_checkpoint",
+      "role": "initial bounded scope",
+      "evidence_report": "ACQUISITION.md",
+      "files": {
+        "config.json": {
+          "sha256": "65ba200fabff71fd3118310dd907bf4c71749dca2783def52c349858b1613df6",
+          "bytes": 779,
+          "read_only": false
+        },
+        "generation_config.json": {
+          "sha256": "e840ef395db8d9704f41711cae54966a4fafc01f4057695bbf32ec9d8bf32534",
+          "bytes": 117,
+          "read_only": false
+        },
+        "model.safetensors": {
+          "sha256": "6aca6c2dd79428f160b63953c094d13a01171bd91f9d48f8ea032e6d1fd637fb",
+          "bytes": 56279344,
+          "read_only": false
+        },
+        "special_tokens_map.json": {
+          "sha256": "b18049dab2bbf2b0eb9dc993853577690505b425c06f1ccd5c20883f169b9436",
+          "bytes": 464,
+          "read_only": false
+        },
+        "tokenizer.json": {
+          "sha256": "d4c0d99d84af59e9126913fafe5210822963e9a3065ee43e6833b358b0c2f825",
+          "bytes": 3564303,
+          "read_only": false
+        },
+        "tokenizer_config.json": {
+          "sha256": "37e74130fc181c5d23516a0faff4827afc4d10640de160b2cefcb19ba09706f9",
+          "bytes": 5079,
+          "read_only": false
+        }
+      }
+    },
+    {
+      "path": "results/validation/frozen_joint",
+      "role": "read-only copy of the strongest verified joint checkpoint",
+      "evidence_report": "VALIDATION.md",
+      "files": {
+        "config.json": {
+          "sha256": "65ba200fabff71fd3118310dd907bf4c71749dca2783def52c349858b1613df6",
+          "bytes": 779,
+          "read_only": true
+        },
+        "generation_config.json": {
+          "sha256": "e840ef395db8d9704f41711cae54966a4fafc01f4057695bbf32ec9d8bf32534",
+          "bytes": 117,
+          "read_only": true
+        },
+        "model.safetensors": {
+          "sha256": "608e4af614c6a683d9f1d709adcfa159271606dcaef48829d408aeea454b7f4a",
+          "bytes": 56279344,
+          "read_only": true
+        },
+        "packed_scope_layout.json": {
+          "sha256": "670d846cfd27dd240869cbcdf8475a62aa77effd0d7ddeec8faacaf9d93a258b",
+          "bytes": 190865,
+          "read_only": true
+        },
+        "raw_pixel_layout.json": {
+          "sha256": "88cff3699b6fb495d8d511dea390feaf814fa28979e5375b3e6818aa8d353483",
+          "bytes": 245644,
+          "read_only": true
+        },
+        "special_tokens_map.json": {
+          "sha256": "b18049dab2bbf2b0eb9dc993853577690505b425c06f1ccd5c20883f169b9436",
+          "bytes": 464,
+          "read_only": true
+        },
+        "tokenizer.json": {
+          "sha256": "d4c0d99d84af59e9126913fafe5210822963e9a3065ee43e6833b358b0c2f825",
+          "bytes": 3564303,
+          "read_only": true
+        },
+        "tokenizer_config.json": {
+          "sha256": "37e74130fc181c5d23516a0faff4827afc4d10640de160b2cefcb19ba09706f9",
+          "bytes": 5079,
+          "read_only": true
+        }
+      }
+    }
+  ]
+}

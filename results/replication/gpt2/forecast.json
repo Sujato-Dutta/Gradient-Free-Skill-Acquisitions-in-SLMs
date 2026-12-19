@@ -1,0 +1,316 @@
+{
+  "model": {
+    "repo": "openai-community/gpt2",
+    "revision": "607a30d783dfa663caf39e06633721c8d4cfcd7e",
+    "folder": "assets/replication/gpt2",
+    "model_type": "gpt2",
+    "checkpoint_sha256": "248dfc3911869ec493c76e65bf2fcf7f615828b0254c12b473182f0f81d3a707",
+    "config_sha256": "0daed7749b4f02b8f76240d5444551d7b08712dab4d0adb8239c56ba823bb7b4",
+    "tokenizer_sha256": "8414cab924d8b9b33013f0d221c5862f365ee9be39c5c2bfae8a5a9e970478a6",
+    "parameters": 124439808,
+    "stored_tensor_scalars": 137022720,
+    "other_serialized_tensors": {
+      "h.7.attn.bias": [
+        1,
+        1,
+        1024,
+        1024
+      ],
+      "h.2.attn.bias": [
+        1,
+        1,
+        1024,
+        1024
+      ],
+      "h.4.attn.bias": [
+        1,
+        1,
+        1024,
+        1024
+      ],
+      "h.0.attn.bias": [
+        1,
+        1,
+        1024,
+        1024
+      ],
+      "h.8.attn.bias": [
+        1,
+        1,
+        1024,
+        1024
+      ],
+      "h.11.attn.bias": [
+        1,
+        1,
+        1024,
+        1024
+      ],
+      "h.3.attn.bias": [
+        1,
+        1,
+        1024,
+        1024
+      ],
+      "h.9.attn.bias": [
+        1,
+        1,
+        1024,
+        1024
+      ],
+      "h.5.attn.bias": [
+        1,
+        1,
+        1024,
+        1024
+      ],
+      "h.6.attn.bias": [
+        1,
+        1,
+        1024,
+        1024
+      ],
+      "h.1.attn.bias": [
+        1,
+        1,
+        1024,
+        1024
+      ],
+      "h.10.attn.bias": [
+        1,
+        1,
+        1024,
+        1024
+      ]
+    },
+    "tied_parameters": [
+      [
+        "transformer.wte.weight",
+        "lm_head.weight"
+      ]
+    ],
+    "width": 768,
+    "layers": 12,
+    "config": {
+      "vocab_size": 50257,
+      "n_positions": 1024,
+      "n_embd": 768,
+      "n_layer": 12,
+      "n_head": 12,
+      "n_inner": null,
+      "activation_function": "gelu_new",
+      "resid_pdrop": 0.1,
+      "embd_pdrop": 0.1,
+      "attn_pdrop": 0.1,
+      "layer_norm_epsilon": 1e-05,
+      "initializer_range": 0.02,
+      "summary_type": "cls_index",
+      "summary_use_proj": true,
+      "summary_activation": null,
+      "summary_first_dropout": 0.1,
+      "summary_proj_to_labels": true,
+      "scale_attn_weights": true,
+      "use_cache": true,
+      "scale_attn_by_inverse_layer_idx": false,
+      "reorder_and_upcast_attn": false,
+      "bos_token_id": 50256,
+      "eos_token_id": 50256,
+      "return_dict": true,
+      "output_hidden_states": false,
+      "torchscript": false,
+      "dtype": null,
+      "pruned_heads": {},
+      "tie_word_embeddings": true,
+      "chunk_size_feed_forward": 0,
+      "is_encoder_decoder": false,
+      "is_decoder": false,
+      "cross_attention_hidden_size": null,
+      "add_cross_attention": false,
+      "tie_encoder_decoder": false,
+      "architectures": [
+        "GPT2LMHeadModel"
+      ],
+      "finetuning_task": null,
+      "id2label": {
+        "0": "LABEL_0",
+        "1": "LABEL_1"
+      },
+      "label2id": {
+        "LABEL_0": 0,
+        "LABEL_1": 1
+      },
+      "task_specific_params": {
+        "text-generation": {
+          "do_sample": true,
+          "max_length": 50
+        }
+      },
+      "problem_type": null,
+      "tokenizer_class": null,
+      "prefix": null,
+      "pad_token_id": null,
+      "sep_token_id": null,
+      "decoder_start_token_id": null,
+      "max_length": 20,
+      "min_length": 0,
+      "do_sample": false,
+      "early_stopping": false,
+      "num_beams": 1,
+      "temperature": 1.0,
+      "top_k": 50,
+      "top_p": 1.0,
+      "typical_p": 1.0,
+      "repetition_penalty": 1.0,
+      "length_penalty": 1.0,
+      "no_repeat_ngram_size": 0,
+      "encoder_no_repeat_ngram_size": 0,
+      "bad_words_ids": null,
+      "num_return_sequences": 1,
+      "output_scores": false,
+      "return_dict_in_generate": false,
+      "forced_bos_token_id": null,
+      "forced_eos_token_id": null,
+      "remove_invalid_values": false,
+      "exponential_decay_length_penalty": null,
+      "suppress_tokens": null,
+      "begin_suppress_tokens": null,
+      "num_beam_groups": 1,
+      "diversity_penalty": 0.0,
+      "_name_or_path": "assets\\replication\\gpt2",
+      "transformers_version": "4.57.6",
+      "model_type": "gpt2",
+      "n_ctx": 1024,
+      "tf_legacy_loss": false,
+      "use_bfloat16": false,
+      "output_attentions": false
+    }
+  },
+  "protocol_sha256": "208aa998a6ed61a5de6cf17770a88ecbd112a02e18243551ed54d1ec7fd01c80",
+  "curve": {
+    "0.08": {
+      "counts": {
+        "3": 246,
+        "4": 246,
+        "5": 246
+      },
+      "energy": 0.0017719938766466903,
+      "layer_energy": {
+        "3": {
+          "mse": 0.12576879902248364,
+          "relative_mse": 0.0001930301861085274,
+          "count": 246
+        },
+        "4": {
+          "mse": 0.21716937325771915,
+          "relative_mse": 0.00032359403237744157,
+          "count": 246
+        },
+        "5": {
+          "mse": 0.2531675355980573,
+          "relative_mse": 0.0012553696581607213,
+          "count": 246
+        }
+      },
+      "predicted_ppl_ratio": 1.0255656174453978,
+      "width_only_ppl_ratio": 1.0405971600784454
+    },
+    "0.24": {
+      "counts": {
+        "3": 737,
+        "4": 737,
+        "5": 737
+      },
+      "energy": 0.006766756501746105,
+      "layer_energy": {
+        "3": {
+          "mse": 0.5128025940469975,
+          "relative_mse": 0.0007870503728681688,
+          "count": 737
+        },
+        "4": {
+          "mse": 0.7875569455362244,
+          "relative_mse": 0.0011735021559899884,
+          "count": 737
+        },
+        "5": {
+          "mse": 0.9692561927778042,
+          "relative_mse": 0.004806203972887948,
+          "count": 737
+        }
+      },
+      "predicted_ppl_ratio": 1.101200513154134,
+      "width_only_ppl_ratio": 1.1858236789282623
+    },
+    "0.48": {
+      "counts": {
+        "3": 1475,
+        "4": 1475,
+        "5": 1475
+      },
+      "energy": 0.024243763948864266,
+      "layer_energy": {
+        "3": {
+          "mse": 2.10958995349186,
+          "relative_mse": 0.0032378025750441947,
+          "count": 1475
+        },
+        "4": {
+          "mse": 3.109967442330874,
+          "relative_mse": 0.004634018554872978,
+          "count": 1475
+        },
+        "5": {
+          "mse": 3.30169236565577,
+          "relative_mse": 0.016371942818947095,
+          "count": 1475
+        }
+      },
+      "predicted_ppl_ratio": 1.4125307036337098,
+      "width_only_ppl_ratio": 1.5918252540902036
+    },
+    "0.72": {
+      "counts": {
+        "3": 2212,
+        "4": 2212,
+        "5": 2212
+      },
+      "energy": 0.027305023340152574,
+      "layer_energy": {
+        "3": {
+          "mse": 2.1455418415281193,
+          "relative_mse": 0.00329298159951235,
+          "count": 2212
+        },
+        "4": {
+          "mse": 3.191699721947115,
+          "relative_mse": 0.004755804042115847,
+          "count": 2212
+        },
+        "5": {
+          "mse": 3.8833615352536146,
+          "relative_mse": 0.019256237698524376,
+          "count": 2212
+        }
+      },
+      "predicted_ppl_ratio": 1.475496307099807,
+      "width_only_ppl_ratio": 2.7382091819729912
+    }
+  },
+  "pretrained_properties": {
+    "3": {
+      "activation_effective_rank": 406.76938355039823,
+      "residual_rms": 26.44937075241784,
+      "intermediate_size": 3072
+    },
+    "4": {
+      "activation_effective_rank": 340.4556930402745,
+      "residual_rms": 26.834285016024086,
+      "intermediate_size": 3072
+    },
+    "5": {
+      "activation_effective_rank": 242.969351123653,
+      "residual_rms": 14.511601835136434,
+      "intermediate_size": 3072
+    }
+  }
+}

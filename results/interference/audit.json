@@ -1,0 +1,25 @@
+{
+  "cpu_ids": [
+    0,
+    1
+  ],
+  "parameters": 14067712,
+  "bitwise_unembedding_preserved": true,
+  "verified_artifact_sha256": "df0e04a014bf5f0ad2a70d00fea15937eb659f1276721258e822b7590ab009a4",
+  "stock_generation_n": 100,
+  "stock_generation_correct": 73,
+  "text_host_tokens": 4373,
+  "positive_new_activations_on_host_tokens": 0,
+  "maximum_fresh_host_preactivation": -191.4605255126953,
+  "marker_orthogonalized_open_correct": 0,
+  "template_output_ablation_open_correct": 0,
+  "visual_accuracy_retention_bootstrap95": [
+    0.9328859060402684,
+    1.0522648083623694
+  ],
+  "joint_checkpoint": {
+    "sha256": "7b20c467f21b618fd6743625c4f3151bfb9b40b06973fd790547295979ad1490",
+    "stock_digit_smoke": 577,
+    "stock_scope_smoke": 11793
+  }
+}

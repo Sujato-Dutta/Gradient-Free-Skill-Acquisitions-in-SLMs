@@ -1,0 +1,145 @@
+{
+  "seed": 27501,
+  "slots": {
+    "4": 80,
+    "5": 16
+  },
+  "bank_sources": {
+    "digit_reference_ids": [
+      965,
+      1607,
+      3435,
+      1196,
+      2290,
+      3178,
+      930,
+      3402,
+      1121,
+      1835
+    ],
+    "garment_reference_ids": [
+      [
+        [
+          45233,
+          427,
+          33772,
+          443,
+          17923,
+          2443,
+          57447,
+          12186
+        ]
+      ],
+      [
+        [
+          27505,
+          48478,
+          47297,
+          7627,
+          13865,
+          12779,
+          27145,
+          18265
+        ]
+      ],
+      [
+        [
+          43801,
+          10407,
+          48084,
+          32236,
+          22982,
+          40842,
+          41563,
+          34483
+        ]
+      ],
+      [
+        [
+          16185,
+          12689,
+          2235,
+          33489,
+          587,
+          22950,
+          17152,
+          38803
+        ]
+      ]
+    ]
+  },
+  "primary": {
+    "apparel": {
+      "greedy": {
+        "n": 256,
+        "correct": 168
+      },
+      "choice": {
+        "n": 256,
+        "correct": 189
+      }
+    },
+    "digit": {
+      "greedy": {
+        "n": 180,
+        "correct": 87
+      },
+      "choice": {
+        "n": 180,
+        "correct": 93
+      }
+    },
+    "dot": {
+      "greedy": {
+        "n": 240,
+        "correct": 212
+      },
+      "choice": {
+        "n": 240,
+        "correct": 238
+      }
+    }
+  },
+  "ewt": {
+    "ppl_ratio": 1.0261082008814442,
+    "ci95": [
+      1.016041857264009,
+      1.0367645560284198
+    ],
+    "nll_delta": 0.025773200136949795,
+    "native_ppl": 195.98734647110862,
+    "edited_ppl": 201.1042234829977,
+    "scored_tokens": 2941
+  },
+  "gate_calibration": {
+    "4": {
+      "visual": {
+        "slope": 1.25,
+        "separation_fraction": 1.0,
+        "positive_calibration_fraction": 0.0
+      },
+      "dot": {
+        "slope": 1.25,
+        "separation_fraction": 1.0,
+        "positive_calibration_fraction": 0.0
+      }
+    },
+    "5": {
+      "digit": {
+        "slope": 1.25,
+        "separation_fraction": 1.0,
+        "positive_calibration_fraction": 0.0
+      },
+      "apparel": {
+        "slope": 1.25,
+        "separation_fraction": 1.0,
+        "positive_calibration_fraction": 0.0
+      },
+      "dot": {
+        "slope": 1.25,
+        "separation_fraction": 1.0,
+        "positive_calibration_fraction": 0.0
+      }
+    }
+  }
+}

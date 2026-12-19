@@ -1,0 +1,68 @@
+{
+  "cpu_ids": [
+    0,
+    1
+  ],
+  "models": {
+    "pythia": {
+      "overlays_sha256_checked": 4,
+      "sample_ids": [
+        0,
+        15,
+        64,
+        79,
+        128,
+        143,
+        192,
+        207
+      ],
+      "visual_agreement": true,
+      "generation_agreement": true
+    },
+    "gptbert": {
+      "overlays_sha256_checked": 4,
+      "sample_ids": [
+        0,
+        15,
+        64,
+        79,
+        128,
+        143,
+        192,
+        207
+      ],
+      "visual_agreement": true,
+      "generation_agreement": true
+    },
+    "tinystories": {
+      "overlays_sha256_checked": 4,
+      "sample_ids": [
+        0,
+        15,
+        64,
+        79,
+        128,
+        143,
+        192,
+        207
+      ],
+      "visual_agreement": true,
+      "generation_agreement": true
+    },
+    "babyllama": {
+      "overlays_sha256_checked": 4,
+      "sample_ids": [
+        0,
+        15,
+        64,
+        79,
+        128,
+        143,
+        192,
+        207
+      ],
+      "visual_agreement": true,
+      "generation_agreement": true
+    }
+  }
+}

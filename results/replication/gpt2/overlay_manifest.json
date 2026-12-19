@@ -1,0 +1,42 @@
+{
+  "base_sha256": "248dfc3911869ec493c76e65bf2fcf7f615828b0254c12b473182f0f81d3a707",
+  "parameter_count": 124439808,
+  "port_layout": "results/replication/gpt2/joint80_layout.json",
+  "overlays": {
+    "joint80": {
+      "path": "results/replication/gpt2/joint80_overlay.safetensors",
+      "sha256": "10a63ca6222ef97df5503748a2f170285a99beb1cf2335c3738ebc5c333844ec",
+      "changed_existing_tensors": 12
+    },
+    "scope": {
+      "path": "results/replication/gpt2/scope_overlay.safetensors",
+      "sha256": "77fb89ff177a4c802b804fc68d294f93501d1a7972606f67ec4e5b433b09a43b",
+      "changed_existing_tensors": 12
+    },
+    "vision": {
+      "path": "results/replication/gpt2/vision_overlay.safetensors",
+      "sha256": "6537b76b8e04ea6c1392c6271a47e7987a269af749a693ee57ff22380115c40f",
+      "changed_existing_tensors": 8
+    },
+    "dot": {
+      "path": "results/replication/gpt2/dot_overlay.safetensors",
+      "sha256": "f5d1270bfcb85709f8b54787e80b351c2f0ded2262eca83abd0b7d090fe339ae",
+      "changed_existing_tensors": 8
+    },
+    "joint40": {
+      "path": "results/replication/gpt2/joint40_overlay.safetensors",
+      "sha256": "aaf1e1911801d3586932b1f0e1fdd03dea9731d7c40ef1a2e6ec190f7c4d33e2",
+      "changed_existing_tensors": 12
+    },
+    "joint160": {
+      "path": "results/replication/gpt2/joint160_overlay.safetensors",
+      "sha256": "64aa1ae46f079c4c03c23b4b5bc9e0abaa95b6ffa47305588aa0709e2141daf5",
+      "changed_existing_tensors": 12
+    },
+    "qa": {
+      "path": "results/replication/gpt2/qa_overlay.safetensors",
+      "sha256": "5f60b73e8db2e8bce893b45e6aa76081ae1314770a6f8b055119d3cd58179773",
+      "changed_existing_tensors": 12
+    }
+  }
+}

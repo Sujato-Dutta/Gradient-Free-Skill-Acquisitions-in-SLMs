@@ -1,0 +1,197 @@
+{
+  "model": {
+    "repo": "allenai/DataDecide-dclm-baseline-60M",
+    "revision": "f30ef35183f9d6bdbd1401c582b24f25723c7235",
+    "folder": "assets/replication/datadecide",
+    "model_type": "hf_olmo",
+    "checkpoint_sha256": "ec5d075da4f2d73f1012b39c7d90bd2b60a0b8ca28f488c3fd77a2f9b0cee3bd",
+    "config_sha256": "c50f4a5cec2a08a2467f5b46e86f87fd81e8d4591f1e270f6af336c718e1affb",
+    "tokenizer_sha256": "30d71356c5ba154006df5bbb4a0583fc434525ceeb2f27a7d8a237ce5db26dc6",
+    "parameters": 76394880,
+    "stored_tensor_scalars": 76394880,
+    "other_serialized_tensors": {},
+    "tied_parameters": [],
+    "width": 384,
+    "layers": 16,
+    "config": {
+      "activation_type": "swiglu",
+      "alibi": false,
+      "alibi_bias_max": 8.0,
+      "architectures": [
+        "OLMoForCausalLM"
+      ],
+      "attention_dropout": 0.0,
+      "attention_layer_norm": false,
+      "attention_layer_norm_with_affine": false,
+      "bias_for_layer_norm": false,
+      "block_group_size": 1,
+      "block_type": "sequential",
+      "clip_qkv": null,
+      "d_model": 384,
+      "emb_init_std": null,
+      "embedding_dropout": 0.0,
+      "embedding_layer_norm": false,
+      "embedding_size": 50304,
+      "eos_token_id": 50279,
+      "flash_attention": true,
+      "include_bias": false,
+      "init_cutoff_factor": 3.0,
+      "init_device": "cuda",
+      "init_fn": "normal",
+      "init_std": 0.02,
+      "layer_norm_eps": 1e-06,
+      "layer_norm_type": "rms",
+      "layer_norm_with_affine": true,
+      "max_sequence_length": 2048,
+      "mlp_hidden_size": null,
+      "mlp_ratio": 8,
+      "model_type": "hf_olmo",
+      "multi_query_attention": null,
+      "n_heads": 12,
+      "n_kv_heads": null,
+      "n_layers": 16,
+      "norm_after": false,
+      "pad_token_id": 1,
+      "precision": "amp_bf16",
+      "residual_dropout": 0.0,
+      "rope": true,
+      "rope_full_precision": true,
+      "rope_theta": 10000,
+      "scale_emb_init": false,
+      "scale_logits": false,
+      "torch_dtype": "float32",
+      "transformers_version": "4.50.3",
+      "use_cache": true,
+      "vocab_size": 50280,
+      "weight_tying": false
+    }
+  },
+  "protocol_sha256": "208aa998a6ed61a5de6cf17770a88ecbd112a02e18243551ed54d1ec7fd01c80",
+  "curve": {
+    "0.08": {
+      "counts": {
+        "3": 123,
+        "4": 123,
+        "5": 123
+      },
+      "energy": 0.0057118400230267135,
+      "layer_energy": {
+        "3": {
+          "mse": 0.5024069458535728,
+          "relative_mse": 0.001538097306551704,
+          "count": 123
+        },
+        "4": {
+          "mse": 0.9521530296572845,
+          "relative_mse": 0.002730128882077407,
+          "count": 123
+        },
+        "5": {
+          "mse": 0.6000614678489402,
+          "relative_mse": 0.001443613834397603,
+          "count": 123
+        }
+      },
+      "predicted_ppl_ratio": 1.0847747348089303,
+      "width_only_ppl_ratio": 1.0405971600784454
+    },
+    "0.24": {
+      "counts": {
+        "3": 369,
+        "4": 369,
+        "5": 369
+      },
+      "energy": 0.022203359915146204,
+      "layer_energy": {
+        "3": {
+          "mse": 1.7841938324791473,
+          "relative_mse": 0.005462232858743473,
+          "count": 369
+        },
+        "4": {
+          "mse": 3.245944570821395,
+          "relative_mse": 0.009307166754078968,
+          "count": 369
+        },
+        "5": {
+          "mse": 3.090045983664727,
+          "relative_mse": 0.007433960302323764,
+          "count": 369
+        }
+      },
+      "predicted_ppl_ratio": 1.3720621103274708,
+      "width_only_ppl_ratio": 1.1858236789282623
+    },
+    "0.48": {
+      "counts": {
+        "3": 737,
+        "4": 737,
+        "5": 737
+      },
+      "energy": 0.037426588032180755,
+      "layer_energy": {
+        "3": {
+          "mse": 2.497688589852795,
+          "relative_mse": 0.007646566442529186,
+          "count": 737
+        },
+        "4": {
+          "mse": 4.493256485205634,
+          "relative_mse": 0.012883611061193522,
+          "count": 737
+        },
+        "5": {
+          "mse": 7.023266653104372,
+          "relative_mse": 0.016896410528458045,
+          "count": 737
+        }
+      },
+      "predicted_ppl_ratio": 1.7043585731932511,
+      "width_only_ppl_ratio": 1.5918252540902036
+    },
+    "0.72": {
+      "counts": {
+        "3": 1106,
+        "4": 1106,
+        "5": 1106
+      },
+      "energy": 0.05335804694506182,
+      "layer_energy": {
+        "3": {
+          "mse": 3.19507256825602,
+          "relative_mse": 0.00978157756780717,
+          "count": 1106
+        },
+        "4": {
+          "mse": 5.535123769608904,
+          "relative_mse": 0.01587097955747898,
+          "count": 1106
+        },
+        "5": {
+          "mse": 11.51623550051791,
+          "relative_mse": 0.027705489819775667,
+          "count": 1106
+        }
+      },
+      "predicted_ppl_ratio": 2.1386023617394647,
+      "width_only_ppl_ratio": 2.7382091819729912
+    }
+  },
+  "pretrained_properties": {
+    "3": {
+      "activation_effective_rank": 442.64253609738125,
+      "residual_rms": 18.786610249243875,
+      "intermediate_size": 1536
+    },
+    "4": {
+      "activation_effective_rank": 391.4621339821169,
+      "residual_rms": 19.375314502219233,
+      "intermediate_size": 1536
+    },
+    "5": {
+      "activation_effective_rank": 2.9775892974575346,
+      "residual_rms": 21.065637033539343,
+      "intermediate_size": 1536
+    }
+  }
+}

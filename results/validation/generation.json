@@ -1,0 +1,4017 @@
+{
+  "n": 400,
+  "native_correct": 5,
+  "frozen_correct": 4,
+  "paired_delta": {
+    "delta": -0.0025,
+    "ci": [
+      -0.0075,
+      0.0
+    ],
+    "alpha": 0.05
+  },
+  "native": [
+    {
+      "predicted": "Jason?\"",
+      "expected": "Desiree",
+      "correct": false
+    },
+    {
+      "predicted": "the",
+      "expected": "Martha",
+      "correct": false
+    },
+    {
+      "predicted": "going",
+      "expected": "starving",
+      "correct": false
+    },
+    {
+      "predicted": "phone,",
+      "expected": "station",
+      "correct": false
+    },
+    {
+      "predicted": "not",
+      "expected": "complicated",
+      "correct": false
+    },
+    {
+      "predicted": "room.",
+      "expected": "robe",
+      "correct": false
+    },
+    {
+      "predicted": "the",
+      "expected": "Teria",
+      "correct": false
+    },
+    {
+      "predicted": "dress.\u201d",
+      "expected": "scarf",
+      "correct": false
+    },
+    {
+      "predicted": "edge",
+      "expected": "camera",
+      "correct": false
+    },
+    {
+      "predicted": "the",
+      "expected": "Joel",
+      "correct": false
+    },
+    {
+      "predicted": "and",
+      "expected": "Rose",
+      "correct": false
+    },
+    {
+      "predicted": "her.",
+      "expected": "pregnant",
+      "correct": false
+    },
+    {
+      "predicted": "the",
+      "expected": "bleachers",
+      "correct": false
+    },
+    {
+      "predicted": "the",
+      "expected": "Arkady",
+      "correct": false
+    },
+    {
+      "predicted": "the",
+      "expected": "politics",
+      "correct": false
+    },
+    {
+      "predicted": "the",
+      "expected": "Ev",
+      "correct": false
+    },
+    {
+      "predicted": "desk.",
+      "expected": "drapes",
+      "correct": false
+    },
+    {
+      "predicted": ".",
+      "expected": "caring",
+      "correct": false
+    },
+    {
+      "predicted": "\u2019s",
+      "expected": "thunked",
+      "correct": false
+    },
+    {
+      "predicted": "side",
+      "expected": "ring",
+      "correct": false
+    },
+    {
+      "predicted": ".",
+      "expected": "scissors",
+      "correct": false
+    },
+    {
+      "predicted": "carriage.",
+      "expected": "carriage",
+      "correct": false
+    },
+    {
+      "predicted": "drive.",
+      "expected": "wire",
+      "correct": false
+    },
+    {
+      "predicted": "the",
+      "expected": "Caitlyn",
+      "correct": false
+    },
+    {
+      "predicted": "Hugo.",
+      "expected": "Hugo",
+      "correct": false
+    },
+    {
+      "predicted": "end",
+      "expected": "tree",
+      "correct": false
+    },
+    {
+      "predicted": ".",
+      "expected": "magic",
+      "correct": false
+    },
+    {
+      "predicted": "the",
+      "expected": "Yana",
+      "correct": false
+    },
+    {
+      "predicted": "and",
+      "expected": "Beth",
+      "correct": false
+    },
+    {
+      "predicted": "hill.",
+      "expected": "grapes",
+      "correct": false
+    },
+    {
+      "predicted": "house.",
+      "expected": "field",
+      "correct": false
+    },
+    {
+      "predicted": "her.",
+      "expected": "Savannah",
+      "correct": false
+    },
+    {
+      "predicted": "the",
+      "expected": "Roland",
+      "correct": false
+    },
+    {
+      "predicted": "place",
+      "expected": "studio",
+      "correct": false
+    },
+    {
+      "predicted": "lot",
+      "expected": "bear",
+      "correct": false
+    },
+    {
+      "predicted": "the",
+      "expected": "Hank",
+      "correct": false
+    },
+    {
+      "predicted": "door.",
+      "expected": "quilt",
+      "correct": false
+    },
+    {
+      "predicted": "house.\u201d",
+      "expected": "compound",
+      "correct": false
+    },
+    {
+      "predicted": "the",
+      "expected": "names",
+      "correct": false
+    },
+    {
+      "predicted": "statue.",
+      "expected": "statue",
+      "correct": false
+    },
+    {
+      "predicted": "I\u2019m",
+      "expected": "Toryn",
+      "correct": false
+    },
+    {
+      "predicted": "and",
+      "expected": "Theo",
+      "correct": false
+    },
+    {
+      "predicted": "and",
+      "expected": "Mom",
+      "correct": false
+    },
+    {
+      "predicted": "but",
+      "expected": "Spencer",
+      "correct": false
+    },
+    {
+      "predicted": "fault.\"",
+      "expected": "shrink",
+      "correct": false
+    },
+    {
+      "predicted": "you",
+      "expected": "Pat",
+      "correct": false
+    },
+    {
+      "predicted": "the",
+      "expected": "Hank",
+      "correct": false
+    },
+    {
+      "predicted": "end",
+      "expected": "outpost",
+      "correct": false
+    },
+    {
+      "predicted": "?",
+      "expected": "ahead",
+      "correct": false
+    },
+    {
+      "predicted": "fault,",
+      "expected": "boat",
+      "correct": false
+    },
+    {
+      "predicted": "her?",
+      "expected": "Betsy",
+      "correct": false
+    },
+    {
+      "predicted": "the",
+      "expected": "Vikus",
+      "correct": false
+    },
+    {
+      "predicted": "but",
+      "expected": "Skye",
+      "correct": false
+    },
+    {
+      "predicted": "\u201cI\u2019m",
+      "expected": "truth",
+      "correct": false
+    },
+    {
+      "predicted": "Holly.",
+      "expected": "Stephanie",
+      "correct": false
+    },
+    {
+      "predicted": "Mr.",
+      "expected": "Brian",
+      "correct": false
+    },
+    {
+      "predicted": "face.",
+      "expected": "costume",
+      "correct": false
+    },
+    {
+      "predicted": "the",
+      "expected": "Bob",
+      "correct": false
+    },
+    {
+      "predicted": ",",
+      "expected": "Terran",
+      "correct": false
+    },
+    {
+      "predicted": "a",
+      "expected": "understanding",
+      "correct": false
+    },
+    {
+      "predicted": "house.",
+      "expected": "wagon",
+      "correct": false
+    },
+    {
+      "predicted": "have",
+      "expected": "drink",
+      "correct": false
+    },
+    {
+      "predicted": "to",
+      "expected": "erased",
+      "correct": false
+    },
+    {
+      "predicted": "the",
+      "expected": "Ana",
+      "correct": false
+    },
+    {
+      "predicted": "a",
+      "expected": "adopted",
+      "correct": false
+    },
+    {
+      "predicted": "squirrel",
+      "expected": "squirrel",
+      "correct": true
+    },
+    {
+      "predicted": "chance",
+      "expected": "jury",
+      "correct": false
+    },
+    {
+      "predicted": "the",
+      "expected": "Rafe",
+      "correct": false
+    },
+    {
+      "predicted": "the",
+      "expected": "Coin",
+      "correct": false
+    },
+    {
+      "predicted": "the",
+      "expected": "Howard",
+      "correct": false
+    },
+    {
+      "predicted": "but",
+      "expected": "Ava",
+      "correct": false
+    },
+    {
+      "predicted": "warehouse.",
+      "expected": "catalog",
+      "correct": false
+    },
+    {
+      "predicted": "same",
+      "expected": "dress",
+      "correct": false
+    },
+    {
+      "predicted": "your",
+      "expected": "teaching",
+      "correct": false
+    },
+    {
+      "predicted": "have",
+      "expected": "forget",
+      "correct": false
+    },
+    {
+      "predicted": "the",
+      "expected": "Richie",
+      "correct": false
+    },
+    {
+      "predicted": "clothes.\"",
+      "expected": "clothes",
+      "correct": false
+    },
+    {
+      "predicted": "dragon.",
+      "expected": "Darkling",
+      "correct": false
+    },
+    {
+      "predicted": "faces.",
+      "expected": "face",
+      "correct": false
+    },
+    {
+      "predicted": "the",
+      "expected": "Hunter",
+      "correct": false
+    },
+    {
+      "predicted": "longer",
+      "expected": "animal",
+      "correct": false
+    },
+    {
+      "predicted": "it.",
+      "expected": "Calvin",
+      "correct": false
+    },
+    {
+      "predicted": "of",
+      "expected": "building",
+      "correct": false
+    },
+    {
+      "predicted": "and",
+      "expected": "Alonzo",
+      "correct": false
+    },
+    {
+      "predicted": "the",
+      "expected": "Bill",
+      "correct": false
+    },
+    {
+      "predicted": "the",
+      "expected": "Becky",
+      "correct": false
+    },
+    {
+      "predicted": "girl.",
+      "expected": "girl",
+      "correct": false
+    },
+    {
+      "predicted": "?\u201d",
+      "expected": "Adair",
+      "correct": false
+    },
+    {
+      "predicted": "Dane.",
+      "expected": "Dane",
+      "correct": false
+    },
+    {
+      "predicted": "the",
+      "expected": "Raych",
+      "correct": false
+    },
+    {
+      "predicted": "you're",
+      "expected": "Jenna",
+      "correct": false
+    },
+    {
+      "predicted": "smile.",
+      "expected": "whip",
+      "correct": false
+    },
+    {
+      "predicted": ".",
+      "expected": "already",
+      "correct": false
+    },
+    {
+      "predicted": "\u201clight\u201d",
+      "expected": "\u2018leader",
+      "correct": false
+    },
+    {
+      "predicted": "city.",
+      "expected": "elevator",
+      "correct": false
+    },
+    {
+      "predicted": "her?",
+      "expected": "Mike",
+      "correct": false
+    },
+    {
+      "predicted": "not",
+      "expected": "stubborn",
+      "correct": false
+    },
+    {
+      "predicted": "and",
+      "expected": "Bubba",
+      "correct": false
+    },
+    {
+      "predicted": "following:",
+      "expected": "gang",
+      "correct": false
+    },
+    {
+      "predicted": "but",
+      "expected": "Tina",
+      "correct": false
+    },
+    {
+      "predicted": "and",
+      "expected": "Holly",
+      "correct": false
+    },
+    {
+      "predicted": "you're",
+      "expected": "Leon",
+      "correct": false
+    },
+    {
+      "predicted": "Gregor.",
+      "expected": "Mareth",
+      "correct": false
+    },
+    {
+      "predicted": "I'd",
+      "expected": "hours",
+      "correct": false
+    },
+    {
+      "predicted": "but",
+      "expected": "Damon",
+      "correct": false
+    },
+    {
+      "predicted": "the",
+      "expected": "Harley",
+      "correct": false
+    },
+    {
+      "predicted": "\u201cSal!\u201d",
+      "expected": "\u201cSal",
+      "correct": false
+    },
+    {
+      "predicted": ".",
+      "expected": "arguing",
+      "correct": false
+    },
+    {
+      "predicted": "but",
+      "expected": "Lucas",
+      "correct": false
+    },
+    {
+      "predicted": "her",
+      "expected": "Olivia",
+      "correct": false
+    },
+    {
+      "predicted": "the",
+      "expected": "Dee",
+      "correct": false
+    },
+    {
+      "predicted": "chore.\u201d",
+      "expected": "chore",
+      "correct": false
+    },
+    {
+      "predicted": "housekeeper?",
+      "expected": "safe",
+      "correct": false
+    },
+    {
+      "predicted": "go.\u201d",
+      "expected": "fight",
+      "correct": false
+    },
+    {
+      "predicted": ".\"",
+      "expected": "willingly",
+      "correct": false
+    },
+    {
+      "predicted": "made.",
+      "expected": "faced",
+      "correct": false
+    },
+    {
+      "predicted": "the",
+      "expected": "Demo",
+      "correct": false
+    },
+    {
+      "predicted": "Cynthia.",
+      "expected": "Desmond",
+      "correct": false
+    },
+    {
+      "predicted": "and",
+      "expected": "Ethan",
+      "correct": false
+    },
+    {
+      "predicted": "the",
+      "expected": "Twitchtip",
+      "correct": false
+    },
+    {
+      "predicted": "a",
+      "expected": "related",
+      "correct": false
+    },
+    {
+      "predicted": "the",
+      "expected": "Roke",
+      "correct": false
+    },
+    {
+      "predicted": "lot",
+      "expected": "jackpot",
+      "correct": false
+    },
+    {
+      "predicted": "room.",
+      "expected": "cards",
+      "correct": false
+    },
+    {
+      "predicted": "be",
+      "expected": "return",
+      "correct": false
+    },
+    {
+      "predicted": "Kress.",
+      "expected": "Wo",
+      "correct": false
+    },
+    {
+      "predicted": "her.",
+      "expected": "Shirley",
+      "correct": false
+    },
+    {
+      "predicted": "good",
+      "expected": "coward",
+      "correct": false
+    },
+    {
+      "predicted": "other",
+      "expected": "catwalk",
+      "correct": false
+    },
+    {
+      "predicted": "the",
+      "expected": "werewolves",
+      "correct": false
+    },
+    {
+      "predicted": "commodity",
+      "expected": "commodity",
+      "correct": true
+    },
+    {
+      "predicted": "the",
+      "expected": "Violet",
+      "correct": false
+    },
+    {
+      "predicted": "body",
+      "expected": "cell",
+      "correct": false
+    },
+    {
+      "predicted": "world,",
+      "expected": "Galaxy",
+      "correct": false
+    },
+    {
+      "predicted": "little.",
+      "expected": "pill",
+      "correct": false
+    },
+    {
+      "predicted": "?\u201d",
+      "expected": "pastor",
+      "correct": false
+    },
+    {
+      "predicted": "Jane.",
+      "expected": "Colleen",
+      "correct": false
+    },
+    {
+      "predicted": "you",
+      "expected": "Frost",
+      "correct": false
+    },
+    {
+      "predicted": "and",
+      "expected": "Anne",
+      "correct": false
+    },
+    {
+      "predicted": "but",
+      "expected": "Dex",
+      "correct": false
+    },
+    {
+      "predicted": "the",
+      "expected": "Oregon",
+      "correct": false
+    },
+    {
+      "predicted": "Jackie.",
+      "expected": "Jackie",
+      "correct": false
+    },
+    {
+      "predicted": "of",
+      "expected": "evolved",
+      "correct": false
+    },
+    {
+      "predicted": "but",
+      "expected": "Father",
+      "correct": false
+    },
+    {
+      "predicted": "good",
+      "expected": "thought",
+      "correct": false
+    },
+    {
+      "predicted": "church.",
+      "expected": "convent",
+      "correct": false
+    },
+    {
+      "predicted": "Gregor.",
+      "expected": "Ares",
+      "correct": false
+    },
+    {
+      "predicted": "lot",
+      "expected": "student",
+      "correct": false
+    },
+    {
+      "predicted": "been",
+      "expected": "agree",
+      "correct": false
+    },
+    {
+      "predicted": "going",
+      "expected": "able",
+      "correct": false
+    },
+    {
+      "predicted": "man.",
+      "expected": "warlord",
+      "correct": false
+    },
+    {
+      "predicted": ".",
+      "expected": "crumbling",
+      "correct": false
+    },
+    {
+      "predicted": "the",
+      "expected": "Rusty",
+      "correct": false
+    },
+    {
+      "predicted": "a",
+      "expected": "watched",
+      "correct": false
+    },
+    {
+      "predicted": "the",
+      "expected": "Dylan",
+      "correct": false
+    },
+    {
+      "predicted": "the",
+      "expected": "Walter",
+      "correct": false
+    },
+    {
+      "predicted": "own",
+      "expected": "image",
+      "correct": false
+    },
+    {
+      "predicted": "the",
+      "expected": "Denver",
+      "correct": false
+    },
+    {
+      "predicted": "Carley.",
+      "expected": "Carley",
+      "correct": false
+    },
+    {
+      "predicted": "to",
+      "expected": "stunned",
+      "correct": false
+    },
+    {
+      "predicted": "Simmons.",
+      "expected": "Simmons",
+      "correct": false
+    },
+    {
+      "predicted": "and",
+      "expected": "Daniel",
+      "correct": false
+    },
+    {
+      "predicted": "see",
+      "expected": "Karyn",
+      "correct": false
+    },
+    {
+      "predicted": "scale.",
+      "expected": "dragon",
+      "correct": false
+    },
+    {
+      "predicted": "Harlin.",
+      "expected": "Harlin",
+      "correct": false
+    },
+    {
+      "predicted": "he",
+      "expected": "zombies",
+      "correct": false
+    },
+    {
+      "predicted": "it.",
+      "expected": "homework",
+      "correct": false
+    },
+    {
+      "predicted": "crowd.",
+      "expected": "platter",
+      "correct": false
+    },
+    {
+      "predicted": "bus",
+      "expected": "bus",
+      "correct": true
+    },
+    {
+      "predicted": "a",
+      "expected": "Luce",
+      "correct": false
+    },
+    {
+      "predicted": "the",
+      "expected": "Washington",
+      "correct": false
+    },
+    {
+      "predicted": "me.",
+      "expected": "Jed",
+      "correct": false
+    },
+    {
+      "predicted": "end",
+      "expected": "library",
+      "correct": false
+    },
+    {
+      "predicted": "Tim,\"",
+      "expected": "Tim",
+      "correct": false
+    },
+    {
+      "predicted": "the",
+      "expected": "Borneo",
+      "correct": false
+    },
+    {
+      "predicted": "it.",
+      "expected": "bartending",
+      "correct": false
+    },
+    {
+      "predicted": "Elena.",
+      "expected": "Elena",
+      "correct": false
+    },
+    {
+      "predicted": "trusted.",
+      "expected": "saved",
+      "correct": false
+    },
+    {
+      "predicted": ",",
+      "expected": "Momma",
+      "correct": false
+    },
+    {
+      "predicted": "the",
+      "expected": "Aaron",
+      "correct": false
+    },
+    {
+      "predicted": "lot",
+      "expected": "type",
+      "correct": false
+    },
+    {
+      "predicted": "the",
+      "expected": "Cash",
+      "correct": false
+    },
+    {
+      "predicted": "I\u2019m",
+      "expected": "Horace",
+      "correct": false
+    },
+    {
+      "predicted": "her.",
+      "expected": "Donnica",
+      "correct": false
+    },
+    {
+      "predicted": "I'm",
+      "expected": "Drew",
+      "correct": false
+    },
+    {
+      "predicted": "boat.",
+      "expected": "cave",
+      "correct": false
+    },
+    {
+      "predicted": "new",
+      "expected": "recipe",
+      "correct": false
+    },
+    {
+      "predicted": "the",
+      "expected": "Amber",
+      "correct": false
+    },
+    {
+      "predicted": "little",
+      "expected": "date",
+      "correct": false
+    },
+    {
+      "predicted": "the",
+      "expected": "Ned",
+      "correct": false
+    },
+    {
+      "predicted": "the",
+      "expected": "Fabian",
+      "correct": false
+    },
+    {
+      "predicted": "be",
+      "expected": "survive",
+      "correct": false
+    },
+    {
+      "predicted": "right",
+      "expected": "warrant",
+      "correct": false
+    },
+    {
+      "predicted": "life.\"",
+      "expected": "crew",
+      "correct": false
+    },
+    {
+      "predicted": "sky.",
+      "expected": "lab",
+      "correct": false
+    },
+    {
+      "predicted": "fact",
+      "expected": "cupcake",
+      "correct": false
+    },
+    {
+      "predicted": "not",
+      "expected": "perfect",
+      "correct": false
+    },
+    {
+      "predicted": "Salzella.",
+      "expected": "Salzella",
+      "correct": false
+    },
+    {
+      "predicted": "end",
+      "expected": "crater",
+      "correct": false
+    },
+    {
+      "predicted": "park,",
+      "expected": "apartment",
+      "correct": false
+    },
+    {
+      "predicted": "and",
+      "expected": "Tom",
+      "correct": false
+    },
+    {
+      "predicted": "!",
+      "expected": "Chad",
+      "correct": false
+    },
+    {
+      "predicted": "inches.",
+      "expected": "inches",
+      "correct": false
+    },
+    {
+      "predicted": "?",
+      "expected": "matter",
+      "correct": false
+    },
+    {
+      "predicted": "he",
+      "expected": "truck",
+      "correct": false
+    },
+    {
+      "predicted": "but",
+      "expected": "Mark",
+      "correct": false
+    },
+    {
+      "predicted": "car.",
+      "expected": "wardrobe",
+      "correct": false
+    },
+    {
+      "predicted": "you",
+      "expected": "Paul",
+      "correct": false
+    },
+    {
+      "predicted": "money?\"",
+      "expected": "insurance",
+      "correct": false
+    },
+    {
+      "predicted": "Duke,",
+      "expected": "Duke",
+      "correct": false
+    },
+    {
+      "predicted": "boat.'",
+      "expected": "boat",
+      "correct": false
+    },
+    {
+      "predicted": "the",
+      "expected": "Charon",
+      "correct": false
+    },
+    {
+      "predicted": "them,",
+      "expected": "Airi",
+      "correct": false
+    },
+    {
+      "predicted": "and",
+      "expected": "Carlos",
+      "correct": false
+    },
+    {
+      "predicted": "courtyard.",
+      "expected": "sanctuary",
+      "correct": false
+    },
+    {
+      "predicted": "but",
+      "expected": "Chrissy",
+      "correct": false
+    },
+    {
+      "predicted": "a",
+      "expected": "Ty",
+      "correct": false
+    },
+    {
+      "predicted": "he",
+      "expected": "Peter",
+      "correct": false
+    },
+    {
+      "predicted": "the",
+      "expected": "Tuscany",
+      "correct": false
+    },
+    {
+      "predicted": "world.",
+      "expected": "vase",
+      "correct": false
+    },
+    {
+      "predicted": "the",
+      "expected": "Lissa",
+      "correct": false
+    },
+    {
+      "predicted": "have",
+      "expected": "drown",
+      "correct": false
+    },
+    {
+      "predicted": "anchor",
+      "expected": "anchor",
+      "correct": true
+    },
+    {
+      "predicted": "hospital.",
+      "expected": "hospital",
+      "correct": false
+    },
+    {
+      "predicted": "and",
+      "expected": "Sarah",
+      "correct": false
+    },
+    {
+      "predicted": "be",
+      "expected": "heal",
+      "correct": false
+    },
+    {
+      "predicted": ".",
+      "expected": "Blake",
+      "correct": false
+    },
+    {
+      "predicted": "chair.",
+      "expected": "sketch",
+      "correct": false
+    },
+    {
+      "predicted": "back",
+      "expected": "Bonnie",
+      "correct": false
+    },
+    {
+      "predicted": "table.",
+      "expected": "tree",
+      "correct": false
+    },
+    {
+      "predicted": "next",
+      "expected": "clock",
+      "correct": false
+    },
+    {
+      "predicted": "the",
+      "expected": "Alan",
+      "correct": false
+    },
+    {
+      "predicted": "a",
+      "expected": "Nicholas",
+      "correct": false
+    },
+    {
+      "predicted": "chair.",
+      "expected": "margarita",
+      "correct": false
+    },
+    {
+      "predicted": "people",
+      "expected": "opportunity",
+      "correct": false
+    },
+    {
+      "predicted": "best",
+      "expected": "floats",
+      "correct": false
+    },
+    {
+      "predicted": "and",
+      "expected": "Hank",
+      "correct": false
+    },
+    {
+      "predicted": "her.",
+      "expected": "Otto",
+      "correct": false
+    },
+    {
+      "predicted": "his",
+      "expected": "blue",
+      "correct": false
+    },
+    {
+      "predicted": "towers,",
+      "expected": "towers",
+      "correct": false
+    },
+    {
+      "predicted": "'m",
+      "expected": "trust",
+      "correct": false
+    },
+    {
+      "predicted": "the",
+      "expected": "Torret",
+      "correct": false
+    },
+    {
+      "predicted": "other",
+      "expected": "road",
+      "correct": false
+    },
+    {
+      "predicted": "the",
+      "expected": "Andre",
+      "correct": false
+    },
+    {
+      "predicted": "house,",
+      "expected": "home",
+      "correct": false
+    },
+    {
+      "predicted": "people",
+      "expected": "captain",
+      "correct": false
+    },
+    {
+      "predicted": "world?",
+      "expected": "watch",
+      "correct": false
+    },
+    {
+      "predicted": "psychiatrist.",
+      "expected": "psychiatrist",
+      "correct": false
+    },
+    {
+      "predicted": "the",
+      "expected": "Eddie",
+      "correct": false
+    },
+    {
+      "predicted": "man.",
+      "expected": "farmer",
+      "correct": false
+    },
+    {
+      "predicted": "the",
+      "expected": "grief",
+      "correct": false
+    },
+    {
+      "predicted": "going",
+      "expected": "jealous",
+      "correct": false
+    },
+    {
+      "predicted": "baby?\u201d",
+      "expected": "miscarriage",
+      "correct": false
+    },
+    {
+      "predicted": "in",
+      "expected": "invited",
+      "correct": false
+    },
+    {
+      "predicted": "him.",
+      "expected": "Rachel",
+      "correct": false
+    },
+    {
+      "predicted": "the",
+      "expected": "Roman",
+      "correct": false
+    },
+    {
+      "predicted": "good",
+      "expected": "luxury",
+      "correct": false
+    },
+    {
+      "predicted": ",",
+      "expected": "library",
+      "correct": false
+    },
+    {
+      "predicted": "favorite",
+      "expected": "hobbies",
+      "correct": false
+    },
+    {
+      "predicted": "have",
+      "expected": "disappear",
+      "correct": false
+    },
+    {
+      "predicted": "you.\"",
+      "expected": "Martin",
+      "correct": false
+    },
+    {
+      "predicted": "her.",
+      "expected": "Rory",
+      "correct": false
+    },
+    {
+      "predicted": "and",
+      "expected": "Nick",
+      "correct": false
+    },
+    {
+      "predicted": ".",
+      "expected": "increased",
+      "correct": false
+    },
+    {
+      "predicted": "the",
+      "expected": "Noelle",
+      "correct": false
+    },
+    {
+      "predicted": "skin?\"",
+      "expected": "germs",
+      "correct": false
+    },
+    {
+      "predicted": "?\"",
+      "expected": "Bella",
+      "correct": false
+    },
+    {
+      "predicted": "man.",
+      "expected": "Duke",
+      "correct": false
+    },
+    {
+      "predicted": "man.",
+      "expected": "paramedic",
+      "correct": false
+    },
+    {
+      "predicted": "I\u2019m",
+      "expected": "Petr",
+      "correct": false
+    },
+    {
+      "predicted": "him.",
+      "expected": "Zach",
+      "correct": false
+    },
+    {
+      "predicted": "\"foolish\"",
+      "expected": "flower",
+      "correct": false
+    },
+    {
+      "predicted": "I",
+      "expected": "\"Paul",
+      "correct": false
+    },
+    {
+      "predicted": "long",
+      "expected": "savage",
+      "correct": false
+    },
+    {
+      "predicted": "Gaent.",
+      "expected": "Gaent",
+      "correct": false
+    },
+    {
+      "predicted": "and",
+      "expected": "Altair",
+      "correct": false
+    },
+    {
+      "predicted": "door.",
+      "expected": "hatch",
+      "correct": false
+    },
+    {
+      "predicted": "other",
+      "expected": "suitcase",
+      "correct": false
+    },
+    {
+      "predicted": "the",
+      "expected": "Duke",
+      "correct": false
+    },
+    {
+      "predicted": "friend.",
+      "expected": "manager",
+      "correct": false
+    },
+    {
+      "predicted": "I\u2019m",
+      "expected": "Sarah",
+      "correct": false
+    },
+    {
+      "predicted": "desk,",
+      "expected": "frame",
+      "correct": false
+    },
+    {
+      "predicted": "the",
+      "expected": "Huntington",
+      "correct": false
+    },
+    {
+      "predicted": "it.\"",
+      "expected": "Sam",
+      "correct": false
+    },
+    {
+      "predicted": "Vasquez.",
+      "expected": "Vasquez",
+      "correct": false
+    },
+    {
+      "predicted": "lot",
+      "expected": "mud",
+      "correct": false
+    },
+    {
+      "predicted": "room.\"",
+      "expected": "bath",
+      "correct": false
+    },
+    {
+      "predicted": ".",
+      "expected": "gear",
+      "correct": false
+    },
+    {
+      "predicted": "the",
+      "expected": "Ben",
+      "correct": false
+    },
+    {
+      "predicted": "own.",
+      "expected": "coach",
+      "correct": false
+    },
+    {
+      "predicted": "the",
+      "expected": "Caleb",
+      "correct": false
+    },
+    {
+      "predicted": "I\u2019m",
+      "expected": "George",
+      "correct": false
+    },
+    {
+      "predicted": "be",
+      "expected": "rest",
+      "correct": false
+    },
+    {
+      "predicted": "door.",
+      "expected": "bullhorn",
+      "correct": false
+    },
+    {
+      "predicted": ".",
+      "expected": "Rusty",
+      "correct": false
+    },
+    {
+      "predicted": "her.",
+      "expected": "Evan",
+      "correct": false
+    },
+    {
+      "predicted": "door.",
+      "expected": "warehouse",
+      "correct": false
+    },
+    {
+      "predicted": "here.\"",
+      "expected": "first",
+      "correct": false
+    },
+    {
+      "predicted": "the",
+      "expected": "Fane",
+      "correct": false
+    },
+    {
+      "predicted": "best",
+      "expected": "clocks",
+      "correct": false
+    },
+    {
+      "predicted": "in",
+      "expected": "serve",
+      "correct": false
+    },
+    {
+      "predicted": "book.",
+      "expected": "pen",
+      "correct": false
+    },
+    {
+      "predicted": "the",
+      "expected": "Kiyu",
+      "correct": false
+    },
+    {
+      "predicted": "cave.",
+      "expected": "cave",
+      "correct": false
+    },
+    {
+      "predicted": "\u2019s",
+      "expected": "investigation",
+      "correct": false
+    },
+    {
+      "predicted": "menu,\u201d",
+      "expected": "shrimp",
+      "correct": false
+    },
+    {
+      "predicted": "Ronni.",
+      "expected": "Ronni",
+      "correct": false
+    },
+    {
+      "predicted": ".",
+      "expected": "Kimber",
+      "correct": false
+    },
+    {
+      "predicted": "you",
+      "expected": "Sacha",
+      "correct": false
+    },
+    {
+      "predicted": "sins.",
+      "expected": "sins",
+      "correct": false
+    },
+    {
+      "predicted": "and",
+      "expected": "Belgarath",
+      "correct": false
+    },
+    {
+      "predicted": "help",
+      "expected": "die",
+      "correct": false
+    },
+    {
+      "predicted": "time.",
+      "expected": "story",
+      "correct": false
+    },
+    {
+      "predicted": "other",
+      "expected": "easel",
+      "correct": false
+    },
+    {
+      "predicted": "the",
+      "expected": "Gaent",
+      "correct": false
+    },
+    {
+      "predicted": "people",
+      "expected": "pawns",
+      "correct": false
+    },
+    {
+      "predicted": "it.",
+      "expected": "dragons",
+      "correct": false
+    },
+    {
+      "predicted": "her.",
+      "expected": "Audrey",
+      "correct": false
+    },
+    {
+      "predicted": "than",
+      "expected": "poisons",
+      "correct": false
+    },
+    {
+      "predicted": "be",
+      "expected": "agree",
+      "correct": false
+    },
+    {
+      "predicted": "a",
+      "expected": "warm",
+      "correct": false
+    },
+    {
+      "predicted": "badge",
+      "expected": "badge",
+      "correct": true
+    },
+    {
+      "predicted": "good",
+      "expected": "miracle",
+      "correct": false
+    },
+    {
+      "predicted": "you",
+      "expected": "Rosalind",
+      "correct": false
+    },
+    {
+      "predicted": "Syll.",
+      "expected": "Syll",
+      "correct": false
+    },
+    {
+      "predicted": "and",
+      "expected": "Liyra",
+      "correct": false
+    },
+    {
+      "predicted": "Susan.",
+      "expected": "Carley",
+      "correct": false
+    },
+    {
+      "predicted": "he",
+      "expected": "Donald",
+      "correct": false
+    },
+    {
+      "predicted": "I\u2019m",
+      "expected": "Leon",
+      "correct": false
+    },
+    {
+      "predicted": "police.",
+      "expected": "garden",
+      "correct": false
+    },
+    {
+      "predicted": "Movement.",
+      "expected": "Movement",
+      "correct": false
+    },
+    {
+      "predicted": "stream.",
+      "expected": "stream",
+      "correct": false
+    },
+    {
+      "predicted": "the",
+      "expected": "Hannah",
+      "correct": false
+    },
+    {
+      "predicted": "I",
+      "expected": "Banshee",
+      "correct": false
+    },
+    {
+      "predicted": "and",
+      "expected": "Henrik",
+      "correct": false
+    },
+    {
+      "predicted": "therapist?\"",
+      "expected": "therapist",
+      "correct": false
+    },
+    {
+      "predicted": "I'm",
+      "expected": "Jeb",
+      "correct": false
+    },
+    {
+      "predicted": "not",
+      "expected": "injured",
+      "correct": false
+    },
+    {
+      "predicted": "be.",
+      "expected": "prosecute",
+      "correct": false
+    },
+    {
+      "predicted": "the",
+      "expected": "Serena",
+      "correct": false
+    },
+    {
+      "predicted": ".",
+      "expected": "gruffly",
+      "correct": false
+    },
+    {
+      "predicted": "the",
+      "expected": "horses",
+      "correct": false
+    },
+    {
+      "predicted": "wall.",
+      "expected": "immortal",
+      "correct": false
+    },
+    {
+      "predicted": "a",
+      "expected": "teaching",
+      "correct": false
+    },
+    {
+      "predicted": "and",
+      "expected": "Marty",
+      "correct": false
+    },
+    {
+      "predicted": "and",
+      "expected": "William",
+      "correct": false
+    },
+    {
+      "predicted": "house.",
+      "expected": "truck",
+      "correct": false
+    },
+    {
+      "predicted": "to",
+      "expected": "injured",
+      "correct": false
+    },
+    {
+      "predicted": "him.",
+      "expected": "Mack",
+      "correct": false
+    },
+    {
+      "predicted": "door.",
+      "expected": "bonfire",
+      "correct": false
+    },
+    {
+      "predicted": "the",
+      "expected": "Nicholas",
+      "correct": false
+    },
+    {
+      "predicted": "black",
+      "expected": "snake",
+      "correct": false
+    },
+    {
+      "predicted": "death.",
+      "expected": "problems",
+      "correct": false
+    },
+    {
+      "predicted": "other.",
+      "expected": "competition",
+      "correct": false
+    },
+    {
+      "predicted": "a",
+      "expected": "Ariel",
+      "correct": false
+    },
+    {
+      "predicted": "him.",
+      "expected": "Bret",
+      "correct": false
+    },
+    {
+      "predicted": "lot",
+      "expected": "toothbrush",
+      "correct": false
+    },
+    {
+      "predicted": "other",
+      "expected": "foal",
+      "correct": false
+    },
+    {
+      "predicted": "door.",
+      "expected": "shed",
+      "correct": false
+    },
+    {
+      "predicted": "big",
+      "expected": "list",
+      "correct": false
+    },
+    {
+      "predicted": "matter.",
+      "expected": "cut",
+      "correct": false
+    },
+    {
+      "predicted": "I",
+      "expected": "talented",
+      "correct": false
+    },
+    {
+      "predicted": "little",
+      "expected": "duke",
+      "correct": false
+    },
+    {
+      "predicted": "the",
+      "expected": "Warren",
+      "correct": false
+    },
+    {
+      "predicted": "Macklin.",
+      "expected": "Macklin",
+      "correct": false
+    },
+    {
+      "predicted": "new",
+      "expected": "transplant",
+      "correct": false
+    },
+    {
+      "predicted": "time",
+      "expected": "taxi",
+      "correct": false
+    },
+    {
+      "predicted": "St.",
+      "expected": "Bastian",
+      "correct": false
+    },
+    {
+      "predicted": "bridge,",
+      "expected": "web",
+      "correct": false
+    },
+    {
+      "predicted": "a",
+      "expected": "trespassers",
+      "correct": false
+    },
+    {
+      "predicted": "few",
+      "expected": "spare",
+      "correct": false
+    },
+    {
+      "predicted": "Jones.",
+      "expected": "Jones",
+      "correct": false
+    },
+    {
+      "predicted": "day.\"",
+      "expected": "principal",
+      "correct": false
+    },
+    {
+      "predicted": "the",
+      "expected": "Vikus",
+      "correct": false
+    },
+    {
+      "predicted": "new",
+      "expected": "herald",
+      "correct": false
+    },
+    {
+      "predicted": "you.\"",
+      "expected": "Rachel",
+      "correct": false
+    },
+    {
+      "predicted": "and",
+      "expected": "Dieter",
+      "correct": false
+    },
+    {
+      "predicted": "villa,",
+      "expected": "villa",
+      "correct": false
+    },
+    {
+      "predicted": "the",
+      "expected": "Melinda",
+      "correct": false
+    },
+    {
+      "predicted": "other",
+      "expected": "Admiral",
+      "correct": false
+    },
+    {
+      "predicted": "Matilda.",
+      "expected": "Matilda",
+      "correct": false
+    },
+    {
+      "predicted": "\"best",
+      "expected": "star",
+      "correct": false
+    },
+    {
+      "predicted": "the",
+      "expected": "Marilyn",
+      "correct": false
+    },
+    {
+      "predicted": "other",
+      "expected": "purse",
+      "correct": false
+    },
+    {
+      "predicted": "Prince.",
+      "expected": "Prince",
+      "correct": false
+    },
+    {
+      "predicted": "in",
+      "expected": "lost",
+      "correct": false
+    },
+    {
+      "predicted": "other",
+      "expected": "nerves",
+      "correct": false
+    },
+    {
+      "predicted": "the",
+      "expected": "Michael",
+      "correct": false
+    },
+    {
+      "predicted": "her.",
+      "expected": "Gracie",
+      "correct": false
+    },
+    {
+      "predicted": "Nashy.",
+      "expected": "Riley",
+      "correct": false
+    },
+    {
+      "predicted": "new",
+      "expected": "doctor",
+      "correct": false
+    },
+    {
+      "predicted": "of",
+      "expected": "suited",
+      "correct": false
+    },
+    {
+      "predicted": "matter",
+      "expected": "performance",
+      "correct": false
+    },
+    {
+      "predicted": "bowl.",
+      "expected": "bowl",
+      "correct": false
+    },
+    {
+      "predicted": "man?\"",
+      "expected": "Josh",
+      "correct": false
+    },
+    {
+      "predicted": ".",
+      "expected": "Kate",
+      "correct": false
+    },
+    {
+      "predicted": "and",
+      "expected": "Andrew",
+      "correct": false
+    },
+    {
+      "predicted": "the",
+      "expected": "Nicole",
+      "correct": false
+    },
+    {
+      "predicted": "the",
+      "expected": "revenge",
+      "correct": false
+    },
+    {
+      "predicted": "or",
+      "expected": "Doroga",
+      "correct": false
+    }
+  ],
+  "frozen": [
+    {
+      "predicted": "Jason?\"",
+      "expected": "Desiree",
+      "correct": false
+    },
+    {
+      "predicted": "the",
+      "expected": "Martha",
+      "correct": false
+    },
+    {
+      "predicted": "going",
+      "expected": "starving",
+      "correct": false
+    },
+    {
+      "predicted": "button,",
+      "expected": "station",
+      "correct": false
+    },
+    {
+      "predicted": "not",
+      "expected": "complicated",
+      "correct": false
+    },
+    {
+      "predicted": "room.",
+      "expected": "robe",
+      "correct": false
+    },
+    {
+      "predicted": "the",
+      "expected": "Teria",
+      "correct": false
+    },
+    {
+      "predicted": "dress.\u201d",
+      "expected": "scarf",
+      "correct": false
+    },
+    {
+      "predicted": "edge",
+      "expected": "camera",
+      "correct": false
+    },
+    {
+      "predicted": "her.",
+      "expected": "Joel",
+      "correct": false
+    },
+    {
+      "predicted": "and",
+      "expected": "Rose",
+      "correct": false
+    },
+    {
+      "predicted": "her.",
+      "expected": "pregnant",
+      "correct": false
+    },
+    {
+      "predicted": "door.",
+      "expected": "bleachers",
+      "correct": false
+    },
+    {
+      "predicted": "the",
+      "expected": "Arkady",
+      "correct": false
+    },
+    {
+      "predicted": "the",
+      "expected": "politics",
+      "correct": false
+    },
+    {
+      "predicted": "the",
+      "expected": "Ev",
+      "correct": false
+    },
+    {
+      "predicted": "desk.",
+      "expected": "drapes",
+      "correct": false
+    },
+    {
+      "predicted": ".",
+      "expected": "caring",
+      "correct": false
+    },
+    {
+      "predicted": "\u2019s",
+      "expected": "thunked",
+      "correct": false
+    },
+    {
+      "predicted": "side",
+      "expected": "ring",
+      "correct": false
+    },
+    {
+      "predicted": ".",
+      "expected": "scissors",
+      "correct": false
+    },
+    {
+      "predicted": "carriage.",
+      "expected": "carriage",
+      "correct": false
+    },
+    {
+      "predicted": "truck.",
+      "expected": "wire",
+      "correct": false
+    },
+    {
+      "predicted": "the",
+      "expected": "Caitlyn",
+      "correct": false
+    },
+    {
+      "predicted": "Hugo.",
+      "expected": "Hugo",
+      "correct": false
+    },
+    {
+      "predicted": "end",
+      "expected": "tree",
+      "correct": false
+    },
+    {
+      "predicted": ".",
+      "expected": "magic",
+      "correct": false
+    },
+    {
+      "predicted": "the",
+      "expected": "Yana",
+      "correct": false
+    },
+    {
+      "predicted": "and",
+      "expected": "Beth",
+      "correct": false
+    },
+    {
+      "predicted": "whole",
+      "expected": "grapes",
+      "correct": false
+    },
+    {
+      "predicted": "house.\u201d",
+      "expected": "field",
+      "correct": false
+    },
+    {
+      "predicted": "her.",
+      "expected": "Savannah",
+      "correct": false
+    },
+    {
+      "predicted": "the",
+      "expected": "Roland",
+      "correct": false
+    },
+    {
+      "predicted": "place",
+      "expected": "studio",
+      "correct": false
+    },
+    {
+      "predicted": "lot",
+      "expected": "bear",
+      "correct": false
+    },
+    {
+      "predicted": "the",
+      "expected": "Hank",
+      "correct": false
+    },
+    {
+      "predicted": "door.",
+      "expected": "quilt",
+      "correct": false
+    },
+    {
+      "predicted": "house.\u201d",
+      "expected": "compound",
+      "correct": false
+    },
+    {
+      "predicted": "to",
+      "expected": "names",
+      "correct": false
+    },
+    {
+      "predicted": "statue.",
+      "expected": "statue",
+      "correct": false
+    },
+    {
+      "predicted": "I\u2019m",
+      "expected": "Toryn",
+      "correct": false
+    },
+    {
+      "predicted": "and",
+      "expected": "Theo",
+      "correct": false
+    },
+    {
+      "predicted": "and",
+      "expected": "Mom",
+      "correct": false
+    },
+    {
+      "predicted": "but",
+      "expected": "Spencer",
+      "correct": false
+    },
+    {
+      "predicted": "fault,",
+      "expected": "shrink",
+      "correct": false
+    },
+    {
+      "predicted": "and",
+      "expected": "Pat",
+      "correct": false
+    },
+    {
+      "predicted": "the",
+      "expected": "Hank",
+      "correct": false
+    },
+    {
+      "predicted": "end.\u201d",
+      "expected": "outpost",
+      "correct": false
+    },
+    {
+      "predicted": "?",
+      "expected": "ahead",
+      "correct": false
+    },
+    {
+      "predicted": "fault.\u201d",
+      "expected": "boat",
+      "correct": false
+    },
+    {
+      "predicted": "her?",
+      "expected": "Betsy",
+      "correct": false
+    },
+    {
+      "predicted": "the",
+      "expected": "Vikus",
+      "correct": false
+    },
+    {
+      "predicted": "but",
+      "expected": "Skye",
+      "correct": false
+    },
+    {
+      "predicted": "\u201cI\u2019m",
+      "expected": "truth",
+      "correct": false
+    },
+    {
+      "predicted": "Holly.",
+      "expected": "Stephanie",
+      "correct": false
+    },
+    {
+      "predicted": "I'll",
+      "expected": "Brian",
+      "correct": false
+    },
+    {
+      "predicted": "face.",
+      "expected": "costume",
+      "correct": false
+    },
+    {
+      "predicted": "the",
+      "expected": "Bob",
+      "correct": false
+    },
+    {
+      "predicted": "of",
+      "expected": "Terran",
+      "correct": false
+    },
+    {
+      "predicted": "a",
+      "expected": "understanding",
+      "correct": false
+    },
+    {
+      "predicted": "house.",
+      "expected": "wagon",
+      "correct": false
+    },
+    {
+      "predicted": "have",
+      "expected": "drink",
+      "correct": false
+    },
+    {
+      "predicted": "to",
+      "expected": "erased",
+      "correct": false
+    },
+    {
+      "predicted": "Vega.",
+      "expected": "Ana",
+      "correct": false
+    },
+    {
+      "predicted": "a",
+      "expected": "adopted",
+      "correct": false
+    },
+    {
+      "predicted": "squirrel",
+      "expected": "squirrel",
+      "correct": true
+    },
+    {
+      "predicted": "chance",
+      "expected": "jury",
+      "correct": false
+    },
+    {
+      "predicted": "me.",
+      "expected": "Rafe",
+      "correct": false
+    },
+    {
+      "predicted": "the",
+      "expected": "Coin",
+      "correct": false
+    },
+    {
+      "predicted": "the",
+      "expected": "Howard",
+      "correct": false
+    },
+    {
+      "predicted": "but",
+      "expected": "Ava",
+      "correct": false
+    },
+    {
+      "predicted": "new",
+      "expected": "catalog",
+      "correct": false
+    },
+    {
+      "predicted": "same",
+      "expected": "dress",
+      "correct": false
+    },
+    {
+      "predicted": "me.\"",
+      "expected": "teaching",
+      "correct": false
+    },
+    {
+      "predicted": "have",
+      "expected": "forget",
+      "correct": false
+    },
+    {
+      "predicted": "the",
+      "expected": "Richie",
+      "correct": false
+    },
+    {
+      "predicted": "clothes.\"",
+      "expected": "clothes",
+      "correct": false
+    },
+    {
+      "predicted": "dragon.",
+      "expected": "Darkling",
+      "correct": false
+    },
+    {
+      "predicted": ".\"",
+      "expected": "face",
+      "correct": false
+    },
+    {
+      "predicted": "her.",
+      "expected": "Hunter",
+      "correct": false
+    },
+    {
+      "predicted": "longer",
+      "expected": "animal",
+      "correct": false
+    },
+    {
+      "predicted": "it.",
+      "expected": "Calvin",
+      "correct": false
+    },
+    {
+      "predicted": "of",
+      "expected": "building",
+      "correct": false
+    },
+    {
+      "predicted": "and",
+      "expected": "Alonzo",
+      "correct": false
+    },
+    {
+      "predicted": "the",
+      "expected": "Bill",
+      "correct": false
+    },
+    {
+      "predicted": "the",
+      "expected": "Becky",
+      "correct": false
+    },
+    {
+      "predicted": "girl.",
+      "expected": "girl",
+      "correct": false
+    },
+    {
+      "predicted": "?\u201d",
+      "expected": "Adair",
+      "correct": false
+    },
+    {
+      "predicted": "Dane,",
+      "expected": "Dane",
+      "correct": false
+    },
+    {
+      "predicted": "the",
+      "expected": "Raych",
+      "correct": false
+    },
+    {
+      "predicted": "you're",
+      "expected": "Jenna",
+      "correct": false
+    },
+    {
+      "predicted": "smile.",
+      "expected": "whip",
+      "correct": false
+    },
+    {
+      "predicted": ".\u201d",
+      "expected": "already",
+      "correct": false
+    },
+    {
+      "predicted": "\u201cM\u201d",
+      "expected": "\u2018leader",
+      "correct": false
+    },
+    {
+      "predicted": "city.",
+      "expected": "elevator",
+      "correct": false
+    },
+    {
+      "predicted": "her?",
+      "expected": "Mike",
+      "correct": false
+    },
+    {
+      "predicted": "not",
+      "expected": "stubborn",
+      "correct": false
+    },
+    {
+      "predicted": "I",
+      "expected": "Bubba",
+      "correct": false
+    },
+    {
+      "predicted": "first",
+      "expected": "gang",
+      "correct": false
+    },
+    {
+      "predicted": "but",
+      "expected": "Tina",
+      "correct": false
+    },
+    {
+      "predicted": "and",
+      "expected": "Holly",
+      "correct": false
+    },
+    {
+      "predicted": "I'm",
+      "expected": "Leon",
+      "correct": false
+    },
+    {
+      "predicted": "Gregor.",
+      "expected": "Mareth",
+      "correct": false
+    },
+    {
+      "predicted": "a",
+      "expected": "hours",
+      "correct": false
+    },
+    {
+      "predicted": "but",
+      "expected": "Damon",
+      "correct": false
+    },
+    {
+      "predicted": "the",
+      "expected": "Harley",
+      "correct": false
+    },
+    {
+      "predicted": "\u201c\u2018\u2018\u2018\u2018\u2018\u2018\u2018\u2018",
+      "expected": "\u201cSal",
+      "correct": false
+    },
+    {
+      "predicted": "the",
+      "expected": "arguing",
+      "correct": false
+    },
+    {
+      "predicted": "but",
+      "expected": "Lucas",
+      "correct": false
+    },
+    {
+      "predicted": "the",
+      "expected": "Olivia",
+      "correct": false
+    },
+    {
+      "predicted": "the",
+      "expected": "Dee",
+      "correct": false
+    },
+    {
+      "predicted": "chore.\u201d",
+      "expected": "chore",
+      "correct": false
+    },
+    {
+      "predicted": "room?\u201d",
+      "expected": "safe",
+      "correct": false
+    },
+    {
+      "predicted": "go.\u201d",
+      "expected": "fight",
+      "correct": false
+    },
+    {
+      "predicted": ".\"",
+      "expected": "willingly",
+      "correct": false
+    },
+    {
+      "predicted": "made.",
+      "expected": "faced",
+      "correct": false
+    },
+    {
+      "predicted": "the",
+      "expected": "Demo",
+      "correct": false
+    },
+    {
+      "predicted": "Cynthia.",
+      "expected": "Desmond",
+      "correct": false
+    },
+    {
+      "predicted": "and",
+      "expected": "Ethan",
+      "correct": false
+    },
+    {
+      "predicted": "the",
+      "expected": "Twitchtip",
+      "correct": false
+    },
+    {
+      "predicted": "a",
+      "expected": "related",
+      "correct": false
+    },
+    {
+      "predicted": "the",
+      "expected": "Roke",
+      "correct": false
+    },
+    {
+      "predicted": "lot.\u201d",
+      "expected": "jackpot",
+      "correct": false
+    },
+    {
+      "predicted": "room.",
+      "expected": "cards",
+      "correct": false
+    },
+    {
+      "predicted": "be",
+      "expected": "return",
+      "correct": false
+    },
+    {
+      "predicted": "Kress,",
+      "expected": "Wo",
+      "correct": false
+    },
+    {
+      "predicted": "her.",
+      "expected": "Shirley",
+      "correct": false
+    },
+    {
+      "predicted": "good",
+      "expected": "coward",
+      "correct": false
+    },
+    {
+      "predicted": "floor.",
+      "expected": "catwalk",
+      "correct": false
+    },
+    {
+      "predicted": "the",
+      "expected": "werewolves",
+      "correct": false
+    },
+    {
+      "predicted": "commodity",
+      "expected": "commodity",
+      "correct": true
+    },
+    {
+      "predicted": "the",
+      "expected": "Violet",
+      "correct": false
+    },
+    {
+      "predicted": "body.",
+      "expected": "cell",
+      "correct": false
+    },
+    {
+      "predicted": "world,",
+      "expected": "Galaxy",
+      "correct": false
+    },
+    {
+      "predicted": "little.",
+      "expected": "pill",
+      "correct": false
+    },
+    {
+      "predicted": "?\u201d",
+      "expected": "pastor",
+      "correct": false
+    },
+    {
+      "predicted": "Jane.",
+      "expected": "Colleen",
+      "correct": false
+    },
+    {
+      "predicted": "I'll",
+      "expected": "Frost",
+      "correct": false
+    },
+    {
+      "predicted": "and",
+      "expected": "Anne",
+      "correct": false
+    },
+    {
+      "predicted": "but",
+      "expected": "Dex",
+      "correct": false
+    },
+    {
+      "predicted": "the",
+      "expected": "Oregon",
+      "correct": false
+    },
+    {
+      "predicted": "Jackie.",
+      "expected": "Jackie",
+      "correct": false
+    },
+    {
+      "predicted": "of",
+      "expected": "evolved",
+      "correct": false
+    },
+    {
+      "predicted": "but",
+      "expected": "Father",
+      "correct": false
+    },
+    {
+      "predicted": "good",
+      "expected": "thought",
+      "correct": false
+    },
+    {
+      "predicted": "church.",
+      "expected": "convent",
+      "correct": false
+    },
+    {
+      "predicted": "Gregor.",
+      "expected": "Ares",
+      "correct": false
+    },
+    {
+      "predicted": "new",
+      "expected": "student",
+      "correct": false
+    },
+    {
+      "predicted": "been",
+      "expected": "agree",
+      "correct": false
+    },
+    {
+      "predicted": "going",
+      "expected": "able",
+      "correct": false
+    },
+    {
+      "predicted": "man.",
+      "expected": "warlord",
+      "correct": false
+    },
+    {
+      "predicted": ".",
+      "expected": "crumbling",
+      "correct": false
+    },
+    {
+      "predicted": "the",
+      "expected": "Rusty",
+      "correct": false
+    },
+    {
+      "predicted": "a",
+      "expected": "watched",
+      "correct": false
+    },
+    {
+      "predicted": "the",
+      "expected": "Dylan",
+      "correct": false
+    },
+    {
+      "predicted": "the",
+      "expected": "Walter",
+      "correct": false
+    },
+    {
+      "predicted": "own",
+      "expected": "image",
+      "correct": false
+    },
+    {
+      "predicted": "the",
+      "expected": "Denver",
+      "correct": false
+    },
+    {
+      "predicted": "Carley,",
+      "expected": "Carley",
+      "correct": false
+    },
+    {
+      "predicted": "to",
+      "expected": "stunned",
+      "correct": false
+    },
+    {
+      "predicted": "Simmons.",
+      "expected": "Simmons",
+      "correct": false
+    },
+    {
+      "predicted": "and",
+      "expected": "Daniel",
+      "correct": false
+    },
+    {
+      "predicted": "see",
+      "expected": "Karyn",
+      "correct": false
+    },
+    {
+      "predicted": "scale.",
+      "expected": "dragon",
+      "correct": false
+    },
+    {
+      "predicted": "Harlin.",
+      "expected": "Harlin",
+      "correct": false
+    },
+    {
+      "predicted": "he",
+      "expected": "zombies",
+      "correct": false
+    },
+    {
+      "predicted": "it.",
+      "expected": "homework",
+      "correct": false
+    },
+    {
+      "predicted": "crowd.",
+      "expected": "platter",
+      "correct": false
+    },
+    {
+      "predicted": "bus",
+      "expected": "bus",
+      "correct": true
+    },
+    {
+      "predicted": "a",
+      "expected": "Luce",
+      "correct": false
+    },
+    {
+      "predicted": "the",
+      "expected": "Washington",
+      "correct": false
+    },
+    {
+      "predicted": "me.",
+      "expected": "Jed",
+      "correct": false
+    },
+    {
+      "predicted": "end",
+      "expected": "library",
+      "correct": false
+    },
+    {
+      "predicted": "Tim,\"",
+      "expected": "Tim",
+      "correct": false
+    },
+    {
+      "predicted": "the",
+      "expected": "Borneo",
+      "correct": false
+    },
+    {
+      "predicted": "it.",
+      "expected": "bartending",
+      "correct": false
+    },
+    {
+      "predicted": "Elena.",
+      "expected": "Elena",
+      "correct": false
+    },
+    {
+      "predicted": "trusted.",
+      "expected": "saved",
+      "correct": false
+    },
+    {
+      "predicted": ".\u201d",
+      "expected": "Momma",
+      "correct": false
+    },
+    {
+      "predicted": "the",
+      "expected": "Aaron",
+      "correct": false
+    },
+    {
+      "predicted": "lot",
+      "expected": "type",
+      "correct": false
+    },
+    {
+      "predicted": "the",
+      "expected": "Cash",
+      "correct": false
+    },
+    {
+      "predicted": "\u201d",
+      "expected": "Horace",
+      "correct": false
+    },
+    {
+      "predicted": "her.",
+      "expected": "Donnica",
+      "correct": false
+    },
+    {
+      "predicted": "I'm",
+      "expected": "Drew",
+      "correct": false
+    },
+    {
+      "predicted": "boat.",
+      "expected": "cave",
+      "correct": false
+    },
+    {
+      "predicted": "good",
+      "expected": "recipe",
+      "correct": false
+    },
+    {
+      "predicted": "the",
+      "expected": "Amber",
+      "correct": false
+    },
+    {
+      "predicted": "\u201cno\u201d.\u201d",
+      "expected": "date",
+      "correct": false
+    },
+    {
+      "predicted": "the",
+      "expected": "Ned",
+      "correct": false
+    },
+    {
+      "predicted": "the",
+      "expected": "Fabian",
+      "correct": false
+    },
+    {
+      "predicted": "be",
+      "expected": "survive",
+      "correct": false
+    },
+    {
+      "predicted": "right",
+      "expected": "warrant",
+      "correct": false
+    },
+    {
+      "predicted": "life,",
+      "expected": "crew",
+      "correct": false
+    },
+    {
+      "predicted": "sky.",
+      "expected": "lab",
+      "correct": false
+    },
+    {
+      "predicted": "fact",
+      "expected": "cupcake",
+      "correct": false
+    },
+    {
+      "predicted": "not",
+      "expected": "perfect",
+      "correct": false
+    },
+    {
+      "predicted": "Salzella.",
+      "expected": "Salzella",
+      "correct": false
+    },
+    {
+      "predicted": "end",
+      "expected": "crater",
+      "correct": false
+    },
+    {
+      "predicted": "park.\u201d",
+      "expected": "apartment",
+      "correct": false
+    },
+    {
+      "predicted": "and",
+      "expected": "Tom",
+      "correct": false
+    },
+    {
+      "predicted": "!\u201d",
+      "expected": "Chad",
+      "correct": false
+    },
+    {
+      "predicted": ".00.00.00.00.00",
+      "expected": "inches",
+      "correct": false
+    },
+    {
+      "predicted": "?",
+      "expected": "matter",
+      "correct": false
+    },
+    {
+      "predicted": "he",
+      "expected": "truck",
+      "correct": false
+    },
+    {
+      "predicted": "but",
+      "expected": "Mark",
+      "correct": false
+    },
+    {
+      "predicted": "single",
+      "expected": "wardrobe",
+      "correct": false
+    },
+    {
+      "predicted": "you",
+      "expected": "Paul",
+      "correct": false
+    },
+    {
+      "predicted": "insurance?\"",
+      "expected": "insurance",
+      "correct": false
+    },
+    {
+      "predicted": "Duke,",
+      "expected": "Duke",
+      "correct": false
+    },
+    {
+      "predicted": "boat,",
+      "expected": "boat",
+      "correct": false
+    },
+    {
+      "predicted": "the",
+      "expected": "Charon",
+      "correct": false
+    },
+    {
+      "predicted": "a",
+      "expected": "Airi",
+      "correct": false
+    },
+    {
+      "predicted": "I'm",
+      "expected": "Carlos",
+      "correct": false
+    },
+    {
+      "predicted": "room.",
+      "expected": "sanctuary",
+      "correct": false
+    },
+    {
+      "predicted": "but",
+      "expected": "Chrissy",
+      "correct": false
+    },
+    {
+      "predicted": ".\u201d",
+      "expected": "Ty",
+      "correct": false
+    },
+    {
+      "predicted": "he\u2019s",
+      "expected": "Peter",
+      "correct": false
+    },
+    {
+      "predicted": "the",
+      "expected": "Tuscany",
+      "correct": false
+    },
+    {
+      "predicted": "world.",
+      "expected": "vase",
+      "correct": false
+    },
+    {
+      "predicted": "the",
+      "expected": "Lissa",
+      "correct": false
+    },
+    {
+      "predicted": "have",
+      "expected": "drown",
+      "correct": false
+    },
+    {
+      "predicted": "anchor.",
+      "expected": "anchor",
+      "correct": false
+    },
+    {
+      "predicted": "doctor.",
+      "expected": "hospital",
+      "correct": false
+    },
+    {
+      "predicted": "and",
+      "expected": "Sarah",
+      "correct": false
+    },
+    {
+      "predicted": "be",
+      "expected": "heal",
+      "correct": false
+    },
+    {
+      "predicted": ".",
+      "expected": "Blake",
+      "correct": false
+    },
+    {
+      "predicted": "chair.",
+      "expected": "sketch",
+      "correct": false
+    },
+    {
+      "predicted": "back.\u201d",
+      "expected": "Bonnie",
+      "correct": false
+    },
+    {
+      "predicted": "table.",
+      "expected": "tree",
+      "correct": false
+    },
+    {
+      "predicted": "next.\"",
+      "expected": "clock",
+      "correct": false
+    },
+    {
+      "predicted": "the",
+      "expected": "Alan",
+      "correct": false
+    },
+    {
+      "predicted": "a",
+      "expected": "Nicholas",
+      "correct": false
+    },
+    {
+      "predicted": "chair.",
+      "expected": "margarita",
+      "correct": false
+    },
+    {
+      "predicted": "people",
+      "expected": "opportunity",
+      "correct": false
+    },
+    {
+      "predicted": "best",
+      "expected": "floats",
+      "correct": false
+    },
+    {
+      "predicted": "and",
+      "expected": "Hank",
+      "correct": false
+    },
+    {
+      "predicted": "her.",
+      "expected": "Otto",
+      "correct": false
+    },
+    {
+      "predicted": "his",
+      "expected": "blue",
+      "correct": false
+    },
+    {
+      "predicted": "towers,",
+      "expected": "towers",
+      "correct": false
+    },
+    {
+      "predicted": "can't",
+      "expected": "trust",
+      "correct": false
+    },
+    {
+      "predicted": "the",
+      "expected": "Torret",
+      "correct": false
+    },
+    {
+      "predicted": "other",
+      "expected": "road",
+      "correct": false
+    },
+    {
+      "predicted": "the",
+      "expected": "Andre",
+      "correct": false
+    },
+    {
+      "predicted": "food.",
+      "expected": "home",
+      "correct": false
+    },
+    {
+      "predicted": "people",
+      "expected": "captain",
+      "correct": false
+    },
+    {
+      "predicted": "world?\u201d",
+      "expected": "watch",
+      "correct": false
+    },
+    {
+      "predicted": "psychiatrist\u2019s",
+      "expected": "psychiatrist",
+      "correct": false
+    },
+    {
+      "predicted": "the",
+      "expected": "Eddie",
+      "correct": false
+    },
+    {
+      "predicted": "man.",
+      "expected": "farmer",
+      "correct": false
+    },
+    {
+      "predicted": "my",
+      "expected": "grief",
+      "correct": false
+    },
+    {
+      "predicted": "going",
+      "expected": "jealous",
+      "correct": false
+    },
+    {
+      "predicted": "baby?\u201d",
+      "expected": "miscarriage",
+      "correct": false
+    },
+    {
+      "predicted": "in",
+      "expected": "invited",
+      "correct": false
+    },
+    {
+      "predicted": "her.",
+      "expected": "Rachel",
+      "correct": false
+    },
+    {
+      "predicted": "the",
+      "expected": "Roman",
+      "correct": false
+    },
+    {
+      "predicted": "good",
+      "expected": "luxury",
+      "correct": false
+    },
+    {
+      "predicted": ",",
+      "expected": "library",
+      "correct": false
+    },
+    {
+      "predicted": "favorite",
+      "expected": "hobbies",
+      "correct": false
+    },
+    {
+      "predicted": "have",
+      "expected": "disappear",
+      "correct": false
+    },
+    {
+      "predicted": "you.\"",
+      "expected": "Martin",
+      "correct": false
+    },
+    {
+      "predicted": "a",
+      "expected": "Rory",
+      "correct": false
+    },
+    {
+      "predicted": "and",
+      "expected": "Nick",
+      "correct": false
+    },
+    {
+      "predicted": ".",
+      "expected": "increased",
+      "correct": false
+    },
+    {
+      "predicted": "the",
+      "expected": "Noelle",
+      "correct": false
+    },
+    {
+      "predicted": "skin?\"",
+      "expected": "germs",
+      "correct": false
+    },
+    {
+      "predicted": "?\"",
+      "expected": "Bella",
+      "correct": false
+    },
+    {
+      "predicted": "man.",
+      "expected": "Duke",
+      "correct": false
+    },
+    {
+      "predicted": "man.",
+      "expected": "paramedic",
+      "correct": false
+    },
+    {
+      "predicted": "I\u2019m",
+      "expected": "Petr",
+      "correct": false
+    },
+    {
+      "predicted": "him.",
+      "expected": "Zach",
+      "correct": false
+    },
+    {
+      "predicted": "\"fascist\"",
+      "expected": "flower",
+      "correct": false
+    },
+    {
+      "predicted": "I",
+      "expected": "\"Paul",
+      "correct": false
+    },
+    {
+      "predicted": "long",
+      "expected": "savage",
+      "correct": false
+    },
+    {
+      "predicted": "Gaent.",
+      "expected": "Gaent",
+      "correct": false
+    },
+    {
+      "predicted": "and",
+      "expected": "Altair",
+      "correct": false
+    },
+    {
+      "predicted": "door.",
+      "expected": "hatch",
+      "correct": false
+    },
+    {
+      "predicted": "other",
+      "expected": "suitcase",
+      "correct": false
+    },
+    {
+      "predicted": "the",
+      "expected": "Duke",
+      "correct": false
+    },
+    {
+      "predicted": "friend\u2019s",
+      "expected": "manager",
+      "correct": false
+    },
+    {
+      "predicted": "\u201cI\u2019m",
+      "expected": "Sarah",
+      "correct": false
+    },
+    {
+      "predicted": "desk,",
+      "expected": "frame",
+      "correct": false
+    },
+    {
+      "predicted": "the",
+      "expected": "Huntington",
+      "correct": false
+    },
+    {
+      "predicted": "it,",
+      "expected": "Sam",
+      "correct": false
+    },
+    {
+      "predicted": "Vasquez.",
+      "expected": "Vasquez",
+      "correct": false
+    },
+    {
+      "predicted": "lot",
+      "expected": "mud",
+      "correct": false
+    },
+    {
+      "predicted": "room.\"",
+      "expected": "bath",
+      "correct": false
+    },
+    {
+      "predicted": ".",
+      "expected": "gear",
+      "correct": false
+    },
+    {
+      "predicted": "the",
+      "expected": "Ben",
+      "correct": false
+    },
+    {
+      "predicted": "own.",
+      "expected": "coach",
+      "correct": false
+    },
+    {
+      "predicted": "the",
+      "expected": "Caleb",
+      "correct": false
+    },
+    {
+      "predicted": "I\u2019m",
+      "expected": "George",
+      "correct": false
+    },
+    {
+      "predicted": "be",
+      "expected": "rest",
+      "correct": false
+    },
+    {
+      "predicted": "door.",
+      "expected": "bullhorn",
+      "correct": false
+    },
+    {
+      "predicted": ".",
+      "expected": "Rusty",
+      "correct": false
+    },
+    {
+      "predicted": "her.",
+      "expected": "Evan",
+      "correct": false
+    },
+    {
+      "predicted": "door.",
+      "expected": "warehouse",
+      "correct": false
+    },
+    {
+      "predicted": "here.\"",
+      "expected": "first",
+      "correct": false
+    },
+    {
+      "predicted": "the",
+      "expected": "Fane",
+      "correct": false
+    },
+    {
+      "predicted": "room.",
+      "expected": "clocks",
+      "correct": false
+    },
+    {
+      "predicted": ".\u201d",
+      "expected": "serve",
+      "correct": false
+    },
+    {
+      "predicted": "book.",
+      "expected": "pen",
+      "correct": false
+    },
+    {
+      "predicted": "the",
+      "expected": "Kiyu",
+      "correct": false
+    },
+    {
+      "predicted": "world.",
+      "expected": "cave",
+      "correct": false
+    },
+    {
+      "predicted": "\u2019s",
+      "expected": "investigation",
+      "correct": false
+    },
+    {
+      "predicted": "menu,\u201d",
+      "expected": "shrimp",
+      "correct": false
+    },
+    {
+      "predicted": "Ronni.",
+      "expected": "Ronni",
+      "correct": false
+    },
+    {
+      "predicted": ".",
+      "expected": "Kimber",
+      "correct": false
+    },
+    {
+      "predicted": "I\u2019m",
+      "expected": "Sacha",
+      "correct": false
+    },
+    {
+      "predicted": "sins.",
+      "expected": "sins",
+      "correct": false
+    },
+    {
+      "predicted": "and",
+      "expected": "Belgarath",
+      "correct": false
+    },
+    {
+      "predicted": "help",
+      "expected": "die",
+      "correct": false
+    },
+    {
+      "predicted": "time.",
+      "expected": "story",
+      "correct": false
+    },
+    {
+      "predicted": "other",
+      "expected": "easel",
+      "correct": false
+    },
+    {
+      "predicted": "the",
+      "expected": "Gaent",
+      "correct": false
+    },
+    {
+      "predicted": "people",
+      "expected": "pawns",
+      "correct": false
+    },
+    {
+      "predicted": "it.\u201d",
+      "expected": "dragons",
+      "correct": false
+    },
+    {
+      "predicted": "her.",
+      "expected": "Audrey",
+      "correct": false
+    },
+    {
+      "predicted": "than",
+      "expected": "poisons",
+      "correct": false
+    },
+    {
+      "predicted": "be",
+      "expected": "agree",
+      "correct": false
+    },
+    {
+      "predicted": "a",
+      "expected": "warm",
+      "correct": false
+    },
+    {
+      "predicted": "badge",
+      "expected": "badge",
+      "correct": true
+    },
+    {
+      "predicted": "good",
+      "expected": "miracle",
+      "correct": false
+    },
+    {
+      "predicted": "I",
+      "expected": "Rosalind",
+      "correct": false
+    },
+    {
+      "predicted": "Syll.",
+      "expected": "Syll",
+      "correct": false
+    },
+    {
+      "predicted": "and",
+      "expected": "Liyra",
+      "correct": false
+    },
+    {
+      "predicted": "Susan.",
+      "expected": "Carley",
+      "correct": false
+    },
+    {
+      "predicted": "he",
+      "expected": "Donald",
+      "correct": false
+    },
+    {
+      "predicted": "I\u2019m",
+      "expected": "Leon",
+      "correct": false
+    },
+    {
+      "predicted": "police.",
+      "expected": "garden",
+      "correct": false
+    },
+    {
+      "predicted": "Movement.",
+      "expected": "Movement",
+      "correct": false
+    },
+    {
+      "predicted": "stream.",
+      "expected": "stream",
+      "correct": false
+    },
+    {
+      "predicted": "the",
+      "expected": "Hannah",
+      "correct": false
+    },
+    {
+      "predicted": "I\u2019m",
+      "expected": "Banshee",
+      "correct": false
+    },
+    {
+      "predicted": "and",
+      "expected": "Henrik",
+      "correct": false
+    },
+    {
+      "predicted": "therapist?\"",
+      "expected": "therapist",
+      "correct": false
+    },
+    {
+      "predicted": "I'm",
+      "expected": "Jeb",
+      "correct": false
+    },
+    {
+      "predicted": "not",
+      "expected": "injured",
+      "correct": false
+    },
+    {
+      "predicted": "do.\u201d",
+      "expected": "prosecute",
+      "correct": false
+    },
+    {
+      "predicted": "the",
+      "expected": "Serena",
+      "correct": false
+    },
+    {
+      "predicted": ".",
+      "expected": "gruffly",
+      "correct": false
+    },
+    {
+      "predicted": "the",
+      "expected": "horses",
+      "correct": false
+    },
+    {
+      "predicted": "wall.",
+      "expected": "immortal",
+      "correct": false
+    },
+    {
+      "predicted": "a",
+      "expected": "teaching",
+      "correct": false
+    },
+    {
+      "predicted": "and",
+      "expected": "Marty",
+      "correct": false
+    },
+    {
+      "predicted": "and",
+      "expected": "William",
+      "correct": false
+    },
+    {
+      "predicted": "house.",
+      "expected": "truck",
+      "correct": false
+    },
+    {
+      "predicted": "to",
+      "expected": "injured",
+      "correct": false
+    },
+    {
+      "predicted": "him.",
+      "expected": "Mack",
+      "correct": false
+    },
+    {
+      "predicted": "door.",
+      "expected": "bonfire",
+      "correct": false
+    },
+    {
+      "predicted": "the",
+      "expected": "Nicholas",
+      "correct": false
+    },
+    {
+      "predicted": "black",
+      "expected": "snake",
+      "correct": false
+    },
+    {
+      "predicted": "death.",
+      "expected": "problems",
+      "correct": false
+    },
+    {
+      "predicted": "other.",
+      "expected": "competition",
+      "correct": false
+    },
+    {
+      "predicted": "a",
+      "expected": "Ariel",
+      "correct": false
+    },
+    {
+      "predicted": "him.",
+      "expected": "Bret",
+      "correct": false
+    },
+    {
+      "predicted": "lot.",
+      "expected": "toothbrush",
+      "correct": false
+    },
+    {
+      "predicted": "other.",
+      "expected": "foal",
+      "correct": false
+    },
+    {
+      "predicted": "door.\u201d",
+      "expected": "shed",
+      "correct": false
+    },
+    {
+      "predicted": "positive",
+      "expected": "list",
+      "correct": false
+    },
+    {
+      "predicted": "matter.\u201d",
+      "expected": "cut",
+      "correct": false
+    },
+    {
+      "predicted": "I",
+      "expected": "talented",
+      "correct": false
+    },
+    {
+      "predicted": "thebes.",
+      "expected": "duke",
+      "correct": false
+    },
+    {
+      "predicted": "the",
+      "expected": "Warren",
+      "correct": false
+    },
+    {
+      "predicted": "Macklin,",
+      "expected": "Macklin",
+      "correct": false
+    },
+    {
+      "predicted": "lot",
+      "expected": "transplant",
+      "correct": false
+    },
+    {
+      "predicted": "time",
+      "expected": "taxi",
+      "correct": false
+    },
+    {
+      "predicted": "the",
+      "expected": "Bastian",
+      "correct": false
+    },
+    {
+      "predicted": "hole,",
+      "expected": "web",
+      "correct": false
+    },
+    {
+      "predicted": "a",
+      "expected": "trespassers",
+      "correct": false
+    },
+    {
+      "predicted": "bit",
+      "expected": "spare",
+      "correct": false
+    },
+    {
+      "predicted": "Jones.",
+      "expected": "Jones",
+      "correct": false
+    },
+    {
+      "predicted": "day,",
+      "expected": "principal",
+      "correct": false
+    },
+    {
+      "predicted": "Vikus.",
+      "expected": "Vikus",
+      "correct": false
+    },
+    {
+      "predicted": "new",
+      "expected": "herald",
+      "correct": false
+    },
+    {
+      "predicted": "you.\"",
+      "expected": "Rachel",
+      "correct": false
+    },
+    {
+      "predicted": "and",
+      "expected": "Dieter",
+      "correct": false
+    },
+    {
+      "predicted": "villa,\u201d",
+      "expected": "villa",
+      "correct": false
+    },
+    {
+      "predicted": "the",
+      "expected": "Melinda",
+      "correct": false
+    },
+    {
+      "predicted": "other",
+      "expected": "Admiral",
+      "correct": false
+    },
+    {
+      "predicted": "Matilda.",
+      "expected": "Matilda",
+      "correct": false
+    },
+    {
+      "predicted": "\"tortist\"",
+      "expected": "star",
+      "correct": false
+    },
+    {
+      "predicted": "the",
+      "expected": "Marilyn",
+      "correct": false
+    },
+    {
+      "predicted": "other",
+      "expected": "purse",
+      "correct": false
+    },
+    {
+      "predicted": "Prince.",
+      "expected": "Prince",
+      "correct": false
+    },
+    {
+      "predicted": "in",
+      "expected": "lost",
+      "correct": false
+    },
+    {
+      "predicted": "other",
+      "expected": "nerves",
+      "correct": false
+    },
+    {
+      "predicted": "the",
+      "expected": "Michael",
+      "correct": false
+    },
+    {
+      "predicted": "her",
+      "expected": "Gracie",
+      "correct": false
+    },
+    {
+      "predicted": "Nashy,",
+      "expected": "Riley",
+      "correct": false
+    },
+    {
+      "predicted": "new",
+      "expected": "doctor",
+      "correct": false
+    },
+    {
+      "predicted": "of",
+      "expected": "suited",
+      "correct": false
+    },
+    {
+      "predicted": "good",
+      "expected": "performance",
+      "correct": false
+    },
+    {
+      "predicted": "bowl.",
+      "expected": "bowl",
+      "correct": false
+    },
+    {
+      "predicted": "and",
+      "expected": "Josh",
+      "correct": false
+    },
+    {
+      "predicted": "his",
+      "expected": "Kate",
+      "correct": false
+    },
+    {
+      "predicted": "and",
+      "expected": "Andrew",
+      "correct": false
+    },
+    {
+      "predicted": "the",
+      "expected": "Nicole",
+      "correct": false
+    },
+    {
+      "predicted": "the",
+      "expected": "revenge",
+      "correct": false
+    },
+    {
+      "predicted": "I'm",
+      "expected": "Doroga",
+      "correct": false
+    }
+  ]
+}

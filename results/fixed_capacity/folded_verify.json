@@ -1,0 +1,25 @@
+{
+  "cpu_ids": [
+    0,
+    1
+  ],
+  "checkpoints": {
+    "folded": {
+      "parameters": 14067712,
+      "stock_generation_checks_per_task": 24,
+      "unembedding_bitwise_preserved": true,
+      "sha256": "16b0799d4e688218b624aab72c852b4503badec90edbd9a12255f944e323ddeb"
+    },
+    "folded_wide": {
+      "parameters": 14067712,
+      "stock_generation_checks_per_task": 24,
+      "unembedding_bitwise_preserved": true,
+      "sha256": "608e4af614c6a683d9f1d709adcfa159271606dcaef48829d408aeea454b7f4a"
+    }
+  },
+  "preserved_source_hashes": {
+    "results\\interference\\checkpoints\\autonomous_vision\\model.safetensors": "df0e04a014bf5f0ad2a70d00fea15937eb659f1276721258e822b7590ab009a4",
+    "results\\interference\\checkpoints\\autonomous_vision\\raw_pixel_layout.json": "88cff3699b6fb495d8d511dea390feaf814fa28979e5375b3e6818aa8d353483",
+    "results\\scope\\compact_checkpoint\\model.safetensors": "6415914c57baced155720a799403eecef101c453736f256d5c5d72e63cc4e4bc"
+  }
+}

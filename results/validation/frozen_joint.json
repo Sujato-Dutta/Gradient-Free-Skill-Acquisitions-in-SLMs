@@ -1,0 +1,46 @@
+﻿{
+    "source":  "results/fixed_capacity/checkpoints/joint_folded_wide",
+    "archive":  "results\\validation\\frozen_joint",
+    "files":  [
+                  {
+                      "name":  "config.json",
+                      "sha256":  "65ba200fabff71fd3118310dd907bf4c71749dca2783def52c349858b1613df6",
+                      "bytes":  779
+                  },
+                  {
+                      "name":  "generation_config.json",
+                      "sha256":  "e840ef395db8d9704f41711cae54966a4fafc01f4057695bbf32ec9d8bf32534",
+                      "bytes":  117
+                  },
+                  {
+                      "name":  "model.safetensors",
+                      "sha256":  "608e4af614c6a683d9f1d709adcfa159271606dcaef48829d408aeea454b7f4a",
+                      "bytes":  56279344
+                  },
+                  {
+                      "name":  "packed_scope_layout.json",
+                      "sha256":  "670d846cfd27dd240869cbcdf8475a62aa77effd0d7ddeec8faacaf9d93a258b",
+                      "bytes":  190865
+                  },
+                  {
+                      "name":  "raw_pixel_layout.json",
+                      "sha256":  "88cff3699b6fb495d8d511dea390feaf814fa28979e5375b3e6818aa8d353483",
+                      "bytes":  245644
+                  },
+                  {
+                      "name":  "special_tokens_map.json",
+                      "sha256":  "b18049dab2bbf2b0eb9dc993853577690505b425c06f1ccd5c20883f169b9436",
+                      "bytes":  464
+                  },
+                  {
+                      "name":  "tokenizer.json",
+                      "sha256":  "d4c0d99d84af59e9126913fafe5210822963e9a3065ee43e6833b358b0c2f825",
+                      "bytes":  3564303
+                  },
+                  {
+                      "name":  "tokenizer_config.json",
+                      "sha256":  "37e74130fc181c5d23516a0faff4827afc4d10640de160b2cefcb19ba09706f9",
+                      "bytes":  5079
+                  }
+              ]
+}

@@ -1,0 +1,235 @@
+{
+  "model": {
+    "repo": "EleutherAI/pythia-14m",
+    "revision": "cf967c0a9a04383db6f7b1108d86b2962634b4ac",
+    "folder": "assets/model",
+    "model_type": "gpt_neox",
+    "checkpoint_sha256": "116a02532db461f91386a5b20f942ff2c8d4de7341e21b55caafc3d7b25f49a1",
+    "config_sha256": "f97f966a66c444890ed461fff2a51eefb15d74303df05b948124719f199b0b17",
+    "tokenizer_sha256": "870f4e2baa6b683221fa52004d5d6f40ab8c9d31961617304b78c910c2c3caf2",
+    "parameters": 14067712,
+    "stored_tensor_scalars": 14067712,
+    "other_serialized_tensors": {},
+    "tied_parameters": [],
+    "width": 128,
+    "layers": 6,
+    "config": {
+      "return_dict": true,
+      "output_hidden_states": false,
+      "torchscript": false,
+      "dtype": "float16",
+      "pruned_heads": {},
+      "tie_word_embeddings": false,
+      "chunk_size_feed_forward": 0,
+      "is_encoder_decoder": false,
+      "is_decoder": false,
+      "cross_attention_hidden_size": null,
+      "add_cross_attention": false,
+      "tie_encoder_decoder": false,
+      "architectures": [
+        "GPTNeoXForCausalLM"
+      ],
+      "finetuning_task": null,
+      "id2label": {
+        "0": "LABEL_0",
+        "1": "LABEL_1"
+      },
+      "label2id": {
+        "LABEL_0": 0,
+        "LABEL_1": 1
+      },
+      "task_specific_params": null,
+      "problem_type": null,
+      "tokenizer_class": null,
+      "prefix": null,
+      "bos_token_id": 0,
+      "pad_token_id": null,
+      "eos_token_id": 0,
+      "sep_token_id": null,
+      "decoder_start_token_id": null,
+      "max_length": 20,
+      "min_length": 0,
+      "do_sample": false,
+      "early_stopping": false,
+      "num_beams": 1,
+      "temperature": 1.0,
+      "top_k": 50,
+      "top_p": 1.0,
+      "typical_p": 1.0,
+      "repetition_penalty": 1.0,
+      "length_penalty": 1.0,
+      "no_repeat_ngram_size": 0,
+      "encoder_no_repeat_ngram_size": 0,
+      "bad_words_ids": null,
+      "num_return_sequences": 1,
+      "output_scores": false,
+      "return_dict_in_generate": false,
+      "forced_bos_token_id": null,
+      "forced_eos_token_id": null,
+      "remove_invalid_values": false,
+      "exponential_decay_length_penalty": null,
+      "suppress_tokens": null,
+      "begin_suppress_tokens": null,
+      "num_beam_groups": 1,
+      "diversity_penalty": 0.0,
+      "_name_or_path": "assets\\model",
+      "transformers_version": "4.57.6",
+      "model_type": "gpt_neox",
+      "tf_legacy_loss": false,
+      "use_bfloat16": false,
+      "vocab_size": 50304,
+      "max_position_embeddings": 2048,
+      "hidden_size": 128,
+      "num_hidden_layers": 6,
+      "num_attention_heads": 4,
+      "intermediate_size": 512,
+      "hidden_act": "gelu",
+      "rotary_pct": 0.25,
+      "partial_rotary_factor": 0.25,
+      "rotary_emb_base": 10000,
+      "rope_theta": 10000,
+      "attention_dropout": 0.0,
+      "hidden_dropout": 0.0,
+      "classifier_dropout": 0.1,
+      "initializer_range": 0.02,
+      "layer_norm_eps": 1e-05,
+      "use_cache": true,
+      "use_parallel_residual": true,
+      "rope_scaling": null,
+      "attention_bias": true,
+      "output_attentions": false
+    }
+  },
+  "protocol_sha256": "208aa998a6ed61a5de6cf17770a88ecbd112a02e18243551ed54d1ec7fd01c80",
+  "curve": {
+    "0.08": {
+      "counts": {
+        "3": 41,
+        "4": 41,
+        "5": 41
+      },
+      "energy": 0.00272989547997656,
+      "layer_energy": {
+        "3": {
+          "mse": 7.769376957630522e-05,
+          "relative_mse": 0.0007511198082046775,
+          "count": 41
+        },
+        "4": {
+          "mse": 5.974952385903662e-05,
+          "relative_mse": 0.0006359462780122392,
+          "count": 41
+        },
+        "5": {
+          "mse": 9.381087102650435e-05,
+          "relative_mse": 0.0013428293937596436,
+          "count": 41
+        }
+      },
+      "virtual_delta_nll": 0.03979474075103132,
+      "predicted_ppl_ratio": 1.039656942607525,
+      "width_only_ppl_ratio": 1.0405971600784454
+    },
+    "0.24": {
+      "counts": {
+        "3": 123,
+        "4": 123,
+        "5": 123
+      },
+      "energy": 0.01119263390939932,
+      "layer_energy": {
+        "3": {
+          "mse": 0.00026962947428205944,
+          "relative_mse": 0.002606696008103507,
+          "count": 123
+        },
+        "4": {
+          "mse": 0.0002656256404209362,
+          "relative_mse": 0.0028271963768086742,
+          "count": 123
+        },
+        "5": {
+          "mse": 0.0004023091547885313,
+          "relative_mse": 0.005758741524487139,
+          "count": 123
+        }
+      },
+      "virtual_delta_nll": 0.17043762082869673,
+      "predicted_ppl_ratio": 1.1728693150325997,
+      "width_only_ppl_ratio": 1.1858236789282623
+    },
+    "0.48": {
+      "counts": {
+        "3": 246,
+        "4": 246,
+        "5": 246
+      },
+      "energy": 0.03098316763930043,
+      "layer_energy": {
+        "3": {
+          "mse": 0.0007293203969536955,
+          "relative_mse": 0.0070508484742988625,
+          "count": 246
+        },
+        "4": {
+          "mse": 0.0007065259958274332,
+          "relative_mse": 0.0075199356973184,
+          "count": 246
+        },
+        "5": {
+          "mse": 0.0011465790039147338,
+          "relative_mse": 0.01641238346768317,
+          "count": 246
+        }
+      },
+      "virtual_delta_nll": 0.4648813163788544,
+      "predicted_ppl_ratio": 1.5548735219509837,
+      "width_only_ppl_ratio": 1.5918252540902036
+    },
+    "0.72": {
+      "counts": {
+        "3": 369,
+        "4": 369,
+        "5": 369
+      },
+      "energy": 0.07154359811426694,
+      "layer_energy": {
+        "3": {
+          "mse": 0.0016339276411155368,
+          "relative_mse": 0.015796317041995005,
+          "count": 369
+        },
+        "4": {
+          "mse": 0.0016086392271913946,
+          "relative_mse": 0.017121611405814252,
+          "count": 369
+        },
+        "5": {
+          "mse": 0.0026984125699299403,
+          "relative_mse": 0.03862566966645769,
+          "count": 369
+        }
+      },
+      "virtual_delta_nll": 1.0073041234998195,
+      "predicted_ppl_ratio": 2.771056266317288,
+      "width_only_ppl_ratio": 2.7382091819729912
+    }
+  },
+  "pretrained_properties": {
+    "3": {
+      "activation_effective_rank": 72.33192381583798,
+      "residual_rms": 0.3530118308150243,
+      "intermediate_size": 512
+    },
+    "4": {
+      "activation_effective_rank": 42.208944258259855,
+      "residual_rms": 0.3353234462701523,
+      "intermediate_size": 512
+    },
+    "5": {
+      "activation_effective_rank": 16.42252552963226,
+      "residual_rms": 0.28636215852360286,
+      "intermediate_size": 512
+    }
+  }
+}

@@ -1,0 +1,42 @@
+{
+  "base_sha256": "116a02532db461f91386a5b20f942ff2c8d4de7341e21b55caafc3d7b25f49a1",
+  "parameter_count": 14067712,
+  "port_layout": "results/replication/pythia/joint80_layout.json",
+  "overlays": {
+    "joint80": {
+      "path": "results/replication/pythia/joint80_overlay.safetensors",
+      "sha256": "2150ef6c7c5032f45419d30f72f63646e8fcb77eb50e35d5db1802eface69187",
+      "changed_existing_tensors": 12
+    },
+    "scope": {
+      "path": "results/replication/pythia/scope_overlay.safetensors",
+      "sha256": "fb1b5b6cd73c2ebe3bab90c264b6b224f6993109718b8565df524eab0f7df68f",
+      "changed_existing_tensors": 12
+    },
+    "vision": {
+      "path": "results/replication/pythia/vision_overlay.safetensors",
+      "sha256": "a087130384b32e98b33e0d7f4443f488fcb35a405c7a9725e78d5e2dcb31db89",
+      "changed_existing_tensors": 8
+    },
+    "dot": {
+      "path": "results/replication/pythia/dot_overlay.safetensors",
+      "sha256": "527c7eb8c68559e9c134b89b46d4d8154307f54fed7581ec41dfefb791ede605",
+      "changed_existing_tensors": 8
+    },
+    "joint40": {
+      "path": "results/replication/pythia/joint40_overlay.safetensors",
+      "sha256": "ce4119cf4d38ba30a5bee9856b6c6fe78964649ed4ee2451fc2312d6c2d4e9b1",
+      "changed_existing_tensors": 12
+    },
+    "joint160": {
+      "path": "results/replication/pythia/joint160_overlay.safetensors",
+      "sha256": "9e9ba8e45667638fb4b0f4b9ce723b02a27762620396ec4df44af977d81b690e",
+      "changed_existing_tensors": 12
+    },
+    "qa": {
+      "path": "results/replication/pythia/qa_overlay.safetensors",
+      "sha256": "8983d160e6c2d6c7a936321fd1e431ac97e4cbe8c323de3ba38fd27c105b9983",
+      "changed_existing_tensors": 12
+    }
+  }
+}

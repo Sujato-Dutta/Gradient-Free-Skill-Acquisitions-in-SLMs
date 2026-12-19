@@ -1,0 +1,136 @@
+{
+  "cpu_ids": [
+    0,
+    1
+  ],
+  "models": {
+    "pythia": {
+      "repo": "EleutherAI/pythia-14m",
+      "revision": "cf967c0a9a04383db6f7b1108d86b2962634b4ac",
+      "sha256": "116a02532db461f91386a5b20f942ff2c8d4de7341e21b55caafc3d7b25f49a1",
+      "parameters": 14067712,
+      "tied_storage": [],
+      "implementation_sha256": {
+        "config.json": "f97f966a66c444890ed461fff2a51eefb15d74303df05b948124719f199b0b17"
+      },
+      "tokenizer_sha256": "870f4e2baa6b683221fa52004d5d6f40ab8c9d31961617304b78c910c2c3caf2",
+      "upstream_generate_available": true,
+      "generation": {
+        "causal_suffix_max_logit_change": 0.0,
+        "greedy_matches_full_prefix": true,
+        "steps": 8,
+        "prompt": "Once upon a time, a small bird",
+        "generated_ids": [
+          13,
+          253,
+          673,
+          273,
+          253,
+          1388,
+          13,
+          253
+        ],
+        "continuation": ", the time of the day, the"
+      }
+    },
+    "gptbert": {
+      "repo": "BabyLM-community/babylm-baseline-10m-gpt-bert-causal-focus",
+      "revision": "19f5ff96d25848b506866cdd8d460d83588b98ce",
+      "sha256": "95123ad2d1c7e4273c7b078218921a24860af53b64bd35070feaa61380b1c7d5",
+      "parameters": 33046084,
+      "tied_storage": [
+        [
+          "model.embedding.word_embedding.weight",
+          "lm_head.nonlinearity.5.weight"
+        ]
+      ],
+      "implementation_sha256": {
+        "config.json": "16fb690b9b840e466b905e8a848e2ce90dc268ae44c3bbbd1991e4ba2647996f",
+        "configuration_gpt_bert.py": "4b276e8bae4ad4933ef3c8a45a29d73c5171363ef204d772818cb5527893fbab",
+        "modeling_gpt_bert.py": "99c2fa17145cae8405ad324a85f9e0d550052473b5d31bf870612b1af4115570"
+      },
+      "tokenizer_sha256": "e5109a7fbe7ed59be6da3dd1184a466abfa18918ba4796f0d57f079eb0d17cab",
+      "upstream_generate_available": false,
+      "generation": {
+        "causal_suffix_max_logit_change": 0.0,
+        "greedy_matches_full_prefix": true,
+        "steps": 8,
+        "prompt": "Once upon a time, a small bird",
+        "generated_ids": [
+          27,
+          274,
+          2318,
+          27,
+          274,
+          2318,
+          27,
+          274
+        ],
+        "continuation": ", a bird, a bird, a"
+      }
+    },
+    "tinystories": {
+      "repo": "roneneldan/TinyStories-33M",
+      "revision": "2ad0a164221b7c4d21cac7c46aec74f6f98dbfc8",
+      "sha256": "41316d3bad3cf7766cbc36443a71c5ef05321a1c4fa14855df537998c6dad302",
+      "parameters": 68514048,
+      "tied_storage": [
+        [
+          "transformer.wte.weight",
+          "lm_head.weight"
+        ]
+      ],
+      "implementation_sha256": {
+        "config.json": "c82f25171b0caede61ca42c728209553f8aa19c17c02c1b4f9b8d3c77af0be94"
+      },
+      "tokenizer_sha256": "f6ed3d307010c244c22aeffbde05f419cf277c23e64cf98b673cac5449cfeff5",
+      "upstream_generate_available": true,
+      "generation": {
+        "causal_suffix_max_logit_change": 0.0,
+        "greedy_matches_full_prefix": true,
+        "steps": 8,
+        "prompt": "Once upon a time, a small bird",
+        "generated_ids": [
+          3706,
+          5045,
+          1820,
+          373,
+          7348,
+          287,
+          262,
+          6766
+        ],
+        "continuation": " named Timmy was flying in the sky"
+      }
+    },
+    "babyllama": {
+      "repo": "babylm/babyllama-10m-2024",
+      "revision": "073b4258651a7a6268fc48e708cdbad6a20bddab",
+      "sha256": "2360365ace2e8e88558b792dbbaf4c7347dc6e8680461260aaa7e88df7fd054d",
+      "parameters": 58343936,
+      "tied_storage": [],
+      "implementation_sha256": {
+        "config.json": "763dc7e553e96dec8a6aa1c55cd20ae6a2d451c65d44081f20b707600ad648b7"
+      },
+      "tokenizer_sha256": "925a0e5fbbb3a66c7481a9777c6acd06320f5367b2cf4a28b6be4f419dc2669c",
+      "upstream_generate_available": true,
+      "generation": {
+        "causal_suffix_max_logit_change": 0.0,
+        "greedy_matches_full_prefix": true,
+        "steps": 8,
+        "prompt": "Once upon a time, a small bird",
+        "generated_ids": [
+          14,
+          184,
+          1280,
+          2216,
+          14,
+          184,
+          1280,
+          2216
+        ],
+        "continuation": ", a small bird, a small bird"
+      }
+    }
+  }
+}

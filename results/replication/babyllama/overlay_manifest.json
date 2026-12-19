@@ -1,0 +1,42 @@
+{
+  "base_sha256": "2360365ace2e8e88558b792dbbaf4c7347dc6e8680461260aaa7e88df7fd054d",
+  "parameter_count": 58343936,
+  "port_layout": "results/replication/babyllama/joint80_layout.json",
+  "overlays": {
+    "joint80": {
+      "path": "results/replication/babyllama/joint80_overlay.safetensors",
+      "sha256": "d8920d01720b2504f85bb38ee5fe17e6b9f966ccacf052f2ef49eb3964fa8cc0",
+      "changed_existing_tensors": 9
+    },
+    "scope": {
+      "path": "results/replication/babyllama/scope_overlay.safetensors",
+      "sha256": "36965f3e0902b1fd01af47cc7648fe2793185ef27a18f93412497f10e96de977",
+      "changed_existing_tensors": 9
+    },
+    "vision": {
+      "path": "results/replication/babyllama/vision_overlay.safetensors",
+      "sha256": "b46fec527878a80e840704893d749ba97c189f81a410d8055a070cf3ec6ee900",
+      "changed_existing_tensors": 6
+    },
+    "dot": {
+      "path": "results/replication/babyllama/dot_overlay.safetensors",
+      "sha256": "18606abf2b8ba02e620167c23df6c76015fbe06af3ab2d803367dd9a9bb4ef26",
+      "changed_existing_tensors": 6
+    },
+    "joint40": {
+      "path": "results/replication/babyllama/joint40_overlay.safetensors",
+      "sha256": "ae9c707029455e75bf0e8400659f74d781458f89a9f1aa835891bffc7f888209",
+      "changed_existing_tensors": 9
+    },
+    "joint160": {
+      "path": "results/replication/babyllama/joint160_overlay.safetensors",
+      "sha256": "c8bce299ed4c9be60fab794d63daac6f8e424566593c2374b6f58426d8d7e793",
+      "changed_existing_tensors": 9
+    },
+    "qa": {
+      "path": "results/replication/babyllama/qa_overlay.safetensors",
+      "sha256": "111fb985796bb1e0faab949c9c16119c4490fc075a15877ca0c2829a158ae50f",
+      "changed_existing_tensors": 9
+    }
+  }
+}

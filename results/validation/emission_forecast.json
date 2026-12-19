@@ -1,0 +1,15 @@
+{
+  "source_sha256": "fd7d412a6e09519e3be244bb1dba36e9b87ede770450d99f4f8527b9ee3ee115",
+  "cpu_ids": [
+    0,
+    1
+  ],
+  "gain_factors": [
+    1,
+    4
+  ],
+  "circuit_spline_step": 0.5,
+  "new_uniform_seed": 471039,
+  "new_uniform_examples": 512,
+  "hypothesis": "Greedy emission accuracy rises with a fixed fourfold gain, with unchanged early register"
+}
