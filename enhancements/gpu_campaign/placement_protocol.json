@@ -1,0 +1,15 @@
+{
+  "hosts": ["babyllama", "tinystories"],
+  "device": "cpu",
+  "threads_per_run": 2,
+  "reference_sets": {"per_digit": 4, "seeds": [60013, 60017]},
+  "development_cohorts": {"seed": 60029, "construction_per_digit": 32, "pilot_per_digit": 20, "selection_per_digit": 20},
+  "placements": {"stock_position": [4, 5], "one_block_earlier": [3, 4]},
+  "slot_budgets": [80, 74],
+  "prompts": ["What digit is shown? Answer:", "Which numeral appears in this raster? Answer:"],
+  "delays": [0, 1, 2, 4, 8],
+  "delay_token": " .",
+  "controls": ["same_bank_stock_position", "class_shuffled_image", "text_only"],
+  "pilot_point_thresholds": {"minimum_suffix_accuracy": 0.3, "minimum_gain_vs_shuffled": 0.2, "minimum_gain_vs_stock_position": 0.1, "maximum_local_accuracy_loss": 0.05, "maximum_ppl_ratio": 1.05},
+  "interpretation": "The UCI training-split cohorts are development only. Reserve reader construction, selection, and confirmation from this job. The placement contrast includes layer-specific map recalibration. An autonomous positive must pass the registered controls before confirmation."
+}

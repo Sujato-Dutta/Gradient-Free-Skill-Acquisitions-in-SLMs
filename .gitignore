@@ -14,4 +14,4 @@ results/multimodal/*/*_overlay.safetensors
 acl_paper/
 tmp/
 acl_paper.zip
-
+.env
