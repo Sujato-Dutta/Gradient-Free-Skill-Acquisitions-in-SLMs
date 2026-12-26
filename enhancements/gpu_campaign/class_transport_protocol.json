@@ -1,0 +1,23 @@
+{
+  "host": "tinystories",
+  "banks": ["60013", "60017"],
+  "threads": 2,
+  "value_head": 15,
+  "protection_weight": 100,
+  "relative_ridge": 0.01,
+  "muted_gram_weight_within_protection": 0.2,
+  "gains": [0.015625, 0.03125, 0.046875],
+  "alphas": [0.0, 0.5, 1.0],
+  "calibrations": {"identity": [0, 0, 0], "counterfactual": [0, 3, 4]},
+  "primary_shifts": [1, 2],
+  "heldout_development_shifts": [5, 6],
+  "reserved_confirmation_shifts": [7, 8],
+  "minimum_pilot_accuracy": 0.5,
+  "minimum_pilot_gap_vs_shuffle": 0.2,
+  "minimum_verified_following_primary": 0.7,
+  "maximum_local_loss": 0.03,
+  "maximum_ppl_ci95_upper": 1.05,
+  "screen": "Use the previously frozen construction, pilot, and selection cohorts. Score raw autoregressive top-1 over the full vocabulary. Both banks must pass with a single shared configuration. Measure all four text corpora and the local tasks in the identity mapping. Require both primary shifts to pass the point threshold and all four shifts to have positive lower paired bounds over sham. Also require positive lower paired loss of teacher agreement under source-write mute on selection. Select by maximum worst-bank/worst-primary-shift following, then maximum worst-bank pilot accuracy, then smaller gain, alpha and the identity-only fit.",
+  "fit": "Use class labels from the installed prototype vote. Compute each class-mean code using only active/muted construction states in that calibration arm. Rescale each non-original target to the norm of its corresponding original target. Both arms have three full construction passes with equal rows and weights. Blend the frozen protection Gram and the average muted image second moment with weights 0.8 and 0.2. The frozen original D2 reference is separately replayed with its unmodified protection.",
+  "boundary": "Do not load the confirmation data or templates. The independent confirmation protocol is frozen separately after this bounded development screen and before accessing the held-out cohort. Preserve the original failed 70% gate."
+}

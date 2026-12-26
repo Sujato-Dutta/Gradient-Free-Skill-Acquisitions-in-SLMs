@@ -1,0 +1,1509 @@
+{
+  "protocol_sha256": "4018201b1b4122838e13843a8cc06e0f8dd01a01e3a1269f9365d2dafd9cc555",
+  "n_images_per_bank": 200,
+  "delays": [
+    0,
+    1,
+    2,
+    4,
+    8
+  ],
+  "bootstrap": {
+    "seed": 60341,
+    "draws": 10000,
+    "unit": "image within true digit, all delays paired"
+  },
+  "passing_gains_on_both_banks": [
+    0.015625,
+    0.03125
+  ],
+  "selected_gain": 0.03125,
+  "banks": {
+    "60013": {
+      "file_sha256": "adc2c091ff11a2ae1f538781625cbc8c3a5b433ebe68029ed152f0125161513b",
+      "trials": [
+        {
+          "gain": 0,
+          "image": {
+            "point": 0.0,
+            "ci95": [
+              0.0,
+              0.0
+            ]
+          },
+          "shuffled": {
+            "point": 0.0,
+            "ci95": [
+              0.0,
+              0.0
+            ]
+          },
+          "text_only": {
+            "point": 0.0,
+            "ci95": [
+              0.0,
+              0.0
+            ]
+          },
+          "paired_shuffled_gap": {
+            "point": 0.0,
+            "ci95": [
+              0.0,
+              0.0
+            ]
+          },
+          "retention": {
+            "ewt": {
+              "ppl_ratio": 1.0009192159876588,
+              "ci95": [
+                0.9905489933715597,
+                1.0114504101587536
+              ],
+              "nll_delta": 0.0009187937673640795
+            },
+            "domain": {
+              "ppl_ratio": 1.0099666937253389,
+              "ci95": [
+                1.004742321264824,
+                1.0154235973570502
+              ],
+              "nll_delta": 0.009917353799865641
+            },
+            "gum": {
+              "ppl_ratio": 0.9981364127034738,
+              "ci95": [
+                0.991827186998321,
+                1.0045150162674956
+              ],
+              "tokens": 6951,
+              "documents": 30,
+              "sentences": 300
+            },
+            "wiki": {
+              "ppl_ratio": 0.9971061612331384,
+              "ci95": [
+                0.9902804474266366,
+                1.0042760825811414
+              ],
+              "tokens": 12953,
+              "documents": 61,
+              "sentences": 366
+            }
+          },
+          "local_loss": {
+            "digit": 0.0,
+            "apparel": 0.0,
+            "dot": 0.0
+          },
+          "checks": {
+            "accuracy": false,
+            "shuffled_gap": false,
+            "local_skills": true,
+            "text_retention": true
+          },
+          "edit_frobenius_norm": 0.0,
+          "passed": false
+        },
+        {
+          "gain": 0.00390625,
+          "image": {
+            "point": 0.09600000000000002,
+            "ci95": [
+              0.091,
+              0.10099999999999999
+            ]
+          },
+          "shuffled": {
+            "point": 0.0,
+            "ci95": [
+              0.0,
+              0.0
+            ]
+          },
+          "text_only": {
+            "point": 0.0,
+            "ci95": [
+              0.0,
+              0.0
+            ]
+          },
+          "paired_shuffled_gap": {
+            "point": 0.09600000000000002,
+            "ci95": [
+              0.091,
+              0.10099999999999999
+            ]
+          },
+          "retention": {
+            "ewt": {
+              "ppl_ratio": 1.0018862624463765,
+              "ci95": [
+                0.991266190236905,
+                1.0126245566686929
+              ],
+              "nll_delta": 0.0018844856873066276
+            },
+            "domain": {
+              "ppl_ratio": 1.0094718286704716,
+              "ci95": [
+                1.0041456961672959,
+                1.0150951233563654
+              ],
+              "nll_delta": 0.009427252160935047
+            },
+            "gum": {
+              "ppl_ratio": 0.9974864072820478,
+              "ci95": [
+                0.990473615414142,
+                1.0046741456450325
+              ],
+              "tokens": 6951,
+              "documents": 30,
+              "sentences": 300
+            },
+            "wiki": {
+              "ppl_ratio": 0.9940172292237789,
+              "ci95": [
+                0.9869693684624037,
+                1.0014551835862575
+              ],
+              "tokens": 12953,
+              "documents": 61,
+              "sentences": 366
+            }
+          },
+          "local_loss": {
+            "digit": 0.0,
+            "apparel": 0.0,
+            "dot": 0.0
+          },
+          "checks": {
+            "accuracy": false,
+            "shuffled_gap": false,
+            "local_skills": true,
+            "text_retention": true
+          },
+          "edit_frobenius_norm": 1.7302320867382934,
+          "passed": false
+        },
+        {
+          "gain": 0.0078125,
+          "image": {
+            "point": 0.13,
+            "ci95": [
+              0.113,
+              0.149
+            ]
+          },
+          "shuffled": {
+            "point": 0.0,
+            "ci95": [
+              0.0,
+              0.0
+            ]
+          },
+          "text_only": {
+            "point": 0.0,
+            "ci95": [
+              0.0,
+              0.0
+            ]
+          },
+          "paired_shuffled_gap": {
+            "point": 0.13,
+            "ci95": [
+              0.113,
+              0.149
+            ]
+          },
+          "retention": {
+            "ewt": {
+              "ppl_ratio": 1.0027887218618874,
+              "ci95": [
+                0.9916783093504057,
+                1.0140338048605289
+              ],
+              "nll_delta": 0.002784840591257636
+            },
+            "domain": {
+              "ppl_ratio": 1.010129018835259,
+              "ci95": [
+                1.004483805269444,
+                1.0160817255051486
+              ],
+              "nll_delta": 0.01007806411597608
+            },
+            "gum": {
+              "ppl_ratio": 0.9968048847761964,
+              "ci95": [
+                0.98899097049365,
+                1.0047760070893264
+              ],
+              "tokens": 6951,
+              "documents": 30,
+              "sentences": 300
+            },
+            "wiki": {
+              "ppl_ratio": 0.9904434935217381,
+              "ci95": [
+                0.9829714089340971,
+                0.9983181183353367
+              ],
+              "tokens": 12953,
+              "documents": 61,
+              "sentences": 366
+            }
+          },
+          "local_loss": {
+            "digit": 0.0,
+            "apparel": 0.0,
+            "dot": 0.0
+          },
+          "checks": {
+            "accuracy": false,
+            "shuffled_gap": false,
+            "local_skills": true,
+            "text_retention": true
+          },
+          "edit_frobenius_norm": 3.460464173476587,
+          "passed": false
+        },
+        {
+          "gain": 0.015625,
+          "image": {
+            "point": 0.34600000000000003,
+            "ci95": [
+              0.308,
+              0.382
+            ]
+          },
+          "shuffled": {
+            "point": 0.008,
+            "ci95": [
+              0.0,
+              0.021
+            ]
+          },
+          "text_only": {
+            "point": 0.0,
+            "ci95": [
+              0.0,
+              0.0
+            ]
+          },
+          "paired_shuffled_gap": {
+            "point": 0.33799999999999997,
+            "ci95": [
+              0.298,
+              0.376
+            ]
+          },
+          "retention": {
+            "ewt": {
+              "ppl_ratio": 1.0043349062879208,
+              "ci95": [
+                0.9910540220889055,
+                1.0180056279001248
+              ],
+              "nll_delta": 0.004325537646688055
+            },
+            "domain": {
+              "ppl_ratio": 1.014816857099229,
+              "ci95": [
+                1.0079462185099186,
+                1.021796198087247
+              ],
+              "nll_delta": 0.014708159857713676
+            },
+            "gum": {
+              "ppl_ratio": 0.9953763811165697,
+              "ci95": [
+                0.9855038408639104,
+                1.00543396183474
+              ],
+              "tokens": 6951,
+              "documents": 30,
+              "sentences": 300
+            },
+            "wiki": {
+              "ppl_ratio": 0.9820162211983445,
+              "ci95": [
+                0.9730646528705075,
+                0.9910373271473691
+              ],
+              "tokens": 12953,
+              "documents": 61,
+              "sentences": 366
+            }
+          },
+          "local_loss": {
+            "digit": 0.0,
+            "apparel": 0.0,
+            "dot": 0.0
+          },
+          "checks": {
+            "accuracy": true,
+            "shuffled_gap": true,
+            "local_skills": true,
+            "text_retention": true
+          },
+          "edit_frobenius_norm": 6.920928346953174,
+          "passed": true
+        },
+        {
+          "gain": 0.03125,
+          "image": {
+            "point": 0.544,
+            "ci95": [
+              0.49099999999999994,
+              0.596
+            ]
+          },
+          "shuffled": {
+            "point": 0.009000000000000001,
+            "ci95": [
+              0.0,
+              0.023
+            ]
+          },
+          "text_only": {
+            "point": 0.0,
+            "ci95": [
+              0.0,
+              0.0
+            ]
+          },
+          "paired_shuffled_gap": {
+            "point": 0.535,
+            "ci95": [
+              0.48,
+              0.5870000000000001
+            ]
+          },
+          "retention": {
+            "ewt": {
+              "ppl_ratio": 1.0066553262811546,
+              "ci95": [
+                0.9880076252868681,
+                1.0260882777354599
+              ],
+              "nll_delta": 0.006633277371593489
+            },
+            "domain": {
+              "ppl_ratio": 1.0373924900497138,
+              "ci95": [
+                1.026685862893097,
+                1.0484981591431868
+              ],
+              "nll_delta": 0.036710343704905106
+            },
+            "gum": {
+              "ppl_ratio": 0.9926944004682012,
+              "ci95": [
+                0.9783679612986877,
+                1.007197385502026
+              ],
+              "tokens": 6951,
+              "documents": 30,
+              "sentences": 300
+            },
+            "wiki": {
+              "ppl_ratio": 0.9618061094356032,
+              "ci95": [
+                0.9493401613631315,
+                0.9747680521177725
+              ],
+              "tokens": 12953,
+              "documents": 61,
+              "sentences": 366
+            }
+          },
+          "local_loss": {
+            "digit": 0.0,
+            "apparel": 0.0,
+            "dot": 0.0
+          },
+          "checks": {
+            "accuracy": true,
+            "shuffled_gap": true,
+            "local_skills": true,
+            "text_retention": true
+          },
+          "edit_frobenius_norm": 13.841856693906347,
+          "passed": true
+        },
+        {
+          "gain": 0.0625,
+          "image": {
+            "point": 0.615,
+            "ci95": [
+              0.5609999999999999,
+              0.6679999999999999
+            ]
+          },
+          "shuffled": {
+            "point": 0.013999999999999999,
+            "ci95": [
+              0.0,
+              0.032
+            ]
+          },
+          "text_only": {
+            "point": 0.0,
+            "ci95": [
+              0.0,
+              0.0
+            ]
+          },
+          "paired_shuffled_gap": {
+            "point": 0.601,
+            "ci95": [
+              0.545,
+              0.655
+            ]
+          },
+          "retention": {
+            "ewt": {
+              "ppl_ratio": 1.0118686339962886,
+              "ci95": [
+                0.9787853802853174,
+                1.047446451613707
+              ],
+              "nll_delta": 0.011798754135384075
+            },
+            "domain": {
+              "ppl_ratio": 1.1355245885781244,
+              "ci95": [
+                1.1118854794232649,
+                1.1610690029151294
+              ],
+              "nll_delta": 0.12709473673512095
+            },
+            "gum": {
+              "ppl_ratio": 0.9935269578742211,
+              "ci95": [
+                0.9692887180610836,
+                1.018024951879341
+              ],
+              "tokens": 6951,
+              "documents": 30,
+              "sentences": 300
+            },
+            "wiki": {
+              "ppl_ratio": 0.920901536391003,
+              "ci95": [
+                0.8999737358422646,
+                0.9423642667035397
+              ],
+              "tokens": 12953,
+              "documents": 61,
+              "sentences": 366
+            }
+          },
+          "local_loss": {
+            "digit": 0.0,
+            "apparel": 0.0,
+            "dot": 0.0
+          },
+          "checks": {
+            "accuracy": true,
+            "shuffled_gap": true,
+            "local_skills": true,
+            "text_retention": false
+          },
+          "edit_frobenius_norm": 27.683713387812695,
+          "passed": false
+        },
+        {
+          "gain": 0.125,
+          "image": {
+            "point": 0.649,
+            "ci95": [
+              0.593,
+              0.703
+            ]
+          },
+          "shuffled": {
+            "point": 0.015,
+            "ci95": [
+              0.0,
+              0.035
+            ]
+          },
+          "text_only": {
+            "point": 0.04,
+            "ci95": [
+              0.04,
+              0.04
+            ]
+          },
+          "paired_shuffled_gap": {
+            "point": 0.6339999999999999,
+            "ci95": [
+              0.5760000000000001,
+              0.69
+            ]
+          },
+          "retention": {
+            "ewt": {
+              "ppl_ratio": 1.0559703524431319,
+              "ci95": [
+                0.9978317467899638,
+                1.119658326707579
+              ],
+              "nll_delta": 0.05446010955200675
+            },
+            "domain": {
+              "ppl_ratio": 1.5861380122256215,
+              "ci95": [
+                1.5070860125731065,
+                1.6829493799632576
+              ],
+              "nll_delta": 0.4613021384844866
+            },
+            "gum": {
+              "ppl_ratio": 1.0555850121272634,
+              "ci95": [
+                1.0109588722000493,
+                1.1005281036824732
+              ],
+              "tokens": 6951,
+              "documents": 30,
+              "sentences": 300
+            },
+            "wiki": {
+              "ppl_ratio": 0.8983836860374927,
+              "ci95": [
+                0.8613724395644793,
+                0.9369363100759126
+              ],
+              "tokens": 12953,
+              "documents": 61,
+              "sentences": 366
+            }
+          },
+          "local_loss": {
+            "digit": 0.0,
+            "apparel": 0.0,
+            "dot": 0.0
+          },
+          "checks": {
+            "accuracy": true,
+            "shuffled_gap": true,
+            "local_skills": true,
+            "text_retention": false
+          },
+          "edit_frobenius_norm": 55.36742677562539,
+          "passed": false
+        },
+        {
+          "gain": 0.25,
+          "image": {
+            "point": 0.6579999999999999,
+            "ci95": [
+              0.603,
+              0.7120249999999997
+            ]
+          },
+          "shuffled": {
+            "point": 0.017,
+            "ci95": [
+              0.002,
+              0.036000000000000004
+            ]
+          },
+          "text_only": {
+            "point": 0.1,
+            "ci95": [
+              0.1,
+              0.1
+            ]
+          },
+          "paired_shuffled_gap": {
+            "point": 0.6409999999999999,
+            "ci95": [
+              0.584975,
+              0.696
+            ]
+          },
+          "retention": {
+            "ewt": {
+              "ppl_ratio": 1.3706834734621396,
+              "ci95": [
+                1.2462993295902187,
+                1.5120005757466766
+              ],
+              "nll_delta": 0.3153095011767047
+            },
+            "domain": {
+              "ppl_ratio": 4.8025494653565515,
+              "ci95": [
+                4.18850115589905,
+                5.637338059069194
+              ],
+              "nll_delta": 1.569146915525605
+            },
+            "gum": {
+              "ppl_ratio": 1.4807372479899181,
+              "ci95": [
+                1.3524755332703187,
+                1.6141438220193092
+              ],
+              "tokens": 6951,
+              "documents": 30,
+              "sentences": 300
+            },
+            "wiki": {
+              "ppl_ratio": 1.0957835014160873,
+              "ci95": [
+                1.0211987699421572,
+                1.1743952046751807
+              ],
+              "tokens": 12953,
+              "documents": 61,
+              "sentences": 366
+            }
+          },
+          "local_loss": {
+            "digit": 0.0,
+            "apparel": 0.0,
+            "dot": 0.0
+          },
+          "checks": {
+            "accuracy": true,
+            "shuffled_gap": true,
+            "local_skills": true,
+            "text_retention": false
+          },
+          "edit_frobenius_norm": 110.73485355125078,
+          "passed": false
+        },
+        {
+          "gain": 0.5,
+          "image": {
+            "point": 0.659,
+            "ci95": [
+              0.603,
+              0.713
+            ]
+          },
+          "shuffled": {
+            "point": 0.015,
+            "ci95": [
+              0.0,
+              0.035
+            ]
+          },
+          "text_only": {
+            "point": 0.1,
+            "ci95": [
+              0.1,
+              0.1
+            ]
+          },
+          "paired_shuffled_gap": {
+            "point": 0.644,
+            "ci95": [
+              0.588,
+              0.698
+            ]
+          },
+          "retention": {
+            "ewt": {
+              "ppl_ratio": 2.7272326213163347,
+              "ci95": [
+                2.3603253718799957,
+                3.175677371036432
+              ],
+              "nll_delta": 1.0032874032383137
+            },
+            "domain": {
+              "ppl_ratio": 58.47043114233513,
+              "ci95": [
+                46.29626851942878,
+                76.28153825884908
+              ],
+              "nll_delta": 4.068521175896243
+            },
+            "gum": {
+              "ppl_ratio": 3.3944150180788064,
+              "ci95": [
+                2.8498096701334954,
+                3.9943113307998135
+              ],
+              "tokens": 6951,
+              "documents": 30,
+              "sentences": 300
+            },
+            "wiki": {
+              "ppl_ratio": 1.9851042390585771,
+              "ci95": [
+                1.8011543374603247,
+                2.1862140887884465
+              ],
+              "tokens": 12953,
+              "documents": 61,
+              "sentences": 366
+            }
+          },
+          "local_loss": {
+            "digit": 0.005,
+            "apparel": 0.0,
+            "dot": 0.0
+          },
+          "checks": {
+            "accuracy": true,
+            "shuffled_gap": true,
+            "local_skills": true,
+            "text_retention": false
+          },
+          "edit_frobenius_norm": 221.46970710250156,
+          "passed": false
+        }
+      ]
+    },
+    "60017": {
+      "file_sha256": "a2988dcf6dfae3bb6dfc3529979c76bb49aa6a1e000cb3cde57d58111fb9a29a",
+      "trials": [
+        {
+          "gain": 0,
+          "image": {
+            "point": 0.0,
+            "ci95": [
+              0.0,
+              0.0
+            ]
+          },
+          "shuffled": {
+            "point": 0.0,
+            "ci95": [
+              0.0,
+              0.0
+            ]
+          },
+          "text_only": {
+            "point": 0.0,
+            "ci95": [
+              0.0,
+              0.0
+            ]
+          },
+          "paired_shuffled_gap": {
+            "point": 0.0,
+            "ci95": [
+              0.0,
+              0.0
+            ]
+          },
+          "retention": {
+            "ewt": {
+              "ppl_ratio": 1.0009192159876588,
+              "ci95": [
+                0.9905489933715597,
+                1.0114504101587536
+              ],
+              "nll_delta": 0.0009187937673640795
+            },
+            "domain": {
+              "ppl_ratio": 1.0099666937253389,
+              "ci95": [
+                1.004742321264824,
+                1.0154235973570502
+              ],
+              "nll_delta": 0.009917353799865641
+            },
+            "gum": {
+              "ppl_ratio": 0.9981364127034738,
+              "ci95": [
+                0.991827186998321,
+                1.0045150162674956
+              ],
+              "tokens": 6951,
+              "documents": 30,
+              "sentences": 300
+            },
+            "wiki": {
+              "ppl_ratio": 0.9971061612331384,
+              "ci95": [
+                0.9902804474266366,
+                1.0042760825811414
+              ],
+              "tokens": 12953,
+              "documents": 61,
+              "sentences": 366
+            }
+          },
+          "local_loss": {
+            "digit": 0.0,
+            "apparel": 0.0,
+            "dot": 0.0
+          },
+          "checks": {
+            "accuracy": false,
+            "shuffled_gap": false,
+            "local_skills": true,
+            "text_retention": true
+          },
+          "edit_frobenius_norm": 0.0,
+          "passed": false
+        },
+        {
+          "gain": 0.00390625,
+          "image": {
+            "point": 0.054000000000000006,
+            "ci95": [
+              0.036000000000000004,
+              0.07100000000000001
+            ]
+          },
+          "shuffled": {
+            "point": 0.0,
+            "ci95": [
+              0.0,
+              0.0
+            ]
+          },
+          "text_only": {
+            "point": 0.0,
+            "ci95": [
+              0.0,
+              0.0
+            ]
+          },
+          "paired_shuffled_gap": {
+            "point": 0.054000000000000006,
+            "ci95": [
+              0.036000000000000004,
+              0.07100000000000001
+            ]
+          },
+          "retention": {
+            "ewt": {
+              "ppl_ratio": 1.0008526033639646,
+              "ci95": [
+                0.99036609279095,
+                1.0115500050317041
+              ],
+              "nll_delta": 0.000852240104179518
+            },
+            "domain": {
+              "ppl_ratio": 1.0094293666213814,
+              "ci95": [
+                1.0040842111498498,
+                1.0150297655955818
+              ],
+              "nll_delta": 0.009385187646638333
+            },
+            "gum": {
+              "ppl_ratio": 0.9976557609872646,
+              "ci95": [
+                0.990750482625781,
+                1.0045767402983108
+              ],
+              "tokens": 6951,
+              "documents": 30,
+              "sentences": 300
+            },
+            "wiki": {
+              "ppl_ratio": 0.9936919746067291,
+              "ci95": [
+                0.9867327218314639,
+                1.0010552605443994
+              ],
+              "tokens": 12953,
+              "documents": 61,
+              "sentences": 366
+            }
+          },
+          "local_loss": {
+            "digit": 0.0,
+            "apparel": 0.0,
+            "dot": 0.0
+          },
+          "checks": {
+            "accuracy": false,
+            "shuffled_gap": false,
+            "local_skills": true,
+            "text_retention": true
+          },
+          "edit_frobenius_norm": 1.5108121407932251,
+          "passed": false
+        },
+        {
+          "gain": 0.0078125,
+          "image": {
+            "point": 0.134,
+            "ci95": [
+              0.10800000000000001,
+              0.16
+            ]
+          },
+          "shuffled": {
+            "point": 0.0,
+            "ci95": [
+              0.0,
+              0.0
+            ]
+          },
+          "text_only": {
+            "point": 0.0,
+            "ci95": [
+              0.0,
+              0.0
+            ]
+          },
+          "paired_shuffled_gap": {
+            "point": 0.134,
+            "ci95": [
+              0.10800000000000001,
+              0.16
+            ]
+          },
+          "retention": {
+            "ewt": {
+              "ppl_ratio": 1.000696340771939,
+              "ci95": [
+                0.9898021078910394,
+                1.0116282001130061
+              ],
+              "nll_delta": 0.0006960984391945061
+            },
+            "domain": {
+              "ppl_ratio": 1.0097187707203499,
+              "ci95": [
+                1.0041062732172847,
+                1.0155328441940688
+              ],
+              "nll_delta": 0.009671847248871756
+            },
+            "gum": {
+              "ppl_ratio": 0.997156129129494,
+              "ci95": [
+                0.9895947856827032,
+                1.0046897569425912
+              ],
+              "tokens": 6951,
+              "documents": 30,
+              "sentences": 300
+            },
+            "wiki": {
+              "ppl_ratio": 0.9898810627191098,
+              "ci95": [
+                0.9823858405493048,
+                0.9976089059149161
+              ],
+              "tokens": 12953,
+              "documents": 61,
+              "sentences": 366
+            }
+          },
+          "local_loss": {
+            "digit": 0.0,
+            "apparel": 0.0,
+            "dot": 0.0
+          },
+          "checks": {
+            "accuracy": false,
+            "shuffled_gap": false,
+            "local_skills": true,
+            "text_retention": true
+          },
+          "edit_frobenius_norm": 3.0216242815864502,
+          "passed": false
+        },
+        {
+          "gain": 0.015625,
+          "image": {
+            "point": 0.34700000000000003,
+            "ci95": [
+              0.30697499999999994,
+              0.387
+            ]
+          },
+          "shuffled": {
+            "point": 0.003,
+            "ci95": [
+              0.0,
+              0.009
+            ]
+          },
+          "text_only": {
+            "point": 0.0,
+            "ci95": [
+              0.0,
+              0.0
+            ]
+          },
+          "paired_shuffled_gap": {
+            "point": 0.344,
+            "ci95": [
+              0.303,
+              0.38402499999999967
+            ]
+          },
+          "retention": {
+            "ewt": {
+              "ppl_ratio": 1.000072306629904,
+              "ci95": [
+                0.9875208867099237,
+                1.0124989704529614
+              ],
+              "nll_delta": 7.230401590555964e-05
+            },
+            "domain": {
+              "ppl_ratio": 1.0127605934489003,
+              "ci95": [
+                1.0060773510879382,
+                1.0193452039230468
+              ],
+              "nll_delta": 0.012679863128800619
+            },
+            "gum": {
+              "ppl_ratio": 0.9960903770327687,
+              "ci95": [
+                0.9870058347569707,
+                1.0050895617780626
+              ],
+              "tokens": 6951,
+              "documents": 30,
+              "sentences": 300
+            },
+            "wiki": {
+              "ppl_ratio": 0.9811740692702154,
+              "ci95": [
+                0.9725047614947048,
+                0.9901797413974545
+              ],
+              "tokens": 12953,
+              "documents": 61,
+              "sentences": 366
+            }
+          },
+          "local_loss": {
+            "digit": 0.0,
+            "apparel": 0.0,
+            "dot": 0.0
+          },
+          "checks": {
+            "accuracy": true,
+            "shuffled_gap": true,
+            "local_skills": true,
+            "text_retention": true
+          },
+          "edit_frobenius_norm": 6.0432485631729005,
+          "passed": true
+        },
+        {
+          "gain": 0.03125,
+          "image": {
+            "point": 0.539,
+            "ci95": [
+              0.48700000000000004,
+              0.5880249999999997
+            ]
+          },
+          "shuffled": {
+            "point": 0.0,
+            "ci95": [
+              0.0,
+              0.0
+            ]
+          },
+          "text_only": {
+            "point": 0.0,
+            "ci95": [
+              0.0,
+              0.0
+            ]
+          },
+          "paired_shuffled_gap": {
+            "point": 0.539,
+            "ci95": [
+              0.48700000000000004,
+              0.5880249999999997
+            ]
+          },
+          "retention": {
+            "ewt": {
+              "ppl_ratio": 0.9976668189584893,
+              "ci95": [
+                0.9809820924957077,
+                1.013986572841646
+              ],
+              "nll_delta": -0.00233590714955811
+            },
+            "domain": {
+              "ppl_ratio": 1.0285440711116063,
+              "ci95": [
+                1.019192877156244,
+                1.0381588086765672
+              ],
+              "nll_delta": 0.028144279082592868
+            },
+            "gum": {
+              "ppl_ratio": 0.993849391290847,
+              "ci95": [
+                0.981296654552541,
+                1.006316503104135
+              ],
+              "tokens": 6951,
+              "documents": 30,
+              "sentences": 300
+            },
+            "wiki": {
+              "ppl_ratio": 0.9605496782733712,
+              "ci95": [
+                0.9486974480412368,
+                0.9726047991344035
+              ],
+              "tokens": 12953,
+              "documents": 61,
+              "sentences": 366
+            }
+          },
+          "local_loss": {
+            "digit": 0.0,
+            "apparel": 0.0,
+            "dot": 0.0
+          },
+          "checks": {
+            "accuracy": true,
+            "shuffled_gap": true,
+            "local_skills": true,
+            "text_retention": true
+          },
+          "edit_frobenius_norm": 12.086497126345801,
+          "passed": true
+        },
+        {
+          "gain": 0.0625,
+          "image": {
+            "point": 0.633,
+            "ci95": [
+              0.58,
+              0.6829999999999999
+            ]
+          },
+          "shuffled": {
+            "point": 0.0,
+            "ci95": [
+              0.0,
+              0.0
+            ]
+          },
+          "text_only": {
+            "point": 0.0,
+            "ci95": [
+              0.0,
+              0.0
+            ]
+          },
+          "paired_shuffled_gap": {
+            "point": 0.633,
+            "ci95": [
+              0.58,
+              0.6829999999999999
+            ]
+          },
+          "retention": {
+            "ewt": {
+              "ppl_ratio": 0.9921148264178685,
+              "ci95": [
+                0.9644305656096589,
+                1.0199541405861134
+              ],
+              "nll_delta": -0.007916425958693267
+            },
+            "domain": {
+              "ppl_ratio": 1.0988922751061663,
+              "ci95": [
+                1.0810596651607016,
+                1.118793225243516
+              ],
+              "nll_delta": 0.09430264978561474
+            },
+            "gum": {
+              "ppl_ratio": 0.9919421294957385,
+              "ci95": [
+                0.970616537462943,
+                1.0131392719116992
+              ],
+              "tokens": 6951,
+              "documents": 30,
+              "sentences": 300
+            },
+            "wiki": {
+              "ppl_ratio": 0.9154281816475536,
+              "ci95": [
+                0.8960866132465793,
+                0.9350709978178753
+              ],
+              "tokens": 12953,
+              "documents": 61,
+              "sentences": 366
+            }
+          },
+          "local_loss": {
+            "digit": 0.0,
+            "apparel": 0.0,
+            "dot": 0.0
+          },
+          "checks": {
+            "accuracy": true,
+            "shuffled_gap": true,
+            "local_skills": true,
+            "text_retention": false
+          },
+          "edit_frobenius_norm": 24.172994252691602,
+          "passed": false
+        },
+        {
+          "gain": 0.125,
+          "image": {
+            "point": 0.67,
+            "ci95": [
+              0.618,
+              0.722
+            ]
+          },
+          "shuffled": {
+            "point": 0.0,
+            "ci95": [
+              0.0,
+              0.0
+            ]
+          },
+          "text_only": {
+            "point": 0.02,
+            "ci95": [
+              0.02,
+              0.02
+            ]
+          },
+          "paired_shuffled_gap": {
+            "point": 0.67,
+            "ci95": [
+              0.618,
+              0.722
+            ]
+          },
+          "retention": {
+            "ewt": {
+              "ppl_ratio": 1.006373248000739,
+              "ci95": [
+                0.9567251378098676,
+                1.0576738959390635
+              ],
+              "nll_delta": 0.0063530247354754345
+            },
+            "domain": {
+              "ppl_ratio": 1.411887112385857,
+              "ci95": [
+                1.3604319003412575,
+                1.473062844649595
+              ],
+              "nll_delta": 0.3449271871397511
+            },
+            "gum": {
+              "ppl_ratio": 1.0231782344097589,
+              "ci95": [
+                0.980975280895379,
+                1.0669743059348666
+              ],
+              "tokens": 6951,
+              "documents": 30,
+              "sentences": 300
+            },
+            "wiki": {
+              "ppl_ratio": 0.8650868740304597,
+              "ci95": [
+                0.8320722828305118,
+                0.8988077468620854
+              ],
+              "tokens": 12953,
+              "documents": 61,
+              "sentences": 366
+            }
+          },
+          "local_loss": {
+            "digit": 0.0,
+            "apparel": 0.0,
+            "dot": 0.0
+          },
+          "checks": {
+            "accuracy": true,
+            "shuffled_gap": true,
+            "local_skills": true,
+            "text_retention": false
+          },
+          "edit_frobenius_norm": 48.345988505383204,
+          "passed": false
+        },
+        {
+          "gain": 0.25,
+          "image": {
+            "point": 0.669,
+            "ci95": [
+              0.616975,
+              0.7200249999999996
+            ]
+          },
+          "shuffled": {
+            "point": 0.002,
+            "ci95": [
+              0.0,
+              0.005
+            ]
+          },
+          "text_only": {
+            "point": 0.06,
+            "ci95": [
+              0.06,
+              0.06
+            ]
+          },
+          "paired_shuffled_gap": {
+            "point": 0.6669999999999999,
+            "ci95": [
+              0.615,
+              0.718
+            ]
+          },
+          "retention": {
+            "ewt": {
+              "ppl_ratio": 1.231756621777827,
+              "ci95": [
+                1.1337448016921206,
+                1.341356538830374
+              ],
+              "nll_delta": 0.2084412983380411
+            },
+            "domain": {
+              "ppl_ratio": 3.315171855490867,
+              "ci95": [
+                3.014144514848418,
+                3.6944300043125717
+              ],
+              "nll_delta": 1.1985094640711211
+            },
+            "gum": {
+              "ppl_ratio": 1.312665323583402,
+              "ci95": [
+                1.2045956439729781,
+                1.423819528870996
+              ],
+              "tokens": 6951,
+              "documents": 30,
+              "sentences": 300
+            },
+            "wiki": {
+              "ppl_ratio": 0.9832920609728814,
+              "ci95": [
+                0.9254746882320999,
+                1.0427761766155164
+              ],
+              "tokens": 12953,
+              "documents": 61,
+              "sentences": 366
+            }
+          },
+          "local_loss": {
+            "digit": 0.0,
+            "apparel": 0.0,
+            "dot": 0.0
+          },
+          "checks": {
+            "accuracy": true,
+            "shuffled_gap": true,
+            "local_skills": true,
+            "text_retention": false
+          },
+          "edit_frobenius_norm": 96.69197701076641,
+          "passed": false
+        },
+        {
+          "gain": 0.5,
+          "image": {
+            "point": 0.669,
+            "ci95": [
+              0.617,
+              0.721
+            ]
+          },
+          "shuffled": {
+            "point": 0.0030000000000000005,
+            "ci95": [
+              0.0,
+              0.006000000000000001
+            ]
+          },
+          "text_only": {
+            "point": 0.1,
+            "ci95": [
+              0.1,
+              0.1
+            ]
+          },
+          "paired_shuffled_gap": {
+            "point": 0.6659999999999999,
+            "ci95": [
+              0.614,
+              0.7170000000000001
+            ]
+          },
+          "retention": {
+            "ewt": {
+              "ppl_ratio": 2.303322928545577,
+              "ci95": [
+                2.0228127794291875,
+                2.6353082998495165
+              ],
+              "nll_delta": 0.8343528318272762
+            },
+            "domain": {
+              "ppl_ratio": 28.789156975495725,
+              "ci95": [
+                23.878361009171346,
+                35.62488704916428
+              ],
+              "nll_delta": 3.359998822343877
+            },
+            "gum": {
+              "ppl_ratio": 2.812880077231647,
+              "ci95": [
+                2.393964587027113,
+                3.272458682235605
+              ],
+              "tokens": 6951,
+              "documents": 30,
+              "sentences": 300
+            },
+            "wiki": {
+              "ppl_ratio": 1.69625826360325,
+              "ci95": [
+                1.5581346812501855,
+                1.8439217623879212
+              ],
+              "tokens": 12953,
+              "documents": 61,
+              "sentences": 366
+            }
+          },
+          "local_loss": {
+            "digit": 0.0,
+            "apparel": 0.0,
+            "dot": 0.0
+          },
+          "checks": {
+            "accuracy": true,
+            "shuffled_gap": true,
+            "local_skills": true,
+            "text_retention": false
+          },
+          "edit_frobenius_norm": 193.38395402153282,
+          "passed": false
+        }
+      ]
+    }
+  }
+}

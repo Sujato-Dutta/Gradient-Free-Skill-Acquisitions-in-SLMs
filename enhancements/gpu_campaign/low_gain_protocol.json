@@ -1,0 +1,17 @@
+{
+  "host": "tinystories",
+  "banks": ["60013", "60017"],
+  "device": "cpu",
+  "threads_per_task": 2,
+  "base_repair_job": 3712913,
+  "base_placement_job": 3712433,
+  "base_repair_protocol_sha256": "11033fae6672f27ef9d6f1b4e8ce13457160be50ed972ae311ce134c8f39a7c3",
+  "value_head": 15,
+  "protection_weight": 100,
+  "relative_ridge": 0.01,
+  "gains": [0, 0.00390625, 0.0078125, 0.015625, 0.03125, 0.0625, 0.125, 0.25, 0.5],
+  "repeat_anchor": 0.5,
+  "anchor_relative_ppl_tolerance": 0.0001,
+  "selection": "The same gain must pass the original accuracy, shuffled-image, local skill and per-corpus point-estimate perplexity screens on both banks. Among common passing gains, maximize the lower bank's unrestricted accuracy, breaking ties in favor of the smaller gain. A passing development gain is eligible for internal classifier-permutation tests. Independent confirmation remains gated.",
+  "scope": "This is a gain-only refinement using the existing construction and pilot IDs, the original fits and all four development retention corpora. Score every gain on image, shuffled image, local skill and retention, including gains that fail an early criterion. Record the text-only control at each gain. The selection and confirmation images stay reserved."
+}

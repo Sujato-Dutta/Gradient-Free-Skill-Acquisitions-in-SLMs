@@ -1,0 +1,44 @@
+{
+  "experiment": "F1–F3 frozen post-confirmation follow-up",
+  "host": "tinystories",
+  "device": "cpu",
+  "threads": 2,
+  "banks": ["60101", "60103", "60107", "60109", "60113"],
+  "route_b_job": 3713437,
+  "route_b_summary_sha256": "f4053251c5e46c91c6a34915f2be3396e83478d925fd6cd277f293a4dec14311",
+  "cohort_sha256": "da713023cc6802a85f485b90da5516642aaf00c2cb9ee69dbed4cc8d8bb3ea4a",
+  "gain": 0.03125,
+  "head": 15,
+  "shifts": [1, 2],
+  "bootstrap": {"seed": 62447, "draws": 10000},
+  "f1": {
+    "mean_off_diagonal_accuracy": 0.45,
+    "fraction_of_recipient_matched_accuracy": 0.85,
+    "mean_recipient_preference_on_disagreements": 0.20,
+    "report": "Compute all 25 source-to-recipient combinations of fixed original D2 deltas. Reuse the archived full diagonal after exact replay of its first prompt at every original delay and one permutation. Record gold accuracy, source and recipient vote agreement, gold accuracy on vote disagreements, verified recipient permutation following and sham contrast, and all five corpus retention ratios. Weight the 20 off-diagonal cells equally. Compare their mean to the mean of their corresponding diagonals. Average per-cell differences in recipient and source agreement on vote disagreements with equal cell weights. Require the lower paired 95% bound for recipient preference to exceed zero, in addition to all three point thresholds. Resample shared images jointly within true classes across all pairs."
+  },
+  "f2": {
+    "delays": [0, 2, 8],
+    "conditions": {
+      "identity": ["What digit is shown? Answer:", "Read the handwritten digit. Answer:"],
+      "paraphrase": ["Which number appears in the image? Answer:", "What is the pictured numeral? Answer:"],
+      "neutral": ["We are waiting quietly.", "It was a quiet morning."],
+      "unrelated": ["What color is the sky? Answer:", "Is the sun warm? Answer:"],
+      "continuation": ["The little girl went to the", "A dog ran across the"],
+      "distractor": ["Ignore the image. Complete the sentence: He opened the", "Ignore the image. Finish the story: She saw a"]
+    },
+    "continuations": {
+      "neutral": [" Then the door opened.", " The birds began to sing."],
+      "unrelated": [" Blue.", " Yes."],
+      "continuation": [" park with her friend.", " road to find its owner."],
+      "distractor": [" door and looked inside.", " bird resting in the tree."]
+    },
+    "report": "For every bank, score each context with the frozen edit active or disabled, under identical raster inputs, a zero-pixel marker-only input and no image. Also score matching no-image contexts on the pretrained host. Within each family, use the fixed period token to left-pad prompts to equal token count, with 0/2/8 further periods for the delay conditions. Score top-1 single-decimal-digit emission using all tokenizer aliases; accuracy and teacher agreement use the canonical ten IDs. Selection contrasts average identity and paraphrase versus each nonidentity context and their equal mean. Record intermediate positions predicting each real suffix token, intermediate intended-digit evidence relative to the best nontarget logit, and teacher-forced NLL on real suffix and fixed continuation tokens. Exclude padding from NLL. Native no-image diagnostics describe the fixed contexts. Image bootstrap pairs all templates, delays and banks."
+  },
+  "f3": {
+    "calibration": "counterfactual",
+    "alpha": 0.0,
+    "report": "Run the fixed E2 counterfactual calibration with gain 1/32, head 15 and individual targets on the same five banks. Fit only on the original 320 construction rasters under maps 0, +3 and +4. Compare all 25 crossed installations with F1. Evaluate fixed-bank accuracy, permutation following, corpus retention and the paired difference in off-diagonal transfer from the original D2 calibration. Use the same previously evaluated cohort without additional selection."
+  },
+  "boundary": "No changes to existing archives, manifold, output head or parameter counts. No additional tuning or larger models. The same 580 previously evaluated images and five fixed prototype banks are used for all primary comparisons. This is a fixed post-confirmation analysis. No manuscript edits."
+}

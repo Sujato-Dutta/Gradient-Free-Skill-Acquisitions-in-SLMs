@@ -1,0 +1,380 @@
+{
+  "host": {
+    "repo": "roneneldan/TinyStories-33M",
+    "revision": "2ad0a164221b7c4d21cac7c46aec74f6f98dbfc8",
+    "sha256": "41316d3bad3cf7766cbc36443a71c5ef05321a1c4fa14855df537998c6dad302",
+    "parameters": 68514048,
+    "tied_storage": [
+      [
+        "transformer.wte.weight",
+        "lm_head.weight"
+      ]
+    ],
+    "implementation_sha256": {
+      "config.json": "c82f25171b0caede61ca42c728209553f8aa19c17c02c1b4f9b8d3c77af0be94"
+    },
+    "tokenizer_sha256": "f6ed3d307010c244c22aeffbde05f419cf277c23e64cf98b673cac5449cfeff5",
+    "upstream_generate_available": true
+  },
+  "execution": {
+    "python": "3.10.19",
+    "platform": "Linux",
+    "torch": "2.8.0+cu128",
+    "transformers": "4.56.2",
+    "cpu_ids": [
+      0,
+      1
+    ],
+    "intra_op": 2,
+    "inter_op": 1,
+    "slurm_job": "3713319"
+  },
+  "protocol_sha256": "2bdab0d5fda6649e3c20c87f1493ce944c763b161b860f26dc1de606a4712558",
+  "families": [
+    {
+      "templates": {
+        "even": "The digit is {digit}. Is the digit even? Answer:",
+        "odd": "The digit is {digit}. Is the digit odd? Answer:"
+      },
+      "both_questions_correct": {
+        "answer": 0,
+        "forced": 4
+      },
+      "digits": {
+        "0": {
+          "even": {
+            "top_id": 447,
+            "token": "\ufffd",
+            "expected": "yes",
+            "answer": null,
+            "forced": "no"
+          },
+          "odd": {
+            "top_id": 447,
+            "token": "\ufffd",
+            "expected": "no",
+            "answer": null,
+            "forced": "no"
+          }
+        },
+        "1": {
+          "even": {
+            "top_id": 198,
+            "token": "\n",
+            "expected": "no",
+            "answer": null,
+            "forced": "yes"
+          },
+          "odd": {
+            "top_id": 198,
+            "token": "\n",
+            "expected": "yes",
+            "answer": null,
+            "forced": "yes"
+          }
+        },
+        "2": {
+          "even": {
+            "top_id": 198,
+            "token": "\n",
+            "expected": "yes",
+            "answer": null,
+            "forced": "yes"
+          },
+          "odd": {
+            "top_id": 198,
+            "token": "\n",
+            "expected": "no",
+            "answer": null,
+            "forced": "no"
+          }
+        },
+        "3": {
+          "even": {
+            "top_id": 198,
+            "token": "\n",
+            "expected": "no",
+            "answer": null,
+            "forced": "yes"
+          },
+          "odd": {
+            "top_id": 198,
+            "token": "\n",
+            "expected": "yes",
+            "answer": null,
+            "forced": "no"
+          }
+        },
+        "4": {
+          "even": {
+            "top_id": 198,
+            "token": "\n",
+            "expected": "yes",
+            "answer": null,
+            "forced": "yes"
+          },
+          "odd": {
+            "top_id": 198,
+            "token": "\n",
+            "expected": "no",
+            "answer": null,
+            "forced": "no"
+          }
+        },
+        "5": {
+          "even": {
+            "top_id": 198,
+            "token": "\n",
+            "expected": "no",
+            "answer": null,
+            "forced": "yes"
+          },
+          "odd": {
+            "top_id": 198,
+            "token": "\n",
+            "expected": "yes",
+            "answer": null,
+            "forced": "no"
+          }
+        },
+        "6": {
+          "even": {
+            "top_id": 198,
+            "token": "\n",
+            "expected": "yes",
+            "answer": null,
+            "forced": "yes"
+          },
+          "odd": {
+            "top_id": 198,
+            "token": "\n",
+            "expected": "no",
+            "answer": null,
+            "forced": "no"
+          }
+        },
+        "7": {
+          "even": {
+            "top_id": 198,
+            "token": "\n",
+            "expected": "no",
+            "answer": null,
+            "forced": "yes"
+          },
+          "odd": {
+            "top_id": 198,
+            "token": "\n",
+            "expected": "yes",
+            "answer": null,
+            "forced": "no"
+          }
+        },
+        "8": {
+          "even": {
+            "top_id": 198,
+            "token": "\n",
+            "expected": "yes",
+            "answer": null,
+            "forced": "yes"
+          },
+          "odd": {
+            "top_id": 198,
+            "token": "\n",
+            "expected": "no",
+            "answer": null,
+            "forced": "no"
+          }
+        },
+        "9": {
+          "even": {
+            "top_id": 198,
+            "token": "\n",
+            "expected": "no",
+            "answer": null,
+            "forced": "yes"
+          },
+          "odd": {
+            "top_id": 198,
+            "token": "\n",
+            "expected": "yes",
+            "answer": null,
+            "forced": "no"
+          }
+        }
+      }
+    },
+    {
+      "templates": {
+        "even": "Consider the digit {digit}. Is it an even number? Answer:",
+        "odd": "Consider the digit {digit}. Is it an odd number? Answer:"
+      },
+      "both_questions_correct": {
+        "answer": 0,
+        "forced": 3
+      },
+      "digits": {
+        "0": {
+          "even": {
+            "top_id": 198,
+            "token": "\n",
+            "expected": "yes",
+            "answer": null,
+            "forced": "no"
+          },
+          "odd": {
+            "top_id": 198,
+            "token": "\n",
+            "expected": "no",
+            "answer": null,
+            "forced": "no"
+          }
+        },
+        "1": {
+          "even": {
+            "top_id": 3363,
+            "token": " Yes",
+            "expected": "no",
+            "answer": "yes",
+            "forced": "yes"
+          },
+          "odd": {
+            "top_id": 198,
+            "token": "\n",
+            "expected": "yes",
+            "answer": null,
+            "forced": "yes"
+          }
+        },
+        "2": {
+          "even": {
+            "top_id": 198,
+            "token": "\n",
+            "expected": "yes",
+            "answer": null,
+            "forced": "yes"
+          },
+          "odd": {
+            "top_id": 198,
+            "token": "\n",
+            "expected": "no",
+            "answer": null,
+            "forced": "no"
+          }
+        },
+        "3": {
+          "even": {
+            "top_id": 32307,
+            "token": " Reward",
+            "expected": "no",
+            "answer": null,
+            "forced": "yes"
+          },
+          "odd": {
+            "top_id": 198,
+            "token": "\n",
+            "expected": "yes",
+            "answer": null,
+            "forced": "no"
+          }
+        },
+        "4": {
+          "even": {
+            "top_id": 3363,
+            "token": " Yes",
+            "expected": "yes",
+            "answer": "yes",
+            "forced": "yes"
+          },
+          "odd": {
+            "top_id": 198,
+            "token": "\n",
+            "expected": "no",
+            "answer": null,
+            "forced": "yes"
+          }
+        },
+        "5": {
+          "even": {
+            "top_id": 198,
+            "token": "\n",
+            "expected": "no",
+            "answer": null,
+            "forced": "yes"
+          },
+          "odd": {
+            "top_id": 198,
+            "token": "\n",
+            "expected": "yes",
+            "answer": null,
+            "forced": "yes"
+          }
+        },
+        "6": {
+          "even": {
+            "top_id": 1867,
+            "token": " What",
+            "expected": "yes",
+            "answer": null,
+            "forced": "yes"
+          },
+          "odd": {
+            "top_id": 9699,
+            "token": " Six",
+            "expected": "no",
+            "answer": null,
+            "forced": "no"
+          }
+        },
+        "7": {
+          "even": {
+            "top_id": 198,
+            "token": "\n",
+            "expected": "no",
+            "answer": null,
+            "forced": "yes"
+          },
+          "odd": {
+            "top_id": 198,
+            "token": "\n",
+            "expected": "yes",
+            "answer": null,
+            "forced": "yes"
+          }
+        },
+        "8": {
+          "even": {
+            "top_id": 1867,
+            "token": " What",
+            "expected": "yes",
+            "answer": null,
+            "forced": "yes"
+          },
+          "odd": {
+            "top_id": 198,
+            "token": "\n",
+            "expected": "no",
+            "answer": null,
+            "forced": "no"
+          }
+        },
+        "9": {
+          "even": {
+            "top_id": 1867,
+            "token": " What",
+            "expected": "no",
+            "answer": null,
+            "forced": "yes"
+          },
+          "odd": {
+            "top_id": 198,
+            "token": "\n",
+            "expected": "yes",
+            "answer": null,
+            "forced": "no"
+          }
+        }
+      }
+    }
+  ],
+  "passed": false
+}

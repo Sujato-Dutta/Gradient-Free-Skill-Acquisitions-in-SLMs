@@ -1,0 +1,14 @@
+{
+  "host": "tinystories",
+  "banks": ["60013", "60017"],
+  "cohort": "selection",
+  "question": "Please read the single handwritten digit. Answer:",
+  "delay_token": " .",
+  "delays": [0, 1, 2, 4, 8],
+  "permutations": [1, 2],
+  "minimum_suffix_following_on_verified_local_switches": 0.7,
+  "bootstrap_seed": 60403,
+  "bootstrap_draws": 10000,
+  "criteria": "Require both shifts on both banks to meet 70% following on locally verified switches, with a positive paired lower 95% gain over the unpermuted model scored against the same permuted targets. Require a positive lower 95% loss in teacher agreement when the original digit writes are muted, and an exact restore replay. Report full-panel results and the size of each verified subset.",
+  "scope": "Use the common gain selected by the frozen low-gain screen. Reconstruct the same value correction on construction images. Change only the mapping from installed digit prototype slots to vocabulary directions for the two interventions. Do not refit the value correction after changing the mapping. The 580 confirmation images and their templates remain sealed. This step tests identity retrieval only."
+}

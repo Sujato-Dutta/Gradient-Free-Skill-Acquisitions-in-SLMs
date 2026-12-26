@@ -1,0 +1,27 @@
+{
+  "host": "tinystories",
+  "bank": "60101",
+  "bank_choice": "The first bank in the frozen five-bank order, fixed before F4 scoring. Run a single bounded pilot.",
+  "fn": "F5 diagnostic subtraction followed by one rank-one query rewrite if the diagnostic passes",
+  "fit_image_role": "construction",
+  "fit_images_per_digit": 8,
+  "evaluation_image_role": "selection",
+  "fit_text_count": 32,
+  "delays": [0, 2, 8],
+  "fit": {
+    "identity": ["Name the numeral you see. Reply:", "Read the figure in the picture. Reply:", "Identify the pictured digit. Reply:"],
+    "unrelated": ["Why do leaves change color? Reply:", "What sound does a bell make? Reply:", "Where do boats float? Reply:"],
+    "continuations": [" They lose their green color.", " A ringing sound.", " On water."]
+  },
+  "holdout": {
+    "identity": ["Which single digit was drawn here? Reply:", "Transcribe the numeral in this image. Reply:", "Give the value of the handwritten symbol. Reply:"],
+    "unrelated": ["Which animal makes honey? Reply:", "What do we use to tell time? Reply:", "What falls from clouds in winter? Reply:"],
+    "continuations": [" A bee.", " A clock.", " Snow."]
+  },
+  "protection": {"lda_relative_ridge": 0.05, "query_relative_ridge": 0.01, "text_weight": 20, "key_relative_ridge": 0.05, "image_logit_penalty": 8.0},
+  "thresholds": {"identity_accuracy": 0.50, "unrelated_emission": 0.15, "emission_gap": 0.35, "excess_tail_nll": 0.5, "max_ppl_upper": 1.05},
+  "bootstrap": {"seed": 62573, "draws": 10000},
+  "boundary": "Freeze F3 matched value rows at gain 1/32. Fit only on the first eight construction images of each digit, fresh fit prompts and the first 32 existing language calibration samples. Evaluate once on all previous development-selection images with separately frozen question families. Never evaluate the 580 confirmation images in this pilot. Length-match stems with the campaign period token. Score both the unconditional frozen F3 baseline and placement-only against the same held-out prompts. Include marker-only and no-image diagnostics. Reference text loss is placement-only with the same pixels. Measure paired pure-text perplexity against the stock host on the five established panels.",
+  "diagnostic": "Subtract only the value edit contribution after native head attention and before the residual addition. Oracle keeps the contribution at the identity answer position only and disables it everywhere else. A separate learned diagnostic uses the regularized LDA decision on query states and is scored without prompt labels. The oracle must pass all specified gates before autonomous scoring. Report both diagnostics separately from weight-only inference.",
+  "rewrite": "Estimate a key direction by whitening the image-minus-text key contrast with the protected-text key Gram matrix. Use the regularized LDA score to define a bounded negative target for unwanted raster queries, with zero target for identity answers and protected ordinary text. Solve for one scalar linear functional of pre-query states with a text-protection penalty. Write its outer product with the key direction into the selected query rows only. No gain or threshold tuning, no selection on held-out outcomes, and no wider search after this attempt."
+}

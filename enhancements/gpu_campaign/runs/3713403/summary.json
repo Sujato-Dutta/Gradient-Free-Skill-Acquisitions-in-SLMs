@@ -1,0 +1,1399 @@
+{
+  "comparison_objective": "original D2",
+  "banks": {
+    "60013": {
+      "analytical": {
+        "failures": 1,
+        "mean_retrieval": 0.544,
+        "mean_fit_seconds": 0.028423791751265526,
+        "runs": [
+          {
+            "seed": null,
+            "fit_seconds": 0.028423791751265526,
+            "retrieval": 0.544,
+            "shuffled_gap": 0.535,
+            "local_change": {
+              "digit": -0.0,
+              "apparel": -0.0,
+              "dot": -0.0
+            },
+            "permutation_following": {
+              "1": {
+                "point": 0.48148148148148145,
+                "ci95": [
+                  0.437696335078534,
+                  0.5260427989130434
+                ]
+              },
+              "2": {
+                "point": 0.44947368421052636,
+                "ci95": [
+                  0.3989527418021493,
+                  0.4994818652849741
+                ]
+              },
+              "5": {
+                "point": 0.506951871657754,
+                "ci95": [
+                  0.46632110717207526,
+                  0.5494623655913978
+                ]
+              },
+              "6": {
+                "point": 0.46249999999999997,
+                "ci95": [
+                  0.4138279578971068,
+                  0.5091860403955395
+                ]
+              }
+            },
+            "retention": {
+              "ewt": {
+                "ppl_ratio": 1.0066553262811546,
+                "ci95": [
+                  0.9880076252868681,
+                  1.0260882777354599
+                ],
+                "nll_delta": 0.006633277371593489
+              },
+              "domain": {
+                "ppl_ratio": 1.0373924900497138,
+                "ci95": [
+                  1.026685862893097,
+                  1.0484981591431868
+                ],
+                "nll_delta": 0.036710343704905106
+              },
+              "gum": {
+                "ppl_ratio": 0.9926944004682012,
+                "ci95": [
+                  0.9783679612986877,
+                  1.007197385502026
+                ],
+                "tokens": 6951,
+                "documents": 30,
+                "sentences": 300
+              },
+              "wiki": {
+                "ppl_ratio": 0.9618061094356032,
+                "ci95": [
+                  0.9493401613631315,
+                  0.9747680521177725
+                ],
+                "tokens": 12953,
+                "documents": 61,
+                "sentences": 366
+              }
+            },
+            "passed": false,
+            "checks": {
+              "accuracy": true,
+              "shuffled_gap": true,
+              "primary_following": false,
+              "positive_shift_transfer": true,
+              "muting_loss": true,
+              "skills": true,
+              "retention": true
+            },
+            "objective_at_analytical": 1138.3897661696196,
+            "selected_optimizer_trial": null,
+            "sha256": "c5b0e5070d30a4aecc946da45b52b6dabc4cbfa4ffb32151ba56d56553e5ab5e"
+          }
+        ]
+      },
+      "cold": {
+        "failures": 3,
+        "mean_retrieval": 0.5376666666666667,
+        "mean_fit_seconds": 10.383754740158716,
+        "runs": [
+          {
+            "seed": 61901,
+            "fit_seconds": 10.40314387716353,
+            "retrieval": 0.545,
+            "shuffled_gap": 0.535,
+            "local_change": {
+              "digit": -0.0,
+              "apparel": -0.0,
+              "dot": -0.0
+            },
+            "permutation_following": {
+              "1": {
+                "point": 0.47619047619047616,
+                "ci95": [
+                  0.4333333333333333,
+                  0.519576992308951
+                ]
+              },
+              "2": {
+                "point": 0.44947368421052636,
+                "ci95": [
+                  0.39893617021276595,
+                  0.5
+                ]
+              },
+              "5": {
+                "point": 0.509090909090909,
+                "ci95": [
+                  0.46842105263157896,
+                  0.5518334406585099
+                ]
+              },
+              "6": {
+                "point": 0.4635416666666667,
+                "ci95": [
+                  0.41570680628272255,
+                  0.509375
+                ]
+              }
+            },
+            "retention": {
+              "ewt": {
+                "ppl_ratio": 1.0100246488775493,
+                "ci95": [
+                  0.9916508530237708,
+                  1.0290919377201133
+                ],
+                "nll_delta": 0.009974735384631816
+              },
+              "domain": {
+                "ppl_ratio": 1.0374058781430908,
+                "ci95": [
+                  1.027048298112842,
+                  1.0482568440738627
+                ],
+                "nll_delta": 0.03672324914533967
+              },
+              "gum": {
+                "ppl_ratio": 0.9942751300895334,
+                "ci95": [
+                  0.9799096387607197,
+                  1.0087739911637668
+                ],
+                "tokens": 6951,
+                "documents": 30,
+                "sentences": 300
+              },
+              "wiki": {
+                "ppl_ratio": 0.9665362032153559,
+                "ci95": [
+                  0.9543133955896209,
+                  0.9789987116893646
+                ],
+                "tokens": 12953,
+                "documents": 61,
+                "sentences": 366
+              }
+            },
+            "passed": false,
+            "checks": {
+              "accuracy": true,
+              "shuffled_gap": true,
+              "primary_following": false,
+              "positive_shift_transfer": true,
+              "muting_loss": true,
+              "skills": true,
+              "retention": true
+            },
+            "objective_at_analytical": 1138.3897661696196,
+            "selected_optimizer_trial": {
+              "construction_objective": 1156.1094756375855,
+              "step": 600,
+              "lr": 0.013379577293839161,
+              "seconds": 1.8360715918242931
+            },
+            "sha256": "18467a3e823286565f7fafd34f82d9ecc5247e95bac341e36755b3b67c87e7e9"
+          },
+          {
+            "seed": 61909,
+            "fit_seconds": 10.356234161183238,
+            "retrieval": 0.526,
+            "shuffled_gap": 0.515,
+            "local_change": {
+              "digit": -0.0,
+              "apparel": -0.0,
+              "dot": -0.0
+            },
+            "permutation_following": {
+              "1": {
+                "point": 0.48404255319148937,
+                "ci95": [
+                  0.43915286404416837,
+                  0.5304812834224599
+                ]
+              },
+              "2": {
+                "point": 0.45052631578947366,
+                "ci95": [
+                  0.4,
+                  0.5010416666666666
+                ]
+              },
+              "5": {
+                "point": 0.4919786096256685,
+                "ci95": [
+                  0.45217275670675294,
+                  0.5329787234042553
+                ]
+              },
+              "6": {
+                "point": 0.45416666666666666,
+                "ci95": [
+                  0.40523560209424087,
+                  0.5020833333333333
+                ]
+              }
+            },
+            "retention": {
+              "ewt": {
+                "ppl_ratio": 1.0046100709465497,
+                "ci95": [
+                  0.9859037708307198,
+                  1.0238612059447634
+                ],
+                "nll_delta": 0.004599477115879978
+              },
+              "domain": {
+                "ppl_ratio": 1.0356449664419982,
+                "ci95": [
+                  1.0250125967256396,
+                  1.0469583221556575
+                ],
+                "nll_delta": 0.035024388618874275
+              },
+              "gum": {
+                "ppl_ratio": 0.9907897353776649,
+                "ci95": [
+                  0.9768636399914638,
+                  1.0046068609550844
+                ],
+                "tokens": 6951,
+                "documents": 30,
+                "sentences": 300
+              },
+              "wiki": {
+                "ppl_ratio": 0.9626810743383483,
+                "ci95": [
+                  0.95028482298127,
+                  0.9753782108246725
+                ],
+                "tokens": 12953,
+                "documents": 61,
+                "sentences": 366
+              }
+            },
+            "passed": false,
+            "checks": {
+              "accuracy": true,
+              "shuffled_gap": true,
+              "primary_following": false,
+              "positive_shift_transfer": true,
+              "muting_loss": true,
+              "skills": true,
+              "retention": true
+            },
+            "objective_at_analytical": 1138.3897661696196,
+            "selected_optimizer_trial": {
+              "construction_objective": 1173.6047744558998,
+              "step": 600,
+              "lr": 0.013379577293839161,
+              "seconds": 1.7444967683404684
+            },
+            "sha256": "200f77a086c2c2760f3c065e9fb522531299b98c85c372d53e960c57eb8a64cc"
+          },
+          {
+            "seed": 61927,
+            "fit_seconds": 10.391886182129383,
+            "retrieval": 0.542,
+            "shuffled_gap": 0.534,
+            "local_change": {
+              "digit": -0.0,
+              "apparel": -0.0,
+              "dot": -0.0
+            },
+            "permutation_following": {
+              "1": {
+                "point": 0.4994708994708994,
+                "ci95": [
+                  0.45743243243243237,
+                  0.5427120535714285
+                ]
+              },
+              "2": {
+                "point": 0.44315789473684203,
+                "ci95": [
+                  0.39267015706806285,
+                  0.49312349372558795
+                ]
+              },
+              "5": {
+                "point": 0.5133689839572193,
+                "ci95": [
+                  0.4721311475409836,
+                  0.5561497326203207
+                ]
+              },
+              "6": {
+                "point": 0.46249999999999997,
+                "ci95": [
+                  0.41382614781634935,
+                  0.5094736842105264
+                ]
+              }
+            },
+            "retention": {
+              "ewt": {
+                "ppl_ratio": 1.0098039385255777,
+                "ci95": [
+                  0.990837580606454,
+                  1.0295745149107967
+                ],
+                "nll_delta": 0.009756191737684156
+              },
+              "domain": {
+                "ppl_ratio": 1.0379520708117422,
+                "ci95": [
+                  1.0274540993099286,
+                  1.0491678766924575
+                ],
+                "nll_delta": 0.037249609122457755
+              },
+              "gum": {
+                "ppl_ratio": 0.9940604581344081,
+                "ci95": [
+                  0.9796585910706112,
+                  1.008707107411517
+                ],
+                "tokens": 6951,
+                "documents": 30,
+                "sentences": 300
+              },
+              "wiki": {
+                "ppl_ratio": 0.967477122989706,
+                "ci95": [
+                  0.955253102852915,
+                  0.9800181211235337
+                ],
+                "tokens": 12953,
+                "documents": 61,
+                "sentences": 366
+              }
+            },
+            "passed": false,
+            "checks": {
+              "accuracy": true,
+              "shuffled_gap": true,
+              "primary_following": false,
+              "positive_shift_transfer": true,
+              "muting_loss": true,
+              "skills": true,
+              "retention": true
+            },
+            "objective_at_analytical": 1138.3897661696196,
+            "selected_optimizer_trial": {
+              "construction_objective": 1157.339191159169,
+              "step": 600,
+              "lr": 0.013379577293839161,
+              "seconds": 1.749578345566988
+            },
+            "sha256": "aa2b794dfa18435d0690fac20d272849d955f42df1ed30a8e1e97c35d8fe567c"
+          }
+        ]
+      },
+      "warm": {
+        "failures": 3,
+        "mean_retrieval": 0.538,
+        "mean_fit_seconds": 9.752158811936775,
+        "runs": [
+          {
+            "seed": 61901,
+            "fit_seconds": 10.186808807775378,
+            "retrieval": 0.544,
+            "shuffled_gap": 0.534,
+            "local_change": {
+              "digit": -0.0,
+              "apparel": -0.0,
+              "dot": -0.0
+            },
+            "permutation_following": {
+              "1": {
+                "point": 0.47619047619047616,
+                "ci95": [
+                  0.433160621761658,
+                  0.519576992308951
+                ]
+              },
+              "2": {
+                "point": 0.45263157894736844,
+                "ci95": [
+                  0.40305494505494505,
+                  0.5031587346024635
+                ]
+              },
+              "5": {
+                "point": 0.5080213903743316,
+                "ci95": [
+                  0.4666666666666667,
+                  0.551063829787234
+                ]
+              },
+              "6": {
+                "point": 0.4614583333333333,
+                "ci95": [
+                  0.41263157894736846,
+                  0.5077720207253886
+                ]
+              }
+            },
+            "retention": {
+              "ewt": {
+                "ppl_ratio": 1.0073848164787402,
+                "ci95": [
+                  0.9888904046258672,
+                  1.0264332589178327
+                ],
+                "nll_delta": 0.007357682227285043
+              },
+              "domain": {
+                "ppl_ratio": 1.0375070689265031,
+                "ci95": [
+                  1.0269670214282036,
+                  1.0484440763645986
+                ],
+                "nll_delta": 0.03682078652264067
+              },
+              "gum": {
+                "ppl_ratio": 0.9925696071236881,
+                "ci95": [
+                  0.9782340261885887,
+                  1.007057679137917
+                ],
+                "tokens": 6951,
+                "documents": 30,
+                "sentences": 300
+              },
+              "wiki": {
+                "ppl_ratio": 0.9640412491729412,
+                "ci95": [
+                  0.951681050279739,
+                  0.9768632747211573
+                ],
+                "tokens": 12953,
+                "documents": 61,
+                "sentences": 366
+              }
+            },
+            "passed": false,
+            "checks": {
+              "accuracy": true,
+              "shuffled_gap": true,
+              "primary_following": false,
+              "positive_shift_transfer": true,
+              "muting_loss": true,
+              "skills": true,
+              "retention": true
+            },
+            "objective_at_analytical": 1138.3897661696196,
+            "selected_optimizer_trial": {
+              "construction_objective": 1154.5565547960027,
+              "step": 600,
+              "lr": 0.013379577293839161,
+              "seconds": 1.7090224269777536
+            },
+            "sha256": "458c21ca220230028cb0304e6576aac366ba697f858359448a1b0ea79659ef87"
+          },
+          {
+            "seed": 61909,
+            "fit_seconds": 10.268379310145974,
+            "retrieval": 0.53,
+            "shuffled_gap": 0.519,
+            "local_change": {
+              "digit": -0.0,
+              "apparel": -0.0,
+              "dot": -0.0
+            },
+            "permutation_following": {
+              "1": {
+                "point": 0.48404255319148937,
+                "ci95": [
+                  0.43937782493661115,
+                  0.5300546448087432
+                ]
+              },
+              "2": {
+                "point": 0.451578947368421,
+                "ci95": [
+                  0.4010582010582011,
+                  0.5020833333333333
+                ]
+              },
+              "5": {
+                "point": 0.49518716577540106,
+                "ci95": [
+                  0.45434782608695656,
+                  0.537174306561212
+                ]
+              },
+              "6": {
+                "point": 0.4541666666666666,
+                "ci95": [
+                  0.40523560209424087,
+                  0.5015544041450778
+                ]
+              }
+            },
+            "retention": {
+              "ewt": {
+                "ppl_ratio": 1.005997865372717,
+                "ci95": [
+                  0.9870940092797353,
+                  1.0258221246297967
+                ],
+                "nll_delta": 0.005979949779388845
+              },
+              "domain": {
+                "ppl_ratio": 1.0367968242316927,
+                "ci95": [
+                  1.0260821292272233,
+                  1.0478606336628595
+                ],
+                "nll_delta": 0.036135983563046085
+              },
+              "gum": {
+                "ppl_ratio": 0.9923820124629436,
+                "ci95": [
+                  0.9777626735567316,
+                  1.0071428741394597
+                ],
+                "tokens": 6951,
+                "documents": 30,
+                "sentences": 300
+              },
+              "wiki": {
+                "ppl_ratio": 0.9611834935923196,
+                "ci95": [
+                  0.9487348291587221,
+                  0.9741606073861846
+                ],
+                "tokens": 12953,
+                "documents": 61,
+                "sentences": 366
+              }
+            },
+            "passed": false,
+            "checks": {
+              "accuracy": true,
+              "shuffled_gap": true,
+              "primary_following": false,
+              "positive_shift_transfer": true,
+              "muting_loss": true,
+              "skills": true,
+              "retention": true
+            },
+            "objective_at_analytical": 1138.3897661696196,
+            "selected_optimizer_trial": {
+              "construction_objective": 1164.9337109159364,
+              "step": 600,
+              "lr": 0.013379577293839161,
+              "seconds": 1.721780065447092
+            },
+            "sha256": "52803cc3064f7fcceba2c8a2a01a087d6684eec37f7ebdf9e671d44ff3afb22e"
+          },
+          {
+            "seed": 61927,
+            "fit_seconds": 8.801288317888975,
+            "retrieval": 0.54,
+            "shuffled_gap": 0.531,
+            "local_change": {
+              "digit": -0.0,
+              "apparel": -0.0,
+              "dot": -0.0
+            },
+            "permutation_following": {
+              "1": {
+                "point": 0.48677248677248675,
+                "ci95": [
+                  0.444321479374111,
+                  0.53015873015873
+                ]
+              },
+              "2": {
+                "point": 0.44421052631578944,
+                "ci95": [
+                  0.39364994934143865,
+                  0.4947916666666667
+                ]
+              },
+              "5": {
+                "point": 0.5112299465240642,
+                "ci95": [
+                  0.4702127659574468,
+                  0.5542553191489362
+                ]
+              },
+              "6": {
+                "point": 0.4604166666666667,
+                "ci95": [
+                  0.4124983808290156,
+                  0.5067375145810162
+                ]
+              }
+            },
+            "retention": {
+              "ewt": {
+                "ppl_ratio": 1.0069946232690168,
+                "ci95": [
+                  0.9879811170699453,
+                  1.026995458029134
+                ],
+                "nll_delta": 0.006970274366676129
+              },
+              "domain": {
+                "ppl_ratio": 1.0377387622091123,
+                "ci95": [
+                  1.026817701478654,
+                  1.0489269879265126
+                ],
+                "nll_delta": 0.037044078896098835
+              },
+              "gum": {
+                "ppl_ratio": 0.9920679092415399,
+                "ci95": [
+                  0.977642543405701,
+                  1.0064281350612094
+                ],
+                "tokens": 6951,
+                "documents": 30,
+                "sentences": 300
+              },
+              "wiki": {
+                "ppl_ratio": 0.9604328808650554,
+                "ci95": [
+                  0.9479431500496251,
+                  0.9732855164099462
+                ],
+                "tokens": 12953,
+                "documents": 61,
+                "sentences": 366
+              }
+            },
+            "passed": false,
+            "checks": {
+              "accuracy": true,
+              "shuffled_gap": true,
+              "primary_following": false,
+              "positive_shift_transfer": true,
+              "muting_loss": true,
+              "skills": true,
+              "retention": true
+            },
+            "objective_at_analytical": 1138.3897661696196,
+            "selected_optimizer_trial": {
+              "construction_objective": 1153.497280305845,
+              "step": 600,
+              "lr": 0.013379577293839161,
+              "seconds": 1.4852137695997953
+            },
+            "sha256": "a6b378f5b1cba24e13b5b4ec1a9a96546e06626278446f10cea62d969f206e50"
+          }
+        ]
+      }
+    },
+    "60017": {
+      "analytical": {
+        "failures": 1,
+        "mean_retrieval": 0.539,
+        "mean_fit_seconds": 0.026069119572639465,
+        "runs": [
+          {
+            "seed": null,
+            "fit_seconds": 0.026069119572639465,
+            "retrieval": 0.539,
+            "shuffled_gap": 0.539,
+            "local_change": {
+              "digit": -0.0,
+              "apparel": -0.0,
+              "dot": -0.0
+            },
+            "permutation_following": {
+              "1": {
+                "point": 0.5243243243243243,
+                "ci95": [
+                  0.4765934193698407,
+                  0.5709681597860605
+                ]
+              },
+              "2": {
+                "point": 0.6087431693989072,
+                "ci95": [
+                  0.5622207207207207,
+                  0.6547486033519553
+                ]
+              },
+              "5": {
+                "point": 0.4782608695652174,
+                "ci95": [
+                  0.4404371584699453,
+                  0.5163043478260869
+                ]
+              },
+              "6": {
+                "point": 0.5092896174863387,
+                "ci95": [
+                  0.4614525139664804,
+                  0.5556756756756757
+                ]
+              }
+            },
+            "retention": {
+              "ewt": {
+                "ppl_ratio": 0.9976668189584893,
+                "ci95": [
+                  0.9809820924957077,
+                  1.013986572841646
+                ],
+                "nll_delta": -0.00233590714955811
+              },
+              "domain": {
+                "ppl_ratio": 1.0285440711116063,
+                "ci95": [
+                  1.019192877156244,
+                  1.0381588086765672
+                ],
+                "nll_delta": 0.028144279082592868
+              },
+              "gum": {
+                "ppl_ratio": 0.993849391290847,
+                "ci95": [
+                  0.981296654552541,
+                  1.006316503104135
+                ],
+                "tokens": 6951,
+                "documents": 30,
+                "sentences": 300
+              },
+              "wiki": {
+                "ppl_ratio": 0.9605496782733712,
+                "ci95": [
+                  0.9486974480412368,
+                  0.9726047991344035
+                ],
+                "tokens": 12953,
+                "documents": 61,
+                "sentences": 366
+              }
+            },
+            "passed": false,
+            "checks": {
+              "accuracy": true,
+              "shuffled_gap": true,
+              "primary_following": false,
+              "positive_shift_transfer": true,
+              "muting_loss": true,
+              "skills": true,
+              "retention": true
+            },
+            "objective_at_analytical": 838.6133736837492,
+            "selected_optimizer_trial": null,
+            "sha256": "add9fdb64d75c54dc1f2a74523330dc90b3d5833f4be7004d1eceaf97684b6f7"
+          }
+        ]
+      },
+      "cold": {
+        "failures": 3,
+        "mean_retrieval": 0.5353333333333333,
+        "mean_fit_seconds": 9.679522107665738,
+        "runs": [
+          {
+            "seed": 61901,
+            "fit_seconds": 10.148192634806037,
+            "retrieval": 0.537,
+            "shuffled_gap": 0.537,
+            "local_change": {
+              "digit": -0.0,
+              "apparel": -0.0,
+              "dot": -0.0
+            },
+            "permutation_following": {
+              "1": {
+                "point": 0.5275675675675676,
+                "ci95": [
+                  0.48043449505406033,
+                  0.5736263736263737
+                ]
+              },
+              "2": {
+                "point": 0.6043715846994535,
+                "ci95": [
+                  0.558695652173913,
+                  0.6492038694946825
+                ]
+              },
+              "5": {
+                "point": 0.47500000000000003,
+                "ci95": [
+                  0.4372340425531915,
+                  0.5133333333333333
+                ]
+              },
+              "6": {
+                "point": 0.5027322404371585,
+                "ci95": [
+                  0.45591397849462373,
+                  0.5475422985885859
+                ]
+              }
+            },
+            "retention": {
+              "ewt": {
+                "ppl_ratio": 0.9979237172452382,
+                "ci95": [
+                  0.9812224528626996,
+                  1.01413050938906
+                ],
+                "nll_delta": -0.002078441218038213
+              },
+              "domain": {
+                "ppl_ratio": 1.0284579890542886,
+                "ci95": [
+                  1.0191542548086012,
+                  1.0379818279839876
+                ],
+                "nll_delta": 0.028060582465039823
+              },
+              "gum": {
+                "ppl_ratio": 0.994127859999994,
+                "ci95": [
+                  0.9815501342322861,
+                  1.0067396053048134
+                ],
+                "tokens": 6951,
+                "documents": 30,
+                "sentences": 300
+              },
+              "wiki": {
+                "ppl_ratio": 0.961441089658894,
+                "ci95": [
+                  0.9498191554916017,
+                  0.9734170265431683
+                ],
+                "tokens": 12953,
+                "documents": 61,
+                "sentences": 366
+              }
+            },
+            "passed": false,
+            "checks": {
+              "accuracy": true,
+              "shuffled_gap": true,
+              "primary_following": false,
+              "positive_shift_transfer": true,
+              "muting_loss": true,
+              "skills": true,
+              "retention": true
+            },
+            "objective_at_analytical": 838.6133736837492,
+            "selected_optimizer_trial": {
+              "construction_objective": 856.0651261655896,
+              "step": 600,
+              "lr": 0.01205340967592314,
+              "seconds": 1.7263865284621716
+            },
+            "sha256": "65cf8866b7abc0a33f48c58d2863b872cd9ee1caea1a7ec0aa650e8670a4629d"
+          },
+          {
+            "seed": 61909,
+            "fit_seconds": 10.202253103256226,
+            "retrieval": 0.539,
+            "shuffled_gap": 0.539,
+            "local_change": {
+              "digit": -0.0,
+              "apparel": -0.0,
+              "dot": -0.0
+            },
+            "permutation_following": {
+              "1": {
+                "point": 0.5372972972972974,
+                "ci95": [
+                  0.48947368421052634,
+                  0.5840460091357135
+                ]
+              },
+              "2": {
+                "point": 0.6076502732240436,
+                "ci95": [
+                  0.5612903225806452,
+                  0.6538483146067415
+                ]
+              },
+              "5": {
+                "point": 0.4804347826086957,
+                "ci95": [
+                  0.4413398712654846,
+                  0.5202298538117675
+                ]
+              },
+              "6": {
+                "point": 0.5092896174863387,
+                "ci95": [
+                  0.46222222222222226,
+                  0.554945054945055
+                ]
+              }
+            },
+            "retention": {
+              "ewt": {
+                "ppl_ratio": 1.003657469881974,
+                "ci95": [
+                  0.9868819175166819,
+                  1.0200371665620471
+                ],
+                "nll_delta": 0.0036507976031621755
+              },
+              "domain": {
+                "ppl_ratio": 1.0289108540189875,
+                "ci95": [
+                  1.0192615071797473,
+                  1.03846145085456
+                ],
+                "nll_delta": 0.02850081949257876
+              },
+              "gum": {
+                "ppl_ratio": 0.9983776216300828,
+                "ci95": [
+                  0.9859140009051482,
+                  1.0108821726601942
+                ],
+                "tokens": 6951,
+                "documents": 30,
+                "sentences": 300
+              },
+              "wiki": {
+                "ppl_ratio": 0.9695933585859032,
+                "ci95": [
+                  0.9577825007030533,
+                  0.9814489038380013
+                ],
+                "tokens": 12953,
+                "documents": 61,
+                "sentences": 366
+              }
+            },
+            "passed": false,
+            "checks": {
+              "accuracy": true,
+              "shuffled_gap": true,
+              "primary_following": false,
+              "positive_shift_transfer": true,
+              "muting_loss": true,
+              "skills": true,
+              "retention": true
+            },
+            "objective_at_analytical": 838.6133736837492,
+            "selected_optimizer_trial": {
+              "construction_objective": 861.1614132491613,
+              "step": 600,
+              "lr": 0.01205340967592314,
+              "seconds": 1.7115770727396011
+            },
+            "sha256": "44bbec14df0e53aa0957573cba88532fa5f41459a16fe32116da882f0dec1a58"
+          },
+          {
+            "seed": 61927,
+            "fit_seconds": 8.68812058493495,
+            "retrieval": 0.53,
+            "shuffled_gap": 0.53,
+            "local_change": {
+              "digit": -0.0,
+              "apparel": -0.0,
+              "dot": -0.0
+            },
+            "permutation_following": {
+              "1": {
+                "point": 0.5037837837837839,
+                "ci95": [
+                  0.4554347826086957,
+                  0.5508257760725497
+                ]
+              },
+              "2": {
+                "point": 0.5770491803278688,
+                "ci95": [
+                  0.5303867403314917,
+                  0.6232044198895027
+                ]
+              },
+              "5": {
+                "point": 0.47065217391304354,
+                "ci95": [
+                  0.4333333333333333,
+                  0.508997113997114
+                ]
+              },
+              "6": {
+                "point": 0.492896174863388,
+                "ci95": [
+                  0.4449174810990227,
+                  0.5393258426966292
+                ]
+              }
+            },
+            "retention": {
+              "ewt": {
+                "ppl_ratio": 0.9964328207398917,
+                "ci95": [
+                  0.9794259034302424,
+                  1.0129544121834295
+                ],
+                "nll_delta": -0.003573556815150281
+              },
+              "domain": {
+                "ppl_ratio": 1.0273114418523468,
+                "ci95": [
+                  1.0178434379325907,
+                  1.0369167422612247
+                ],
+                "nll_delta": 0.026945138968717905
+              },
+              "gum": {
+                "ppl_ratio": 0.9937945504464112,
+                "ci95": [
+                  0.9810989059056966,
+                  1.0061126476232793
+                ],
+                "tokens": 6951,
+                "documents": 30,
+                "sentences": 300
+              },
+              "wiki": {
+                "ppl_ratio": 0.9620727388446477,
+                "ci95": [
+                  0.9503750569850931,
+                  0.9739285891520156
+                ],
+                "tokens": 12953,
+                "documents": 61,
+                "sentences": 366
+              }
+            },
+            "passed": false,
+            "checks": {
+              "accuracy": true,
+              "shuffled_gap": true,
+              "primary_following": false,
+              "positive_shift_transfer": true,
+              "muting_loss": true,
+              "skills": true,
+              "retention": true
+            },
+            "objective_at_analytical": 838.6133736837492,
+            "selected_optimizer_trial": {
+              "construction_objective": 860.994099601474,
+              "step": 600,
+              "lr": 0.01205340967592314,
+              "seconds": 1.467689111828804
+            },
+            "sha256": "576d2a8ce7644b1dcbbd08fc2931a77d038fc105e8e884ef5b493672a562f616"
+          }
+        ]
+      },
+      "warm": {
+        "failures": 3,
+        "mean_retrieval": 0.5353333333333333,
+        "mean_fit_seconds": 10.252924878771106,
+        "runs": [
+          {
+            "seed": 61901,
+            "fit_seconds": 10.329425048083067,
+            "retrieval": 0.537,
+            "shuffled_gap": 0.537,
+            "local_change": {
+              "digit": -0.0,
+              "apparel": -0.0,
+              "dot": -0.0
+            },
+            "permutation_following": {
+              "1": {
+                "point": 0.5286486486486487,
+                "ci95": [
+                  0.4819659051273108,
+                  0.574012368300504
+                ]
+              },
+              "2": {
+                "point": 0.6087431693989072,
+                "ci95": [
+                  0.563040425012213,
+                  0.6536861912846632
+                ]
+              },
+              "5": {
+                "point": 0.47717391304347834,
+                "ci95": [
+                  0.44000000000000006,
+                  0.5153846153846153
+                ]
+              },
+              "6": {
+                "point": 0.5038251366120219,
+                "ci95": [
+                  0.4571428571428572,
+                  0.5488900709219859
+                ]
+              }
+            },
+            "retention": {
+              "ewt": {
+                "ppl_ratio": 0.9950533417307628,
+                "ci95": [
+                  0.978550369201369,
+                  1.0111955094134457
+                ],
+                "nll_delta": -0.004958933480836083
+              },
+              "domain": {
+                "ppl_ratio": 1.0278854471073837,
+                "ci95": [
+                  1.0186410505305932,
+                  1.0374834123341303
+                ],
+                "nll_delta": 0.027503728048961926
+              },
+              "gum": {
+                "ppl_ratio": 0.992146007782179,
+                "ci95": [
+                  0.9793665483753815,
+                  1.0049650012693299
+                ],
+                "tokens": 6951,
+                "documents": 30,
+                "sentences": 300
+              },
+              "wiki": {
+                "ppl_ratio": 0.9579339541656322,
+                "ci95": [
+                  0.9460969735874012,
+                  0.9702055722914115
+                ],
+                "tokens": 12953,
+                "documents": 61,
+                "sentences": 366
+              }
+            },
+            "passed": false,
+            "checks": {
+              "accuracy": true,
+              "shuffled_gap": true,
+              "primary_following": false,
+              "positive_shift_transfer": true,
+              "muting_loss": true,
+              "skills": true,
+              "retention": true
+            },
+            "objective_at_analytical": 838.6133736837492,
+            "selected_optimizer_trial": {
+              "construction_objective": 853.08134118607,
+              "step": 600,
+              "lr": 0.01205340967592314,
+              "seconds": 1.8576178215444088
+            },
+            "sha256": "b1c41bf0571b4391ffb6a13c8581e2229f4c7d8c0edefa27ed71788ada97d2e9"
+          },
+          {
+            "seed": 61909,
+            "fit_seconds": 10.216279774904251,
+            "retrieval": 0.54,
+            "shuffled_gap": 0.54,
+            "local_change": {
+              "digit": -0.0,
+              "apparel": -0.0,
+              "dot": -0.0
+            },
+            "permutation_following": {
+              "1": {
+                "point": 0.5372972972972974,
+                "ci95": [
+                  0.48888591800356507,
+                  0.5846153846153846
+                ]
+              },
+              "2": {
+                "point": 0.6098360655737705,
+                "ci95": [
+                  0.5642449279623639,
+                  0.6556149732620321
+                ]
+              },
+              "5": {
+                "point": 0.483695652173913,
+                "ci95": [
+                  0.4445567069660334,
+                  0.523913043478261
+                ]
+              },
+              "6": {
+                "point": 0.5103825136612021,
+                "ci95": [
+                  0.4633333333333334,
+                  0.5560473515248797
+                ]
+              }
+            },
+            "retention": {
+              "ewt": {
+                "ppl_ratio": 1.002302642212299,
+                "ci95": [
+                  0.9855830750285728,
+                  1.0187419759153702
+                ],
+                "nll_delta": 0.002299995194364825
+              },
+              "domain": {
+                "ppl_ratio": 1.0291177619842664,
+                "ci95": [
+                  1.0198227831204447,
+                  1.0386107280146222
+                ],
+                "nll_delta": 0.02870189343719464
+              },
+              "gum": {
+                "ppl_ratio": 0.9966981616515649,
+                "ci95": [
+                  0.9839227752101621,
+                  1.009456812097898
+                ],
+                "tokens": 6951,
+                "documents": 30,
+                "sentences": 300
+              },
+              "wiki": {
+                "ppl_ratio": 0.9642766898369635,
+                "ci95": [
+                  0.9524180433064244,
+                  0.9764751300415466
+                ],
+                "tokens": 12953,
+                "documents": 61,
+                "sentences": 366
+              }
+            },
+            "passed": false,
+            "checks": {
+              "accuracy": true,
+              "shuffled_gap": true,
+              "primary_following": false,
+              "positive_shift_transfer": true,
+              "muting_loss": true,
+              "skills": true,
+              "retention": true
+            },
+            "objective_at_analytical": 838.6133736837492,
+            "selected_optimizer_trial": {
+              "construction_objective": 860.1704686725353,
+              "step": 600,
+              "lr": 0.01205340967592314,
+              "seconds": 1.7111157812178135
+            },
+            "sha256": "1666c6481aeeba69c1dcee858c4da5e5fd2842de9707630470f364d885033633"
+          },
+          {
+            "seed": 61927,
+            "fit_seconds": 10.213069813326001,
+            "retrieval": 0.529,
+            "shuffled_gap": 0.529,
+            "local_change": {
+              "digit": -0.0,
+              "apparel": -0.0,
+              "dot": -0.0
+            },
+            "permutation_following": {
+              "1": {
+                "point": 0.5027027027027027,
+                "ci95": [
+                  0.4545430747263208,
+                  0.5494508448540707
+                ]
+              },
+              "2": {
+                "point": 0.585792349726776,
+                "ci95": [
+                  0.5384615384615384,
+                  0.6318681318681318
+                ]
+              },
+              "5": {
+                "point": 0.4706521739130434,
+                "ci95": [
+                  0.43315508021390375,
+                  0.5093948887311337
+                ]
+              },
+              "6": {
+                "point": 0.4950819672131147,
+                "ci95": [
+                  0.44751240752879484,
+                  0.5413807391884168
+                ]
+              }
+            },
+            "retention": {
+              "ewt": {
+                "ppl_ratio": 0.9937055003709062,
+                "ci95": [
+                  0.9770194284290986,
+                  1.0099294429966834
+                ],
+                "nll_delta": -0.006314393517202042
+              },
+              "domain": {
+                "ppl_ratio": 1.0277353285378321,
+                "ci95": [
+                  1.0182017789559212,
+                  1.0374131863740164
+                ],
+                "nll_delta": 0.02735767137197451
+              },
+              "gum": {
+                "ppl_ratio": 0.9915919830026227,
+                "ci95": [
+                  0.9789624508036924,
+                  1.0040878405918114
+                ],
+                "tokens": 6951,
+                "documents": 30,
+                "sentences": 300
+              },
+              "wiki": {
+                "ppl_ratio": 0.9550491599263434,
+                "ci95": [
+                  0.9430486655909553,
+                  0.9673620821883955
+                ],
+                "tokens": 12953,
+                "documents": 61,
+                "sentences": 366
+              }
+            },
+            "passed": false,
+            "checks": {
+              "accuracy": true,
+              "shuffled_gap": true,
+              "primary_following": false,
+              "positive_shift_transfer": true,
+              "muting_loss": true,
+              "skills": true,
+              "retention": true
+            },
+            "objective_at_analytical": 838.6133736837492,
+            "selected_optimizer_trial": {
+              "construction_objective": 861.141047724723,
+              "step": 600,
+              "lr": 0.01205340967592314,
+              "seconds": 1.7137332893908024
+            },
+            "sha256": "1f02481768aaa725ac8859ab23547636d9da8b2f436e1c85da692a855bfc1559"
+          }
+        ]
+      }
+    }
+  }
+}

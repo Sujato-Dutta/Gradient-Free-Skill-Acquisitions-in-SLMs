@@ -1,0 +1,402 @@
+{
+  "scope": "Exploratory analysis of frozen development predictions. The original 70% gate remains failed.",
+  "emission_definition": "Top-1 is one of the ten frozen benchmark vocabulary IDs. Other IDs, including alternative spellings, are counted outside that set.",
+  "bootstrap_unit": "Image within gold class, paired across conditions and clustered over all five delays.",
+  "logits_available": false,
+  "banks": {
+    "60013": {
+      "pilot_sha256": "d3d7707b777c7808b91122efdbdf1938954beea01a1fa07fe095fec760e9e7f2",
+      "permutations": {
+        "1": {
+          "paired_transitions": {
+            "original_teacher": {
+              "original_teacher": 5,
+              "new_teacher": 263,
+              "unrelated_digit": 0,
+              "non_digit": 223
+            },
+            "new_teacher": {
+              "original_teacher": 0,
+              "new_teacher": 0,
+              "unrelated_digit": 0,
+              "non_digit": 0
+            },
+            "unrelated_digit": {
+              "original_teacher": 0,
+              "new_teacher": 8,
+              "unrelated_digit": 0,
+              "non_digit": 49
+            },
+            "non_digit": {
+              "original_teacher": 0,
+              "new_teacher": 184,
+              "unrelated_digit": 2,
+              "non_digit": 211
+            }
+          },
+          "registered_following": {
+            "point": 0.48148148148148145,
+            "ci95": [
+              0.437696335078534,
+              0.5260427989130434
+            ],
+            "denominator": 945
+          },
+          "conditional_fidelity": {
+            "point": 0.5356415478615071,
+            "ci95": [
+              0.4684846962500415,
+              0.6048886574599888
+            ],
+            "denominator": 491
+          },
+          "digit_emission": {
+            "original": {
+              "point": 0.5798941798941799,
+              "ci95": [
+                0.532620320855615,
+                0.6260416666666667
+              ],
+              "denominator": 945
+            },
+            "permuted": {
+              "point": 0.4888888888888889,
+              "ci95": [
+                0.44536082474226807,
+                0.5326315789473685
+              ],
+              "denominator": 945
+            },
+            "paired_change": {
+              "point": -0.091005291005291,
+              "ci95": [
+                -0.1439153439153439,
+                -0.037894736842105266
+              ],
+              "denominator": 945
+            }
+          },
+          "teacher_agreement_among_digit_emissions": {
+            "original": {
+              "point": 0.8959854014598541,
+              "ci95": [
+                0.8423910663976243,
+                0.9444444444444444
+              ],
+              "denominator": 548
+            },
+            "permuted": {
+              "point": 0.9848484848484849,
+              "ci95": [
+                0.9599978902953586,
+                1.0
+              ],
+              "denominator": 462
+            },
+            "paired_change_among_both_emitting": {
+              "point": 0.010869565217391304,
+              "ci95": [
+                -0.04304778488239324,
+                0.06229508196721312
+              ],
+              "denominator": 276
+            }
+          }
+        },
+        "2": {
+          "paired_transitions": {
+            "original_teacher": {
+              "original_teacher": 5,
+              "new_teacher": 221,
+              "unrelated_digit": 9,
+              "non_digit": 256
+            },
+            "new_teacher": {
+              "original_teacher": 0,
+              "new_teacher": 0,
+              "unrelated_digit": 0,
+              "non_digit": 0
+            },
+            "unrelated_digit": {
+              "original_teacher": 0,
+              "new_teacher": 1,
+              "unrelated_digit": 13,
+              "non_digit": 43
+            },
+            "non_digit": {
+              "original_teacher": 0,
+              "new_teacher": 205,
+              "unrelated_digit": 48,
+              "non_digit": 149
+            }
+          },
+          "registered_following": {
+            "point": 0.4494736842105263,
+            "ci95": [
+              0.39895274180214935,
+              0.49948186528497407
+            ],
+            "denominator": 950
+          },
+          "conditional_fidelity": {
+            "point": 0.45010183299389,
+            "ci95": [
+              0.37578255949038253,
+              0.5234906191240856
+            ],
+            "denominator": 491
+          },
+          "digit_emission": {
+            "original": {
+              "point": 0.5768421052631579,
+              "ci95": [
+                0.5297872340425532,
+                0.6227027027027027
+              ],
+              "denominator": 950
+            },
+            "permuted": {
+              "point": 0.5284210526315789,
+              "ci95": [
+                0.47765525788125207,
+                0.5808510638297872
+              ],
+              "denominator": 950
+            },
+            "paired_change": {
+              "point": -0.04842105263157895,
+              "ci95": [
+                -0.11727748691099477,
+                0.021992422154863557
+              ],
+              "denominator": 950
+            }
+          },
+          "teacher_agreement_among_digit_emissions": {
+            "original": {
+              "point": 0.8959854014598541,
+              "ci95": [
+                0.8415300546448088,
+                0.9452569000912409
+              ],
+              "denominator": 548
+            },
+            "permuted": {
+              "point": 0.850597609561753,
+              "ci95": [
+                0.7916594827586206,
+                0.9058583558946591
+              ],
+              "denominator": 502
+            },
+            "paired_change_among_both_emitting": {
+              "point": -0.05220883534136546,
+              "ci95": [
+                -0.10728010458290169,
+                -0.00938857443727789
+              ],
+              "denominator": 249
+            }
+          }
+        }
+      }
+    },
+    "60017": {
+      "pilot_sha256": "4bb7cf6dfa22445a0996101af7d5dc71a58a3aafe706ca19e701023c16c851d3",
+      "permutations": {
+        "1": {
+          "paired_transitions": {
+            "original_teacher": {
+              "original_teacher": 0,
+              "new_teacher": 327,
+              "unrelated_digit": 8,
+              "non_digit": 153
+            },
+            "new_teacher": {
+              "original_teacher": 0,
+              "new_teacher": 0,
+              "unrelated_digit": 0,
+              "non_digit": 0
+            },
+            "unrelated_digit": {
+              "original_teacher": 0,
+              "new_teacher": 12,
+              "unrelated_digit": 18,
+              "non_digit": 13
+            },
+            "non_digit": {
+              "original_teacher": 0,
+              "new_teacher": 146,
+              "unrelated_digit": 7,
+              "non_digit": 241
+            }
+          },
+          "registered_following": {
+            "point": 0.5243243243243243,
+            "ci95": [
+              0.47659341936984073,
+              0.5709681597860604
+            ],
+            "denominator": 925
+          },
+          "conditional_fidelity": {
+            "point": 0.6700819672131147,
+            "ci95": [
+              0.6030352644256232,
+              0.735075584602654
+            ],
+            "denominator": 488
+          },
+          "digit_emission": {
+            "original": {
+              "point": 0.5740540540540541,
+              "ci95": [
+                0.5256798724954463,
+                0.621505376344086
+              ],
+              "denominator": 925
+            },
+            "permuted": {
+              "point": 0.56,
+              "ci95": [
+                0.5111111111111111,
+                0.6087431693989072
+              ],
+              "denominator": 925
+            },
+            "paired_change": {
+              "point": -0.014054054054054054,
+              "ci95": [
+                -0.06236559139784946,
+                0.03567567567567568
+              ],
+              "denominator": 925
+            }
+          },
+          "teacher_agreement_among_digit_emissions": {
+            "original": {
+              "point": 0.9190207156308852,
+              "ci95": [
+                0.8692572709975537,
+                0.9637104469342527
+              ],
+              "denominator": 531
+            },
+            "permuted": {
+              "point": 0.9362934362934363,
+              "ci95": [
+                0.8918406072106262,
+                0.9745101161483701
+              ],
+              "denominator": 518
+            },
+            "paired_change_among_both_emitting": {
+              "point": 0.010958904109589041,
+              "ci95": [
+                -0.034667052023121384,
+                0.05927887153694389
+              ],
+              "denominator": 365
+            }
+          }
+        },
+        "2": {
+          "paired_transitions": {
+            "original_teacher": {
+              "original_teacher": 0,
+              "new_teacher": 311,
+              "unrelated_digit": 5,
+              "non_digit": 162
+            },
+            "new_teacher": {
+              "original_teacher": 0,
+              "new_teacher": 0,
+              "unrelated_digit": 0,
+              "non_digit": 0
+            },
+            "unrelated_digit": {
+              "original_teacher": 0,
+              "new_teacher": 9,
+              "unrelated_digit": 14,
+              "non_digit": 20
+            },
+            "non_digit": {
+              "original_teacher": 0,
+              "new_teacher": 237,
+              "unrelated_digit": 13,
+              "non_digit": 144
+            }
+          },
+          "registered_following": {
+            "point": 0.6087431693989072,
+            "ci95": [
+              0.5622207207207207,
+              0.6547486033519553
+            ],
+            "denominator": 915
+          },
+          "conditional_fidelity": {
+            "point": 0.6506276150627615,
+            "ci95": [
+              0.5909090909090909,
+              0.7101123595505618
+            ],
+            "denominator": 478
+          },
+          "digit_emission": {
+            "original": {
+              "point": 0.5693989071038251,
+              "ci95": [
+                0.5204301075268817,
+                0.6165768876611418
+              ],
+              "denominator": 915
+            },
+            "permuted": {
+              "point": 0.6437158469945355,
+              "ci95": [
+                0.6011048205937709,
+                0.6863387978142077
+              ],
+              "denominator": 915
+            },
+            "paired_change": {
+              "point": 0.07431693989071038,
+              "ci95": [
+                0.01452312228429547,
+                0.13555555555555557
+              ],
+              "denominator": 915
+            }
+          },
+          "teacher_agreement_among_digit_emissions": {
+            "original": {
+              "point": 0.9174664107485605,
+              "ci95": [
+                0.8666635338345865,
+                0.9629648642482317
+              ],
+              "denominator": 521
+            },
+            "permuted": {
+              "point": 0.9456706281833617,
+              "ci95": [
+                0.9111101789709172,
+                0.975
+              ],
+              "denominator": 589
+            },
+            "paired_change_among_both_emitting": {
+              "point": 0.011799410029498525,
+              "ci95": [
+                -0.017858475479744135,
+                0.049231884057971
+              ],
+              "denominator": 339
+            }
+          }
+        }
+      }
+    }
+  }
+}

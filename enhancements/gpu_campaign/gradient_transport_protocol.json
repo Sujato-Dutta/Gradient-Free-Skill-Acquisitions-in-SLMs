@@ -1,0 +1,13 @@
+{
+  "banks": ["60013", "60017"],
+  "seeds": [61901, 61909, 61927],
+  "steps": 1200,
+  "minibatch": 96,
+  "learning_rate_rms_multipliers": [0.03, 0.1, 0.3],
+  "betas": [0.9, 0.999],
+  "selection_checkpoints": [300, 600, 1200],
+  "learning_rate_scale": "Set the scale to the RMS of the gain-scaled target values divided by the RMS Euclidean norm of input states. Cold learning rates and initialization use no information from the analytical correction.",
+  "objective": "Use the same scaled construction-code targets and the same protected text and other control inputs as the analytical edit. Minimize prediction MSE plus the original protected-state quadratic and ridge. AdamW uses zero decoupled weight decay because the matching ridge is in the loss. Gradients apply only to the selected value-projection rows represented by a delta tensor. All host parameters remain frozen during optimization.",
+  "algorithm_selection": "Use the common E2 winner if the frozen advancement gate is passed. If it fails, compare on the already frozen original D2 gain 1/32 repair with exactly its own unmodified training objective. For each bank, seed and initialization, choose the gradient step and learning rate by full construction objective, then fewer steps and lower learning rate. Hold measured pilot, permutation and retention outcomes out of optimizer selection.",
+  "interpretation": "This comparison measures gradient optimization of the matched value-fit objective. It does not test training against an end-to-end language-model objective. Warm starts already minimize the full analytical objective up to rounding, so stochastic optimization cannot improve that objective systematically. Retain wall time, task accuracy, gate failures and all seeds."
+}

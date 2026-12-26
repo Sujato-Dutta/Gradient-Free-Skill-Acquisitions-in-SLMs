@@ -1,0 +1,11 @@
+{
+  "host": "tinystories",
+  "digits": [0, 1, 2, 3, 4, 5, 6, 7, 8, 9],
+  "families": [
+    {"even": "The digit is {digit}. Is the digit even? Answer:", "odd": "The digit is {digit}. Is the digit odd? Answer:"},
+    {"even": "Consider the digit {digit}. Is it an even number? Answer:", "odd": "Consider the digit {digit}. Is it an odd number? Answer:"}
+  ],
+  "yes": [" Yes", " yes"],
+  "no": [" No", " no"],
+  "advancement": "Require at least 8 of the 10 digits to give the correct top-1 yes/no token for both complementary questions in each family. Also report the forced-choice diagnostic. This development feasibility check uses no images and no weight edits."
+}

@@ -1,0 +1,17 @@
+{
+  "first_host": "tinystories",
+  "second_host": "babyllama",
+  "device": "cpu",
+  "threads_per_task": 2,
+  "banks": [60013, 60017],
+  "fit_prompts": ["What digit is shown? Answer:"],
+  "screen_prompt": "Which numeral appears in this raster? Answer:",
+  "screen_delays": [0, 1, 2, 4, 8],
+  "d1": {"relative_ridge": [0.0001, 0.001, 0.01], "gain": [0.5, 1, 2], "protected_score_quantile": [0.95, 0.99], "final_slots": 10, "head_sharpness": 24, "calibration_seed": 60307},
+  "d2": {"protection_weight": [1, 10, 100], "relative_ridge": [0.0001, 0.001, 0.01], "gain": [0.5, 1, 2], "selected_head": {"tinystories": 15, "babyllama": 4}, "control_seed": 60317},
+  "screen": {"accuracy": 0.3, "shuffled_gap": 0.2, "local_maximum_loss": 0.05, "ppl_ratio": 1.05},
+  "strong_screen": {"accuracy": 0.6, "shuffled_gap": 0.4, "local_maximum_loss": 0.03, "ppl_ratio": 1.03},
+  "screen_order": "Measure true-image unrestricted accuracy on every configuration. Apply shuffled, local, and all four corpus checks in order to candidates still eligible. Score all controls for the best passing candidate, or the best attempted candidate if none passes. Best means highest true-image accuracy, then largest shuffled gap among measured candidates, then lowest worst-corpus point ratio when measured. Full held-out retention uses paired upper 95% bounds separately for each corpus.",
+  "controls": "D1 matched reconstruction with new writes muted. D2 same-fit shuffled targets, random norm-matched value edit, and installed digit-write ablation at the selected edit. Both include earlier placement and shuffled and text-only inputs. The preceding hook-based diagnostic serves as a distinct positive reference.",
+  "scope": "Use the frozen placement construction and pilot image IDs. Never read confirmation data in this process. D1 reassigns ten existing final MLP channels and preserves the entire attention layer. D2 edits value rows of one head and preserves queries, keys, output projection, other heads and the final MLP. The output vocabulary head and parameter count are fixed. No runtime hooks, packing changes or second passes for autonomous repairs. No combined arm in this phase."
+}

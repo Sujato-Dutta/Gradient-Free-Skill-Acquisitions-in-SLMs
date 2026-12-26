@@ -1,0 +1,18 @@
+{
+  "host": "tinystories",
+  "authorization": "Require a complete and verified 36-configuration E2 decision, finalized before opening the confirmation manifest for evaluation. A passing E2 decision selects Route A. A failed E2 decision selects Route B and closes the stronger causal campaign. The initial permutation gate remains failed under either route.",
+  "manifest_sha256": "da713023cc6802a85f485b90da5516642aaf00c2cb9ee69dbed4cc8d8bb3ea4a",
+  "banks": ["60101", "60103", "60107", "60109", "60113"],
+  "delays": [0, 1, 2, 4, 8],
+  "blind": "Use all 580 locked images and all four locked identity templates with the five independently selected prototype banks. Fitting uses only the prior 320 construction images, with the same locked hyperparameters and protection examples. Data access after route selection is for a single evaluation. For each bank the earlier-placement comparator uses identical packed inputs and prototype weights with value edit disabled. The shuffle is a fixed 58-image roll across digit strata; the text-only control drops the image token.",
+  "route_a": {"mapping": "Use the frozen E2 winner.", "shifts": [1, 2, 7, 8], "minimum_retrieval": 0.5, "minimum_primary_following": 0.7},
+  "route_b": {"mapping": "Replay the frozen original D2 objective and gain 1/32. Evaluate independent replication of partial causal dependence.", "shifts": [1, 2]},
+  "minimum_local_retention": -0.03,
+  "maximum_ppl_ci95_upper": 1.05,
+  "bootstrap_seed": 62327,
+  "bootstrap_draws": 10000,
+  "criterion": "Report every bank separately. Pair over images, stratify by true digit, and retain all templates and delays per bootstrap image. All five banks must independently have positive lower paired bounds against placement-only and shuffled rasters, a positive lower bound on teacher agreement lost by source-write muting, a positive lower bound on following against the unpermuted sham for each shift, local point change of at least minus 3 points per skill, and a retention upper bound of at most 1.05 per evaluated corpus. Route A additionally requires at least 50% autonomous retrieval and at least 70% following for both primary shifts on the locally verified subset. Route B estimates partial dependence only. Do not pool banks as independent observations.",
+  "additional_story_sample": {"seed": 62329, "count": 160, "words_per_story": 48},
+  "language": "Repeat the four development-corpus panels against the pretrained host and score an additional frozen TinyStories validation story sample, disjoint from the 96 development story IDs. Only the additional story sample constitutes fresh retention evidence in this follow-up. Bootstrap stories as independent units.",
+  "interpretation": "The evaluation is raster-disjoint within the UCI training source. Writer identity is unavailable. A qualifying route supports digit identity retrieval. Question-dependent computation requires a separately qualified causal parity study."
+}
