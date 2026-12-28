@@ -1,0 +1,59 @@
+{
+  "repo": "Qwen/Qwen2.5-1.5B-Instruct",
+  "revision": "989aa7980e4cf806f80c7fef2b1adb7bc71aa306",
+  "weights_sha256": "dd924a11b4c220f385b51ffa522daea7c9f3d850e31b162bb5661df483c6d3ee",
+  "expected_parameters": 1543714304,
+  "threads": 2,
+  "seed": 60901,
+  "bank_seeds": [
+    60901,
+    60903,
+    60907
+  ],
+  "stage_a": {
+    "construction_images_per_digit": 8,
+    "development_images_per_digit": 5,
+    "heldout_images_per_digit": 8,
+    "qa_cases": 24,
+    "delays": [
+      0,
+      2,
+      8
+    ],
+    "gain_grid": [
+      0.015625,
+      0.03125,
+      0.0625,
+      0.125,
+      0.25
+    ],
+    "ridge": 0.001,
+    "protection_weight": 2.0,
+    "limits": {
+      "native_qa_accuracy": 0.75,
+      "local_digit_accuracy": 0.65,
+      "delayed_digit_accuracy": 0.4,
+      "advantage_over_every_control_lower_bound": 0.05,
+      "perplexity_ratio_upper_bound": 1.05,
+      "max_qa_accuracy_loss": 0.05,
+      "max_auxiliary_accuracy_loss": 0.03
+    }
+  },
+  "stage_b": {
+    "gate": "Start after Stage A passes both language and delayed retrieval on its locked pilot test split.",
+    "frozen_evaluation": "Reuse the immutable E5 prompt and raster specification, with the published Qwen chat template. Reserve Stage A OptDigits test rows from Stage B evaluation. Record matched text-only, raster placement, shuffled, native and counterfactual controls.",
+    "causal": "All three-by-three donor-recipient cells. Keep each recipient classifier fixed across donor edits. Report recipient-minus-donor preference on disagreement images, verified +1 and +2 permutations versus sham and shuffled controls, and muting on relevant and unrelated contexts."
+  },
+  "stage_c": {
+    "gate": "Requires successful Stage B analytical communication and causal following.",
+    "seeds": [
+      62721,
+      62722,
+      62723
+    ],
+    "comparator": "Development-selected gain frontier on the same banks and evaluation rows. Match by adjacent gain interpolation per bootstrap draw with no extrapolation. Report matching support.",
+    "scope": "Train the existing Q and shared V rows only. Preserve all parameter counts and the tied vocabulary head. Report all seeds, matched continuation loss and digit emission, relevant and unrelated label following, local digit and auxiliary accuracy, and corpus perplexity."
+  },
+  "e4": "Permanently suspended for this submission.",
+  "fallback_reason": "The primary host failed its native QA gate at 15/24."
+}

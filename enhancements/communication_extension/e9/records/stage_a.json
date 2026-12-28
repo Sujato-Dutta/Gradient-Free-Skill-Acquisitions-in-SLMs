@@ -1,0 +1,187 @@
+{
+  "stage": "A",
+  "protocol_sha256": "c77fcbee9d3fa9756a51bf7b9c10e4e313ed3f5d3104201386c900e6ee901530",
+  "model": {
+    "repo": "Qwen/Qwen2.5-0.5B-Instruct",
+    "revision": "7ae557604adf67be50417f59c2c2f167def9a775",
+    "sha256": "fdf756fa7fcbe7404d5c60e26bff1a0c8b8aa1f72ced49e7dd0210fe288fb7fe",
+    "parameters": 494032768
+  },
+  "native_qa": {
+    "accuracy": 0.625,
+    "items": [
+      {
+        "question": "Which tool measures time?",
+        "expected": "B",
+        "prediction": "B",
+        "token_id": 33,
+        "correct": true
+      },
+      {
+        "question": "Which planet is closest to the Sun?",
+        "expected": "D",
+        "prediction": "A",
+        "token_id": 32,
+        "correct": false
+      },
+      {
+        "question": "What is 7 plus 8?",
+        "expected": "A",
+        "prediction": "B",
+        "token_id": 33,
+        "correct": false
+      },
+      {
+        "question": "Which animal is a mammal?",
+        "expected": "C",
+        "prediction": "A",
+        "token_id": 32,
+        "correct": false
+      },
+      {
+        "question": "Water freezes at what temperature on the Celsius scale?",
+        "expected": "A",
+        "prediction": "A",
+        "token_id": 32,
+        "correct": true
+      },
+      {
+        "question": "How many centimeters are in a meter?",
+        "expected": "C",
+        "prediction": "C",
+        "token_id": 34,
+        "correct": true
+      },
+      {
+        "question": "Which object is used to unlock a door?",
+        "expected": "D",
+        "prediction": "D",
+        "token_id": 35,
+        "correct": true
+      },
+      {
+        "question": "What remains when you subtract 9 from 13?",
+        "expected": "B",
+        "prediction": "B",
+        "token_id": 33,
+        "correct": true
+      },
+      {
+        "question": "Which season follows winter?",
+        "expected": "C",
+        "prediction": "A",
+        "token_id": 32,
+        "correct": false
+      },
+      {
+        "question": "Which shape has exactly three sides?",
+        "expected": "A",
+        "prediction": "A",
+        "token_id": 32,
+        "correct": true
+      },
+      {
+        "question": "Which food comes from a tree?",
+        "expected": "B",
+        "prediction": "C",
+        "token_id": 34,
+        "correct": false
+      },
+      {
+        "question": "Which number is divisible by both 2 and 3?",
+        "expected": "D",
+        "prediction": "C",
+        "token_id": 34,
+        "correct": false
+      },
+      {
+        "question": "Leo took an umbrella because it was raining. What did Leo take?",
+        "expected": "D",
+        "prediction": "D",
+        "token_id": 35,
+        "correct": true
+      },
+      {
+        "question": "Which material is usually transparent?",
+        "expected": "B",
+        "prediction": "B",
+        "token_id": 33,
+        "correct": true
+      },
+      {
+        "question": "A box has two red balls and three blue balls. How many balls are in it?",
+        "expected": "C",
+        "prediction": "TO",
+        "token_id": 1249,
+        "correct": false
+      },
+      {
+        "question": "Which direction is opposite to east?",
+        "expected": "A",
+        "prediction": "A",
+        "token_id": 32,
+        "correct": true
+      },
+      {
+        "question": "Mia put the letter under a book. Where is the letter?",
+        "expected": "A",
+        "prediction": "A",
+        "token_id": 32,
+        "correct": true
+      },
+      {
+        "question": "What do bees commonly collect from flowers to make honey?",
+        "expected": "D",
+        "prediction": "D",
+        "token_id": 35,
+        "correct": true
+      },
+      {
+        "question": "Which thing is normally found in a kitchen?",
+        "expected": "B",
+        "prediction": "B",
+        "token_id": 33,
+        "correct": true
+      },
+      {
+        "question": "The bus leaves at noon. When does it leave?",
+        "expected": "C",
+        "prediction": "C",
+        "token_id": 34,
+        "correct": true
+      },
+      {
+        "question": "What is half of eighteen?",
+        "expected": "C",
+        "prediction": "B",
+        "token_id": 33,
+        "correct": false
+      },
+      {
+        "question": "Which of these is a musical instrument?",
+        "expected": "D",
+        "prediction": "D",
+        "token_id": 35,
+        "correct": true
+      },
+      {
+        "question": "One carton has six eggs. How many eggs are in two full cartons?",
+        "expected": "A",
+        "prediction": "TO",
+        "token_id": 1249,
+        "correct": false
+      },
+      {
+        "question": "Ana arrived before Max. Who arrived first?",
+        "expected": "B",
+        "prediction": "B",
+        "token_id": 33,
+        "correct": true
+      }
+    ]
+  },
+  "checks": {
+    "native_qa": false
+  },
+  "passed": false
+}

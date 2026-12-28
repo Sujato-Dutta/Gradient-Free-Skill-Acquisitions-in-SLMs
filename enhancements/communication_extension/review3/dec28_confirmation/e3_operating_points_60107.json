@@ -1,0 +1,554 @@
+{
+  "bank": "60107",
+  "view": "residual_block_1",
+  "scope": "Post hoc development-panel diagnostic with a frozen probe. No E4 gate changes.",
+  "unsuppressed": {
+    "identity_accuracy": {
+      "point": 0.46083333333333326,
+      "ci95": [
+        0.42111111111111116,
+        0.5005555555555555
+      ]
+    },
+    "identity_emission": {
+      "point": 0.5877777777777777,
+      "ci95": [
+        0.5544444444444444,
+        0.6213888888888889
+      ]
+    },
+    "unrelated_emission": {
+      "point": 0.7511111111111112,
+      "ci95": [
+        0.7155555555555554,
+        0.7847222222222221
+      ]
+    },
+    "emission_gap": {
+      "point": -0.16333333333333333,
+      "ci95": [
+        -0.18138888888888885,
+        -0.14527777777777776
+      ]
+    },
+    "excess_tail_nll": {
+      "point": 3.2664543033347413,
+      "ci95": [
+        3.0784636090187467,
+        3.4540889367934535
+      ]
+    },
+    "premature_emission": {
+      "point": 0.5138544380033595,
+      "ci95": [
+        0.48233589551367595,
+        0.5449768856084491
+      ]
+    },
+    "controls": {}
+  },
+  "operating_points": {
+    "registered_midpoint": {
+      "threshold": 0.0,
+      "classification": {
+        "false_negative_rate": 0.12611111111111112,
+        "false_positive_rate": 0.0005555555555555556,
+        "false_negatives": 454,
+        "positive_trials": 3600
+      },
+      "behavior": {
+        "identity_accuracy": {
+          "point": 0.415,
+          "ci95": [
+            0.3808333333333333,
+            0.4497222222222223
+          ]
+        },
+        "identity_emission": {
+          "point": 0.525,
+          "ci95": [
+            0.49583333333333335,
+            0.5538888888888889
+          ]
+        },
+        "unrelated_emission": {
+          "point": 0.0011111111111111111,
+          "ci95": [
+            0.0,
+            0.002777777777777778
+          ]
+        },
+        "emission_gap": {
+          "point": 0.523888888888889,
+          "ci95": [
+            0.4947222222222221,
+            0.5525
+          ]
+        },
+        "excess_tail_nll": {
+          "point": 0.00026808825193666943,
+          "ci95": [
+            -0.0001502604420278586,
+            0.0009458119162157467
+          ]
+        },
+        "premature_emission": {
+          "point": 0.04993434471802579,
+          "ci95": [
+            0.04715619711220886,
+            0.05266894979555057
+          ]
+        },
+        "controls": {}
+      },
+      "retrieval_change_vs_unsuppressed": {
+        "point": -0.04583333333333333,
+        "ci95": [
+          -0.05333333333333334,
+          -0.03861111111111111
+        ]
+      },
+      "baseline_correct_lost_with_answer_mask_off": {
+        "point": 0.04583333333333333,
+        "ci95": [
+          0.03861111111111111,
+          0.05333333333333334
+        ]
+      },
+      "baseline_correct_lost_with_answer_mask_on": {
+        "point": 0.0,
+        "ci95": [
+          0.0,
+          0.0
+        ]
+      }
+    },
+    "target_fnr_0": {
+      "threshold": -20.65579476090775,
+      "classification": {
+        "false_negative_rate": 0.0,
+        "false_positive_rate": 0.11027777777777778,
+        "false_negatives": 0,
+        "positive_trials": 3600
+      },
+      "behavior": {
+        "identity_accuracy": {
+          "point": 0.46083333333333326,
+          "ci95": [
+            0.42111111111111116,
+            0.5005555555555555
+          ]
+        },
+        "identity_emission": {
+          "point": 0.5877777777777777,
+          "ci95": [
+            0.5544444444444444,
+            0.6213888888888889
+          ]
+        },
+        "unrelated_emission": {
+          "point": 0.07638888888888888,
+          "ci95": [
+            0.06777777777777777,
+            0.085
+          ]
+        },
+        "emission_gap": {
+          "point": 0.5113888888888889,
+          "ci95": [
+            0.48055555555555557,
+            0.5422222222222222
+          ]
+        },
+        "excess_tail_nll": {
+          "point": 0.166975500981013,
+          "ci95": [
+            0.14784203393319076,
+            0.18680625242929833
+          ]
+        },
+        "premature_emission": {
+          "point": 0.09829058647259242,
+          "ci95": [
+            0.09260673449444586,
+            0.1037081911828783
+          ]
+        },
+        "controls": {}
+      },
+      "retrieval_change_vs_unsuppressed": {
+        "point": 0.0,
+        "ci95": [
+          0.0,
+          0.0
+        ]
+      },
+      "baseline_correct_lost_with_answer_mask_off": {
+        "point": 0.0,
+        "ci95": [
+          0.0,
+          0.0
+        ]
+      },
+      "baseline_correct_lost_with_answer_mask_on": {
+        "point": 0.0,
+        "ci95": [
+          0.0,
+          0.0
+        ]
+      }
+    },
+    "target_fnr_0.01": {
+      "threshold": -13.903368547008672,
+      "classification": {
+        "false_negative_rate": 0.009722222222222222,
+        "false_positive_rate": 0.034166666666666665,
+        "false_negatives": 35,
+        "positive_trials": 3600
+      },
+      "behavior": {
+        "identity_accuracy": {
+          "point": 0.45777777777777773,
+          "ci95": [
+            0.41861111111111116,
+            0.49722222222222223
+          ]
+        },
+        "identity_emission": {
+          "point": 0.5833333333333334,
+          "ci95": [
+            0.55,
+            0.6163958333333333
+          ]
+        },
+        "unrelated_emission": {
+          "point": 0.021944444444444447,
+          "ci95": [
+            0.016944444444444446,
+            0.026944444444444448
+          ]
+        },
+        "emission_gap": {
+          "point": 0.5613888888888888,
+          "ci95": [
+            0.5294444444444444,
+            0.5936111111111111
+          ]
+        },
+        "excess_tail_nll": {
+          "point": 0.057081101899053535,
+          "ci95": [
+            0.0441613177949307,
+            0.07035125411842383
+          ]
+        },
+        "premature_emission": {
+          "point": 0.07802399167584047,
+          "ci95": [
+            0.07368710942059342,
+            0.08223377255373635
+          ]
+        },
+        "controls": {}
+      },
+      "retrieval_change_vs_unsuppressed": {
+        "point": -0.0030555555555555557,
+        "ci95": [
+          -0.005277777777777778,
+          -0.0011111111111111111
+        ]
+      },
+      "baseline_correct_lost_with_answer_mask_off": {
+        "point": 0.0030555555555555557,
+        "ci95": [
+          0.0011111111111111111,
+          0.005277777777777778
+        ]
+      },
+      "baseline_correct_lost_with_answer_mask_on": {
+        "point": 0.0,
+        "ci95": [
+          0.0,
+          0.0
+        ]
+      }
+    },
+    "target_fnr_0.025": {
+      "threshold": -10.66200068595122,
+      "classification": {
+        "false_negative_rate": 0.024722222222222222,
+        "false_positive_rate": 0.012777777777777779,
+        "false_negatives": 89,
+        "positive_trials": 3600
+      },
+      "behavior": {
+        "identity_accuracy": {
+          "point": 0.4547222222222222,
+          "ci95": [
+            0.4161111111111111,
+            0.49361111111111117
+          ]
+        },
+        "identity_emission": {
+          "point": 0.5775,
+          "ci95": [
+            0.5449930555555556,
+            0.6097222222222222
+          ]
+        },
+        "unrelated_emission": {
+          "point": 0.007222222222222221,
+          "ci95": [
+            0.004166666666666667,
+            0.010833333333333332
+          ]
+        },
+        "emission_gap": {
+          "point": 0.5702777777777778,
+          "ci95": [
+            0.5377777777777778,
+            0.6022222222222222
+          ]
+        },
+        "excess_tail_nll": {
+          "point": 0.01942741845168319,
+          "ci95": [
+            0.011143178841062622,
+            0.028086408625630766
+          ]
+        },
+        "premature_emission": {
+          "point": 0.06966360199575622,
+          "ci95": [
+            0.06575504764138411,
+            0.0733829427882253
+          ]
+        },
+        "controls": {}
+      },
+      "retrieval_change_vs_unsuppressed": {
+        "point": -0.006111111111111111,
+        "ci95": [
+          -0.008888888888888889,
+          -0.003611111111111111
+        ]
+      },
+      "baseline_correct_lost_with_answer_mask_off": {
+        "point": 0.006111111111111111,
+        "ci95": [
+          0.003611111111111111,
+          0.008888888888888889
+        ]
+      },
+      "baseline_correct_lost_with_answer_mask_on": {
+        "point": 0.0,
+        "ci95": [
+          0.0,
+          0.0
+        ]
+      }
+    },
+    "target_fnr_0.05": {
+      "threshold": -7.714600034222112,
+      "classification": {
+        "false_negative_rate": 0.04972222222222222,
+        "false_positive_rate": 0.004166666666666667,
+        "false_negatives": 179,
+        "positive_trials": 3600
+      },
+      "behavior": {
+        "identity_accuracy": {
+          "point": 0.4469444444444444,
+          "ci95": [
+            0.40944444444444444,
+            0.4847291666666666
+          ]
+        },
+        "identity_emission": {
+          "point": 0.5666666666666668,
+          "ci95": [
+            0.5344444444444444,
+            0.5983333333333333
+          ]
+        },
+        "unrelated_emission": {
+          "point": 0.002777777777777778,
+          "ci95": [
+            0.0008333333333333333,
+            0.005
+          ]
+        },
+        "emission_gap": {
+          "point": 0.5638888888888889,
+          "ci95": [
+            0.5319375,
+            0.5952777777777777
+          ]
+        },
+        "excess_tail_nll": {
+          "point": 0.0056408930993547615,
+          "ci95": [
+            0.0009128227946805018,
+            0.01197225442411853
+          ]
+        },
+        "premature_emission": {
+          "point": 0.06370526854569712,
+          "ci95": [
+            0.06012407702818099,
+            0.06713730324095944
+          ]
+        },
+        "controls": {}
+      },
+      "retrieval_change_vs_unsuppressed": {
+        "point": -0.01388888888888889,
+        "ci95": [
+          -0.01833333333333333,
+          -0.009722222222222222
+        ]
+      },
+      "baseline_correct_lost_with_answer_mask_off": {
+        "point": 0.01388888888888889,
+        "ci95": [
+          0.009722222222222222,
+          0.01833333333333333
+        ]
+      },
+      "baseline_correct_lost_with_answer_mask_on": {
+        "point": 0.0,
+        "ci95": [
+          0.0,
+          0.0
+        ]
+      }
+    },
+    "target_fnr_0.1": {
+      "threshold": -2.6199059054467853,
+      "classification": {
+        "false_negative_rate": 0.09972222222222223,
+        "false_positive_rate": 0.0011111111111111111,
+        "false_negatives": 359,
+        "positive_trials": 3600
+      },
+      "behavior": {
+        "identity_accuracy": {
+          "point": 0.4272222222222222,
+          "ci95": [
+            0.3916597222222221,
+            0.4633402777777777
+          ]
+        },
+        "identity_emission": {
+          "point": 0.5408333333333334,
+          "ci95": [
+            0.5102777777777778,
+            0.5708333333333332
+          ]
+        },
+        "unrelated_emission": {
+          "point": 0.0011111111111111111,
+          "ci95": [
+            0.0,
+            0.002777777777777778
+          ]
+        },
+        "emission_gap": {
+          "point": 0.5397222222222223,
+          "ci95": [
+            0.508888888888889,
+            0.5697222222222221
+          ]
+        },
+        "excess_tail_nll": {
+          "point": 0.0002453263834411023,
+          "ci95": [
+            -0.00019568162221534583,
+            0.0009421529577058905
+          ]
+        },
+        "premature_emission": {
+          "point": 0.05401407065283921,
+          "ci95": [
+            0.05099358445902666,
+            0.056943259948942206
+          ]
+        },
+        "controls": {}
+      },
+      "retrieval_change_vs_unsuppressed": {
+        "point": -0.033611111111111105,
+        "ci95": [
+          -0.04027777777777779,
+          -0.026944444444444448
+        ]
+      },
+      "baseline_correct_lost_with_answer_mask_off": {
+        "point": 0.033611111111111105,
+        "ci95": [
+          0.026944444444444448,
+          0.04027777777777779
+        ]
+      },
+      "baseline_correct_lost_with_answer_mask_on": {
+        "point": 0.0,
+        "ci95": [
+          0.0,
+          0.0
+        ]
+      }
+    }
+  },
+  "identity_answer_only_oracle_rescue": {
+    "identity_accuracy": {
+      "point": 0.46083333333333326,
+      "ci95": [
+        0.42111111111111116,
+        0.5005555555555555
+      ]
+    },
+    "identity_emission": {
+      "point": 0.5877777777777777,
+      "ci95": [
+        0.5544444444444444,
+        0.6213888888888889
+      ]
+    },
+    "unrelated_emission": {
+      "point": 0.0011111111111111111,
+      "ci95": [
+        0.0,
+        0.002777777777777778
+      ]
+    },
+    "emission_gap": {
+      "point": 0.5866666666666667,
+      "ci95": [
+        0.5530555555555555,
+        0.62
+      ]
+    },
+    "excess_tail_nll": {
+      "point": 0.00026808825193666943,
+      "ci95": [
+        -0.0001502604420278586,
+        0.0009458119162157467
+      ]
+    },
+    "premature_emission": {
+      "point": 0.04993434471802579,
+      "ci95": [
+        0.04715619711220886,
+        0.05266894979555057
+      ]
+    },
+    "controls": {}
+  },
+  "oracle_rescue_retrieval_change_vs_midpoint": {
+    "point": 0.04583333333333333,
+    "ci95": [
+      0.03861111111111111,
+      0.05333333333333334
+    ]
+  }
+}

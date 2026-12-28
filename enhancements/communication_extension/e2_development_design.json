@@ -1,0 +1,20 @@
+{
+  "stage": "BabyLlama matched development screen",
+  "construction_role": "construction",
+  "selection_role": "selection",
+  "banks": ["60013", "60017"],
+  "fit_prompt": "What digit is shown? Answer:",
+  "fit_delays": [0, 2, 8],
+  "selection_prompts": ["Read the pen strokes as a single character. Answer:", "What should I type to match the symbol on the card? Answer:"],
+  "selection_delays": [0, 2, 8],
+  "head_counts": [1, 2, 4, 8],
+  "modes": ["joint", "independent", "joint_random"],
+  "gains": [0.03125, 0.125, 0.5, 2.0],
+  "protection_weight": 100,
+  "relative_ridge": 0.01,
+  "random_head_seed": 62617,
+  "head_selection": "On construction only, greedily improve mean native-image-mass-weighted output-span coverage. At each step concatenate the previously chosen output rows with the next candidate, project each construction source write onto this row span, and weight reconstruction energy by the mean native image attention across the candidate set per query. Random-head arms use prefixes of one fixed random permutation of identical budgets.",
+  "joint_objective": "Minimize mean squared residual-space error ||X B O - D||² with output-space penalties 100 ||P B O||² and 0.01 tr(G)/d ||B O||², where G is the protected normal moment. Use B = solve(G+ridge I, X'D/n) O^+. Independent arms solve the same objective for each head separately, then concatenate the edits. Both leave queries, keys, output rows and vocabulary fixed. At one head both estimators coincide up to floating-point rounding.",
+  "gate": "On both banks require full-vocabulary gold identity accuracy >= 0.40. Then require positive raw accuracy above class-shuffled and text-only controls, >= 0.30 teacher-agreement loss under write muting, every pure-text upper 95% ratio <= 1.05, and no more than 3 points local loss on any task. Log all tried settings and the first failed criterion. Among common admissible settings maximize the poorer bank's accuracy, breaking ties by smaller head count, then smaller gain, then joint before independent before random. A confirmed replication requires the additional independent five-bank transfer and causal checks in protocol.json.",
+  "stage_boundary": "E1 reports the original pilot panel only. This screen never uses the original pilot or any confirmation images. Do not open the new MNIST reserve before a candidate is fixed. A failed development gate is a result and permits moving to the next authorized architecture only after logging the complete screen."
+}

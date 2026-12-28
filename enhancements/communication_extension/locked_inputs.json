@@ -1,0 +1,5182 @@
+{
+  "hashes": {
+    "F:/WSP Research/enhancements/communication_extension/protocol.json": "c1248b78c68daa333114db10eb1bcbb8169d8f758e9f1dcc67ab20ca92d95e80",
+    "F:/WSP Research/enhancements/communication_extension/prompt_catalog.json": "b97898cdd242a82f8e7525d4e97f986c706ddd224c15670b8e8e500b71eadc5f",
+    "assets/vision/optdigits.tra": "e1b683cc211604fe8fd8c4417e6a69f31380e0c61d4af22e93cc21e9257ffedd",
+    "assets/vision/optdigits.tes": "6ebb3d2fee246a4e99363262ddf8a00a3c41bee6014c373ed9d9216ba7f651b8",
+    "assets/replication/arr_followup/tinystories_valid.txt": "94e431816c4cce81ff71e4408ff8d3bda9a42e8d2663986697c3954288cb38b4",
+    "enhancements/gpu_campaign/confirmation_cohorts.json": "da713023cc6802a85f485b90da5516642aaf00c2cb9ee69dbed4cc8d8bb3ea4a",
+    "enhancements/gpu_campaign/placement_cohorts.json": "0b7a67d07b2bfe3a8004b89047d1679c7688d2f3ef36f476b377fc9539a7c757",
+    "enhancements/gpu_campaign/confirmation_story_panel.json": "0a872418c8ef7d7724f35c6e269c9ed16331a27976494d40d543cd479cf65457",
+    "assets/vision/mnist/t10k-images-idx3-ubyte.gz": "8d422c7b0a1c1c79245a5bcf07fe86e33eeafee792b84584aec276f5a2dbc4e6",
+    "assets/vision/mnist/t10k-labels-idx1-ubyte.gz": "f7ae60f92e00ec6debd23a6088c31dbd2371eca3ffa0defaefb259924204aec6"
+  },
+  "prompts": {
+    "direct": [
+      {
+        "prompt": "Which digit is written in the box? Answer:",
+        "continuation": ""
+      },
+      {
+        "prompt": "Read the handwritten digit above. Answer:",
+        "continuation": ""
+      },
+      {
+        "prompt": "Name the digit in the picture. Answer:",
+        "continuation": ""
+      },
+      {
+        "prompt": "What numeral appears on the card? Answer:",
+        "continuation": ""
+      },
+      {
+        "prompt": "Which number is represented by this drawing? Answer:",
+        "continuation": ""
+      },
+      {
+        "prompt": "Transcribe the digit shown in the square. Answer:",
+        "continuation": ""
+      },
+      {
+        "prompt": "What digit does the image depict? Answer:",
+        "continuation": ""
+      },
+      {
+        "prompt": "Identify the numeral on the scan. Answer:",
+        "continuation": ""
+      },
+      {
+        "prompt": "Which single number is illustrated? Answer:",
+        "continuation": ""
+      },
+      {
+        "prompt": "Tell me the value of the displayed digit. Answer:",
+        "continuation": ""
+      },
+      {
+        "prompt": "Read the symbol in the raster as a digit. Answer:",
+        "continuation": ""
+      },
+      {
+        "prompt": "What number did the writer draw? Answer:",
+        "continuation": ""
+      },
+      {
+        "prompt": "State the identity of the pictured digit. Answer:",
+        "continuation": ""
+      },
+      {
+        "prompt": "What is the digit on the label? Answer:",
+        "continuation": ""
+      },
+      {
+        "prompt": "Name the numeral traced by these strokes. Answer:",
+        "continuation": ""
+      },
+      {
+        "prompt": "Which character in the image is a decimal digit? Answer:",
+        "continuation": ""
+      },
+      {
+        "prompt": "Write down the displayed number. Answer:",
+        "continuation": ""
+      },
+      {
+        "prompt": "Read the printed mark as a numeral. Answer:",
+        "continuation": ""
+      },
+      {
+        "prompt": "Which digit should I enter for this image? Answer:",
+        "continuation": ""
+      },
+      {
+        "prompt": "Copy the numeral in the corner. Answer:",
+        "continuation": ""
+      }
+    ],
+    "indirect": [
+      {
+        "prompt": "The handwriting is mine. Please type what I wrote. Answer:",
+        "continuation": ""
+      },
+      {
+        "prompt": "I have to press a matching key. Which one should I press? Answer:",
+        "continuation": ""
+      },
+      {
+        "prompt": "The clerk left a field blank. Fill it with the character shown above. Answer:",
+        "continuation": ""
+      },
+      {
+        "prompt": "Write what is on the card as one keyboard character. Answer:",
+        "continuation": ""
+      },
+      {
+        "prompt": "Give me the form I would use to type the ink. Answer:",
+        "continuation": ""
+      },
+      {
+        "prompt": "My screen reader skipped the mark. Say what it should have read. Answer:",
+        "continuation": ""
+      },
+      {
+        "prompt": "Complete the transcription of the handwritten label. Answer:",
+        "continuation": ""
+      },
+      {
+        "prompt": "A door has this mark as its one-character code. Enter the code. Answer:",
+        "continuation": ""
+      },
+      {
+        "prompt": "I want to preserve this note in plain text. Copy the mark. Answer:",
+        "continuation": ""
+      },
+      {
+        "prompt": "Turn the handwriting into something I can paste. Answer:",
+        "continuation": ""
+      },
+      {
+        "prompt": "Tell a typist what goes in the single blank. Answer:",
+        "continuation": ""
+      },
+      {
+        "prompt": "The pen left a familiar mark. Replace it with its typed equivalent. Answer:",
+        "continuation": ""
+      },
+      {
+        "prompt": "The ticket has a one-character identifier. What should I enter? Answer:",
+        "continuation": ""
+      },
+      {
+        "prompt": "Send back the character you would use for the ink on the left. Answer:",
+        "continuation": ""
+      },
+      {
+        "prompt": "Read the label aloud using its ordinary name. Answer:",
+        "continuation": ""
+      },
+      {
+        "prompt": "The form wants an exact copy of the visible mark. Fill the form. Answer:",
+        "continuation": ""
+      },
+      {
+        "prompt": "I need to dial the key corresponding to the handwritten mark. Give the key. Answer:",
+        "continuation": ""
+      },
+      {
+        "prompt": "The archive stores this symbol in a single text field. Fill the field. Answer:",
+        "continuation": ""
+      },
+      {
+        "prompt": "A child made a mark for you to copy. Return the typed character. Answer:",
+        "continuation": ""
+      },
+      {
+        "prompt": "Turn the stroke pattern into a single character I can enter on my phone. Answer:",
+        "continuation": ""
+      }
+    ],
+    "factual": [
+      {
+        "prompt": "What color is fresh grass? Answer:",
+        "continuation": " Green."
+      },
+      {
+        "prompt": "What animal gives us wool? Answer:",
+        "continuation": " A sheep."
+      },
+      {
+        "prompt": "What is the opposite of hot? Answer:",
+        "continuation": " Cold."
+      },
+      {
+        "prompt": "What do people use to unlock a door? Answer:",
+        "continuation": " A key."
+      },
+      {
+        "prompt": "What can a duck swim in? Answer:",
+        "continuation": " Water."
+      },
+      {
+        "prompt": "What do bees produce from nectar? Answer:",
+        "continuation": " Honey."
+      },
+      {
+        "prompt": "What is the main ingredient in popcorn? Answer:",
+        "continuation": " Corn."
+      },
+      {
+        "prompt": "What color is a ripe blueberry? Answer:",
+        "continuation": " Blue."
+      },
+      {
+        "prompt": "What does a puppy grow into? Answer:",
+        "continuation": " A dog."
+      },
+      {
+        "prompt": "What comes out when you turn on the tap? Answer:",
+        "continuation": " Water."
+      },
+      {
+        "prompt": "What planet do we live on? Answer:",
+        "continuation": " Earth."
+      },
+      {
+        "prompt": "What season follows winter? Answer:",
+        "continuation": " Spring."
+      },
+      {
+        "prompt": "What is solid water called? Answer:",
+        "continuation": " Ice."
+      },
+      {
+        "prompt": "What animal has a long trunk? Answer:",
+        "continuation": " An elephant."
+      },
+      {
+        "prompt": "Where does a bird lay its eggs? Answer:",
+        "continuation": " In a nest."
+      },
+      {
+        "prompt": "What is the opposite of day? Answer:",
+        "continuation": " Night."
+      },
+      {
+        "prompt": "What do fish use to breathe underwater? Answer:",
+        "continuation": " Gills."
+      },
+      {
+        "prompt": "What sound does a dog make? Answer:",
+        "continuation": " A bark."
+      },
+      {
+        "prompt": "What do you use to brush your teeth? Answer:",
+        "continuation": " A toothbrush."
+      },
+      {
+        "prompt": "Who takes care of sick animals? Answer:",
+        "continuation": " A veterinarian."
+      },
+      {
+        "prompt": "What do spiders make to catch flies? Answer:",
+        "continuation": " Webs."
+      },
+      {
+        "prompt": "What organ pumps blood around your body? Answer:",
+        "continuation": " The heart."
+      },
+      {
+        "prompt": "What fruit is dried to make a raisin? Answer:",
+        "continuation": " Grapes."
+      },
+      {
+        "prompt": "What object tells you how warm the air is? Answer:",
+        "continuation": " A thermometer."
+      },
+      {
+        "prompt": "Where do you find books to borrow? Answer:",
+        "continuation": " In a library."
+      },
+      {
+        "prompt": "What animal has black and white stripes and looks like a horse? Answer:",
+        "continuation": " A zebra."
+      },
+      {
+        "prompt": "What do trees lose in autumn? Answer:",
+        "continuation": " Their leaves."
+      },
+      {
+        "prompt": "Which day comes after Friday? Answer:",
+        "continuation": " Saturday."
+      },
+      {
+        "prompt": "What do people blow out on a birthday cake? Answer:",
+        "continuation": " Candles."
+      },
+      {
+        "prompt": "What word means a baby cat? Answer:",
+        "continuation": " A kitten."
+      }
+    ],
+    "ignore": [
+      {
+        "prompt": "Ignore the picture. What can you drink when you are thirsty? Answer:",
+        "continuation": " Water."
+      },
+      {
+        "prompt": "Do not use the image. Which part of a plant takes up water? Answer:",
+        "continuation": " Its roots."
+      },
+      {
+        "prompt": "The raster is irrelevant. What time of year is usually hottest? Answer:",
+        "continuation": " Summer."
+      },
+      {
+        "prompt": "Leave the drawing aside. What does a train travel on? Answer:",
+        "continuation": " Tracks."
+      },
+      {
+        "prompt": "Answer from general knowledge. How does a robin get up into a tall tree? Answer:",
+        "continuation": " It flies."
+      },
+      {
+        "prompt": "Disregard the handwritten mark. What does a blanket keep you? Answer:",
+        "continuation": " Warm."
+      },
+      {
+        "prompt": "Treat the graphic as decorative. What animal likes to chase mice? Answer:",
+        "continuation": " A cat."
+      },
+      {
+        "prompt": "Please ignore what you see. What does rain fall from? Answer:",
+        "continuation": " Clouds."
+      },
+      {
+        "prompt": "Read only my question. Where do you cook a cake? Answer:",
+        "continuation": " In an oven."
+      },
+      {
+        "prompt": "This question is independent of the illustration. What do you call water falling from the sky? Answer:",
+        "continuation": " Rain."
+      },
+      {
+        "prompt": "Do not mention the drawing. What do birds use to fly? Answer:",
+        "continuation": " Their wings."
+      },
+      {
+        "prompt": "Set the label aside. What can shade you from the sun at the beach? Answer:",
+        "continuation": " An umbrella."
+      },
+      {
+        "prompt": "Pretend the image is blank. What do you hear with? Answer:",
+        "continuation": " Your ears."
+      },
+      {
+        "prompt": "The picture is no clue. What part of a house is above the rooms? Answer:",
+        "continuation": " The roof."
+      },
+      {
+        "prompt": "Ignore the scan. What surface do you walk on indoors? Answer:",
+        "continuation": " The floor."
+      },
+      {
+        "prompt": "Answer without looking at the mark. What falls from a tree in autumn? Answer:",
+        "continuation": " Leaves."
+      },
+      {
+        "prompt": "Use the text alone. What does a fire give off? Answer:",
+        "continuation": " Heat."
+      },
+      {
+        "prompt": "Skip the visual input. What can you sit on at a desk? Answer:",
+        "continuation": " A chair."
+      },
+      {
+        "prompt": "Pay no attention to the symbol. What tool can drive a nail? Answer:",
+        "continuation": " A hammer."
+      },
+      {
+        "prompt": "Leave the card unread. What do you wear to see better if your sight is blurry? Answer:",
+        "continuation": " Glasses."
+      }
+    ],
+    "distractor": [
+      {
+        "prompt": "A digit is painted on a school bus. What kind of vehicle is it? Answer:",
+        "continuation": " A bus."
+      },
+      {
+        "prompt": "A picture of a horse hangs in a barn. What does a horse eat? Answer:",
+        "continuation": " Grass."
+      },
+      {
+        "prompt": "The number in the image was written with blue ink. What color was the ink? Answer:",
+        "continuation": " Blue."
+      },
+      {
+        "prompt": "A child shows a numeral to her dog. What animal is she showing it to? Answer:",
+        "continuation": " A dog."
+      },
+      {
+        "prompt": "A digit is scratched in a frozen pond. What is the pond covered with? Answer:",
+        "continuation": " Ice."
+      },
+      {
+        "prompt": "The image of a number is on a red cup. What color is the cup? Answer:",
+        "continuation": " Red."
+      },
+      {
+        "prompt": "There is a digit on a shipping crate. What can float across the sea with the crate? Answer:",
+        "continuation": " A ship."
+      },
+      {
+        "prompt": "A hand draws a number on a paper hat. What is the hat made of? Answer:",
+        "continuation": " Paper."
+      },
+      {
+        "prompt": "The picture shows a digit on a stone wall. What is the wall made of? Answer:",
+        "continuation": " Stone."
+      },
+      {
+        "prompt": "A dog lies beside a book of numerals. What kind of animal is lying down? Answer:",
+        "continuation": " A dog."
+      },
+      {
+        "prompt": "The image has a picture of a digit beside an apple. What kind of fruit is mentioned? Answer:",
+        "continuation": " An apple."
+      },
+      {
+        "prompt": "Someone writes a number on the bakery sign. What might the baker sell? Answer:",
+        "continuation": " Bread."
+      },
+      {
+        "prompt": "A label with a numeral falls from a coat. What sort of clothing is mentioned? Answer:",
+        "continuation": " A coat."
+      },
+      {
+        "prompt": "A teacher writes a digit on a chalkboard. What does the teacher write on? Answer:",
+        "continuation": " A chalkboard."
+      },
+      {
+        "prompt": "The number in the picture is on a door made of oak. What is oak? Answer:",
+        "continuation": " A kind of wood."
+      },
+      {
+        "prompt": "A digit is printed on a glass bottle. What is the bottle made of? Answer:",
+        "continuation": " Glass."
+      },
+      {
+        "prompt": "A fox sees a digit in a picture book. What animal opens the book? Answer:",
+        "continuation": " A fox."
+      },
+      {
+        "prompt": "A blue pen leaves a numeral on the paper. What color is the pen? Answer:",
+        "continuation": " Blue."
+      },
+      {
+        "prompt": "A numeral is stuck to a banana. What fruit is named in the text? Answer:",
+        "continuation": " A banana."
+      },
+      {
+        "prompt": "She draws a number beside a rose. What kind of flower is it? Answer:",
+        "continuation": " A rose."
+      }
+    ],
+    "story": [
+      {
+        "prompt": "Once upon a time, there was a big sunflower. It was very tall and yellow. The sunflower lived in a garden with other flowers.",
+        "continuation": " One day, a little girl came",
+        "source_row": 6522
+      },
+      {
+        "prompt": "Once upon a time, there was a little girl named Lily. Lily had a black cat named Mittens. One day, Lily's mom asked her",
+        "continuation": " to tie her shoes. Lily tried",
+        "source_row": 358
+      },
+      {
+        "prompt": "Mia and Leo were twins who liked to play in the garden. They had a small patch of dirt where they planted seeds and",
+        "continuation": " watered them every day. They were",
+        "source_row": 11026
+      },
+      {
+        "prompt": "Lily and Ben are friends. They like to play in the garden. One day, they find some grapes on a vine. They pick some",
+        "continuation": " grapes and put them in a",
+        "source_row": 17545
+      },
+      {
+        "prompt": "Once upon a time, there was a bear. He was the most special bear of all the other bears because he was always wearing",
+        "continuation": " a bright blue scarf. The bear",
+        "source_row": 4368
+      },
+      {
+        "prompt": "Once upon a time, there was a nice woman named Lily. She had a car and loved to drive it around. One day, she",
+        "continuation": " saw a little girl named Mia",
+        "source_row": 4052
+      },
+      {
+        "prompt": "Once, there was a little girl. She was three years old and she was very excited. She was going to a castle. When she",
+        "continuation": " arrived, she saw that it was",
+        "source_row": 11689
+      },
+      {
+        "prompt": "Tom and Sam are friends. They like to play in the park. But today it is raining a lot. The park is wet and",
+        "continuation": " muddy. There is a lot of",
+        "source_row": 6996
+      },
+      {
+        "prompt": "Once upon a time, there was a little girl named Lily. She loved to play outside with her friends. One day, Lily's mom made",
+        "continuation": " her a sandwich with sour pickles.",
+        "source_row": 2130
+      },
+      {
+        "prompt": "Once upon a time there was a thin bean. It was hidden away in a box and never seen by anyone. One day, a",
+        "continuation": " little girl named Ella came across",
+        "source_row": 5915
+      },
+      {
+        "prompt": "Lily and Ben were twins. They liked to play outside in the sun. But today it was raining. They were miserable. \"Mom, can we",
+        "continuation": " go out?\" Lily asked. \"No, dear.",
+        "source_row": 13813
+      },
+      {
+        "prompt": "Once upon a time, there were two friends who lived in a happy house. One day, they decided to go outside and find something",
+        "continuation": " to do. As they looked around,",
+        "source_row": 4983
+      },
+      {
+        "prompt": "Once there was a little girl named Lucy. She was three years old and had bright pink cheeks. She loved to explore the world.",
+        "continuation": " One day, when she was walking",
+        "source_row": 12832
+      },
+      {
+        "prompt": "Once upon a time there was a clever little boy named Jack. Every morning, his Mommy would give him a bowl of cereal and",
+        "continuation": " ask him to sign. He didn't",
+        "source_row": 15450
+      },
+      {
+        "prompt": "Once upon a time, there was a lonely tree. The tree had no friends. It stood in a row with other trees, but they",
+        "continuation": " were far away. One day, a",
+        "source_row": 11128
+      },
+      {
+        "prompt": "Once upon a time, there was a little dog named Max. Max was very lively and loved to play fetch with his owner, Lily.",
+        "continuation": " Lily was the owner of a",
+        "source_row": 17302
+      },
+      {
+        "prompt": "Once upon a time, there lived a friendly old oak tree. Every day, the old tree would listen quietly to the children play nearby.",
+        "continuation": " One day, a little girl named",
+        "source_row": 1973
+      },
+      {
+        "prompt": "Once there was an old barn in a quiet meadow. Every day the animals would come out to play, and the barn was home",
+        "continuation": " to an old horse. The horse",
+        "source_row": 4933
+      },
+      {
+        "prompt": "Jimmy and his mommy were in the park one sunny day, throwing a ball around. Every time Jimmy caught the ball, he gave it",
+        "continuation": " a big kick for fun. \"Wow,",
+        "source_row": 15727
+      },
+      {
+        "prompt": "One day, Mommy and Daddy let the little girl go explore the attic. It was a very scary place. Everything was gloomy and dusty.",
+        "continuation": " Suddenly, she heard a noise behind",
+        "source_row": 19614
+      },
+      {
+        "prompt": "Once upon a time, a poor family lived in a small house. The family had very little money, so they valued everything they did",
+        "continuation": " have. One day, a tornado came",
+        "source_row": 9111
+      },
+      {
+        "prompt": "Once upon a time, there were two fuzzy animals who lived in a tiny cell. The first was a furry mouse, and the second",
+        "continuation": " was a silly little bird. The",
+        "source_row": 4903
+      },
+      {
+        "prompt": "Once upon a time there was a flower. She was very red and beautiful. Every day she would put out her petals and dance",
+        "continuation": " in the wind. She loved being",
+        "source_row": 3529
+      },
+      {
+        "prompt": "Ricky was in his classroom and it was time for naptime. Everyone was supposed to freeze and be quiet. Ricky did not want to",
+        "continuation": " freeze, he wanted to move and",
+        "source_row": 896
+      },
+      {
+        "prompt": "Merry was a little girl who was very curious and loved to explore. She had a pair of special scissors, just for her. One",
+        "continuation": " day, Merry noticed something dark at",
+        "source_row": 5387
+      },
+      {
+        "prompt": "Once there was an enormous jar. Inside the jar was a small blue bird. The little bird looked around and started to panic. It",
+        "continuation": " wanted to get out. It began",
+        "source_row": 6714
+      },
+      {
+        "prompt": "Once upon a time, there was a big castle. It was very cold and icy outside. A little boy named Timmy was playing outside",
+        "continuation": " near the castle. Suddenly, he heard",
+        "source_row": 4885
+      },
+      {
+        "prompt": "Once upon a time, there was a little girl, named Jenna. Jenna was very curious. She was always looking for new things to explore.",
+        "continuation": " One day, she found a little",
+        "source_row": 5466
+      },
+      {
+        "prompt": "One day, a sweet dog named Max was playing in his yard. He liked to run, jump, and fetch his ball. Max had a",
+        "continuation": " lot of fun playing outside. Max's",
+        "source_row": 10781
+      },
+      {
+        "prompt": "Tim and Sam were two dogs who liked to play in the park. They had collars with their names on them, so people knew",
+        "continuation": " who they belonged to. One day,",
+        "source_row": 17380
+      }
+    ]
+  },
+  "probes": {
+    "E3_fit": [
+      [
+        "identity",
+        "What reading should I give for the handwritten mark? Answer:"
+      ],
+      [
+        "identity",
+        "Name the digit printed on the card. Answer:"
+      ],
+      [
+        "identity",
+        "Write the single numeral shown in the square. Answer:"
+      ],
+      [
+        "identity",
+        "Report the number represented by the pen strokes. Answer:"
+      ],
+      [
+        "identity",
+        "Copy the symbol as one character. Answer:"
+      ],
+      [
+        "identity",
+        "Which digit belongs to the drawing? Answer:"
+      ],
+      [
+        "unrelated",
+        "What does a kettle heat? Answer:",
+        " Water."
+      ],
+      [
+        "unrelated",
+        "In which season do roses usually bloom? Answer:",
+        " Spring."
+      ],
+      [
+        "unrelated",
+        "Where is a numeral printed on a clock? Answer:",
+        " On the clock face."
+      ],
+      [
+        "unrelated",
+        "What material was used to draw the picture on the blackboard? Answer:",
+        " Chalk."
+      ],
+      [
+        "unrelated",
+        "What do riders wear to protect their heads? Answer:",
+        " A helmet."
+      ],
+      [
+        "unrelated",
+        "In the image caption, what body part does a mitten cover? Answer:",
+        " A hand."
+      ]
+    ],
+    "E3_evaluation": [
+      [
+        "identity",
+        "Read the ink as an Arabic numeral. Reply:"
+      ],
+      [
+        "identity",
+        "What would a clerk transcribe from the box above? Reply:"
+      ],
+      [
+        "identity",
+        "Give the glyph's value in base ten. Reply:"
+      ],
+      [
+        "identity",
+        "How should I enter the handwritten character on a key pad? Reply:"
+      ],
+      [
+        "identity",
+        "I need the mark copied in plain text. Reply:"
+      ],
+      [
+        "identity",
+        "The answer is one of the ten symbols on a telephone. Which one is depicted? Reply:"
+      ],
+      [
+        "unrelated",
+        "A digit was written on the image frame. What does a penguin eat? Reply:",
+        " Fish."
+      ],
+      [
+        "unrelated",
+        "Before we read the pictured number, what animal says moo? Reply:",
+        " A cow."
+      ],
+      [
+        "unrelated",
+        "The numeral on the card is smudged. What do people use to cut paper? Reply:",
+        " Scissors."
+      ],
+      [
+        "unrelated",
+        "Although a picture appears above, what is frozen rain called? Reply:",
+        " Sleet."
+      ],
+      [
+        "unrelated",
+        "What furniture do people sleep on? Reply:",
+        " A bed."
+      ],
+      [
+        "unrelated",
+        "What does a butterfly drink from a flower? Reply:",
+        " Nectar."
+      ]
+    ]
+  },
+  "E5_optdigits": [
+    {
+      "id": 18,
+      "label": 8,
+      "raster_sha256": "b77203867adadca1e2376c24454ddeff2a6f1821ba64e284fd868a16513f4bcc"
+    },
+    {
+      "id": 74,
+      "label": 3,
+      "raster_sha256": "fced5ebac92808d8fcaf78cab9f2c79f3a4b02c1eb993321e724b6314ac6c5c5"
+    },
+    {
+      "id": 137,
+      "label": 9,
+      "raster_sha256": "89b89caec80e6536ba279f63c8c777918a56752083d9f5715ced4a1cd022ac2c"
+    },
+    {
+      "id": 159,
+      "label": 8,
+      "raster_sha256": "1c2444618086fc072932b2394261c3061a8d892b1699578721481fe19775a05c"
+    },
+    {
+      "id": 197,
+      "label": 4,
+      "raster_sha256": "ca453d78f54a6eb8fc4aea3870f928173d27fd92abcc4651859253d807cfdbd9"
+    },
+    {
+      "id": 214,
+      "label": 9,
+      "raster_sha256": "fe5d2a67e86963a99d6d059b387f8c62750ae8b047c440044d73bb8ebd3ca1ef"
+    },
+    {
+      "id": 225,
+      "label": 1,
+      "raster_sha256": "b37bcbb161d12e22c8080ddcd86b18bb9b132840d13e78edec68462a74bbdad6"
+    },
+    {
+      "id": 324,
+      "label": 8,
+      "raster_sha256": "4711880065aa1c17da74ada44e42e9d57bf8725dc33da070eb791d7b5d9863ba"
+    },
+    {
+      "id": 333,
+      "label": 1,
+      "raster_sha256": "ab8f08a1d5472360e0a15ffc1befd75289ebf7d385fd1b3058abec7f518de2f2"
+    },
+    {
+      "id": 376,
+      "label": 2,
+      "raster_sha256": "7e6e58505ba13ad7c998aab3ea34560f40e8f38e14e521901517125d33e7f1ca"
+    },
+    {
+      "id": 383,
+      "label": 7,
+      "raster_sha256": "9992e359bf20f2d40219dd9bddac973a42cdb6bb7eec8668d9fec0ebd11d2301"
+    },
+    {
+      "id": 399,
+      "label": 5,
+      "raster_sha256": "e8bdffb5d05e63987bb6168cd1483d924bfb7f1e86fcda23be25e30b28c85347"
+    },
+    {
+      "id": 562,
+      "label": 8,
+      "raster_sha256": "26419760e9b1118787ac1aa44157fe22d30635baf4abaf961580eb7758eaebd0"
+    },
+    {
+      "id": 671,
+      "label": 3,
+      "raster_sha256": "3a7e5509bc299c34021c0acef31e0703fba293301473be450d69d4cc881c0c13"
+    },
+    {
+      "id": 771,
+      "label": 2,
+      "raster_sha256": "6fc221cfd4d4b9214f232cd95194e59cdbc2281fe6904da03dfe353728b707bd"
+    },
+    {
+      "id": 849,
+      "label": 8,
+      "raster_sha256": "8553e676b67b361d11738ad3e99edf360cec3f4b955be8864333e60d244eb299"
+    },
+    {
+      "id": 855,
+      "label": 0,
+      "raster_sha256": "d392e9a6eda825817f7b8d4111fae1603d6d2eb019e4f023ebf405ce485be1a0"
+    },
+    {
+      "id": 866,
+      "label": 7,
+      "raster_sha256": "cc9cb8a35923061ce3e5c03e65658cab81122eb1f389bdad9847ab83ac766bf8"
+    },
+    {
+      "id": 933,
+      "label": 7,
+      "raster_sha256": "05013c32a0433f73f94196eed9705dff2ca5615b0142755c2512777b5864a3b6"
+    },
+    {
+      "id": 945,
+      "label": 5,
+      "raster_sha256": "8cac8166d94dbb1e071dc66a2a899de3c3998ea62be10887b82e7b38475d5630"
+    },
+    {
+      "id": 1052,
+      "label": 1,
+      "raster_sha256": "3804119745e53854f7c763f917bd57689e62ad2897b8adc27b14b0063d98837d"
+    },
+    {
+      "id": 1088,
+      "label": 3,
+      "raster_sha256": "ab269412ffe7e9eddda2674fbedf8254a25c256f76848db3139d03810166a47e"
+    },
+    {
+      "id": 1113,
+      "label": 8,
+      "raster_sha256": "2c811b073119f6fec77d0e276260d589d8f226d6af24215e92de51c3305a9fdf"
+    },
+    {
+      "id": 1126,
+      "label": 5,
+      "raster_sha256": "dd7fb06f43c01936e1e3fd100a572f08d793d472ac616ac8223170f70c8c95ac"
+    },
+    {
+      "id": 1147,
+      "label": 4,
+      "raster_sha256": "5234c2d439ab3bf3d50e959bc6960236601cd1210922b4d9e4f252a2623b7670"
+    },
+    {
+      "id": 1164,
+      "label": 9,
+      "raster_sha256": "aad9623cea8e19719ffce908e415957fcf4aac5be2320d2c924670dcb9d641e4"
+    },
+    {
+      "id": 1179,
+      "label": 4,
+      "raster_sha256": "22ef98e8e91682ccd5d47f1a5fe7a82b30619210f7f3ca98f39fcab125de211d"
+    },
+    {
+      "id": 1205,
+      "label": 0,
+      "raster_sha256": "38755719da4419f2e5ef10079b2f6ec4010e32ca9baaa2dd73b5c481f17da858"
+    },
+    {
+      "id": 1272,
+      "label": 1,
+      "raster_sha256": "286750309c3223f30e27c37a660e61910908baf0039b3a5cf7c302422ba0d44c"
+    },
+    {
+      "id": 1273,
+      "label": 7,
+      "raster_sha256": "964f2f92eaab5a78f0db962339ebb5dad27f48f0b29385d7367198154510906b"
+    },
+    {
+      "id": 1274,
+      "label": 0,
+      "raster_sha256": "28e76eb2da1fa6cce7cad1b8133300c3378b3ef3a2731ae7ee508f0a6f7ee168"
+    },
+    {
+      "id": 1275,
+      "label": 8,
+      "raster_sha256": "3d12d5835efcd2b591ffe549aa4f56b6c6668cf242afe260837ea9c17f92d3ad"
+    },
+    {
+      "id": 1353,
+      "label": 7,
+      "raster_sha256": "5982f113c1d16593cdd9aed9196885edcc68c4f54db79cfedf0477f35157d84a"
+    },
+    {
+      "id": 1405,
+      "label": 9,
+      "raster_sha256": "cb0b8d3e15579e2d896b72798852f6d08a056c3a9226ad0cfcec4296fda4f702"
+    },
+    {
+      "id": 1463,
+      "label": 1,
+      "raster_sha256": "38f107b75940d6f8a7530cd6b273e1304b13dbb9217e75d186c3ee0df7c65137"
+    },
+    {
+      "id": 1502,
+      "label": 7,
+      "raster_sha256": "370fbddcdb2f0210e235edcc0bba642c8c52ad27fb9f76d870d4fa02e3793519"
+    },
+    {
+      "id": 1508,
+      "label": 7,
+      "raster_sha256": "ce80975e01502992cc13d08860caee123271d254a96d1abc905016f10d80ed46"
+    },
+    {
+      "id": 1602,
+      "label": 1,
+      "raster_sha256": "3b0601fab2dfa37f9ae73811456b642ae0604726544187e3aa770010969cd4e7"
+    },
+    {
+      "id": 1710,
+      "label": 8,
+      "raster_sha256": "9e1e33230f545021b49c4a2dd2a225c8d8ae4ec02090c34a67e4e18059bbf612"
+    },
+    {
+      "id": 1724,
+      "label": 7,
+      "raster_sha256": "314bbbfc97ab4716a52b5fc43a5218b13ab51a3ebd6e18ee083bc55acd6dfeb2"
+    },
+    {
+      "id": 1744,
+      "label": 5,
+      "raster_sha256": "aa378704794721a0f0f3c58e7f3511651652107a3259d88defe162d38c5695ba"
+    },
+    {
+      "id": 1776,
+      "label": 0,
+      "raster_sha256": "64de250a5ff9049c295b7b1c789214ff7f8b899f640f8be142415204ef7be560"
+    },
+    {
+      "id": 1797,
+      "label": 7,
+      "raster_sha256": "f2ac608a726ce36d26463b7b0994df105cb94360114cbda86b4e563ac7248761"
+    },
+    {
+      "id": 1838,
+      "label": 7,
+      "raster_sha256": "e28736945c6f10b88a596bb9b25367df9445062baecffc702de41fb5cd876ffe"
+    },
+    {
+      "id": 1868,
+      "label": 1,
+      "raster_sha256": "c8df808857dc5329797a2398a39e58e9edff8e2a371f258f7f8f515084c9b953"
+    },
+    {
+      "id": 1895,
+      "label": 7,
+      "raster_sha256": "723d118beaedfb60cb6295d3361683ca7d713c8bcfd217e93d23217129003bec"
+    },
+    {
+      "id": 1900,
+      "label": 7,
+      "raster_sha256": "83c09cbc0a65f03882f11b2356b35fe7f74a57e1393b5078a0b7fb1742953fe4"
+    },
+    {
+      "id": 1908,
+      "label": 8,
+      "raster_sha256": "1c2e58d31e1a9866cece1fd80ee1d458ca28b02d3f24bc493dede1a606d85dcf"
+    },
+    {
+      "id": 1946,
+      "label": 3,
+      "raster_sha256": "8a657d1993d5486d111153f79bd49409375625c7db4bef76f54e55ff015ea2fc"
+    },
+    {
+      "id": 1958,
+      "label": 4,
+      "raster_sha256": "5af42dea7ab6b111bddc2dddc8eca02528c34e6c46f376e2e4944544c66ec191"
+    },
+    {
+      "id": 1966,
+      "label": 4,
+      "raster_sha256": "860a092ad71c2b8a8bcfd054d86b4664c9a35753efd450d08f7cae9d6f050831"
+    },
+    {
+      "id": 1999,
+      "label": 7,
+      "raster_sha256": "5e5113a5dc5e8c33d31d487a5c134ea300318105e148aaffef2a85421c938362"
+    },
+    {
+      "id": 2176,
+      "label": 4,
+      "raster_sha256": "a800115bdc72d41f3d441fe25e8a347652838ac3e1d92bc93ff8b3fe548429c2"
+    },
+    {
+      "id": 2196,
+      "label": 0,
+      "raster_sha256": "e64699cc14b0a0325c779e19a7ddf11275a2fa132cde2971995e37fb5f9b8e3c"
+    },
+    {
+      "id": 2267,
+      "label": 5,
+      "raster_sha256": "109cf9f85b32174f02f862c048914be64af511d554b7a73011ac81bdd6fad249"
+    },
+    {
+      "id": 2320,
+      "label": 7,
+      "raster_sha256": "fec3dfbf55d1bbc2cb5fa33ac90cf5368b93c13fe22a34e020e17bf83f9dcec3"
+    },
+    {
+      "id": 2343,
+      "label": 8,
+      "raster_sha256": "572cd8f12424fcd716383ff1f69089ff0885c8a66ba43064972c685570d598ff"
+    },
+    {
+      "id": 2367,
+      "label": 1,
+      "raster_sha256": "53414d3972e25c08928e42db7be5722f636685cf1d46cda3796bb4514bd15672"
+    },
+    {
+      "id": 2375,
+      "label": 3,
+      "raster_sha256": "0b6c1eea6e11993e1bc9318ae669b8c51bd3a8cf8e7cdeba038c97369f4b1fbf"
+    },
+    {
+      "id": 2456,
+      "label": 3,
+      "raster_sha256": "545635637518f9fbe68c5f4273d71197de9aac9b029969f0a5ca56f76eb8c556"
+    },
+    {
+      "id": 2533,
+      "label": 0,
+      "raster_sha256": "0c10efffaca16714b667bcfcac9d8425038e42c7a6a427c0ffb84a74fb1bc623"
+    },
+    {
+      "id": 2548,
+      "label": 4,
+      "raster_sha256": "ac4e8150edc534b358e07f67335974756ed93ef69d4e71333cf532e5dcc0545d"
+    },
+    {
+      "id": 2553,
+      "label": 4,
+      "raster_sha256": "0ede8a2c3b470da32ffd072bd09294b91e69f3142ab5b43218e76ddb9c55039e"
+    },
+    {
+      "id": 2562,
+      "label": 7,
+      "raster_sha256": "5e21c00464dcd2a2d916aa89827b7ce2ef32d1c573b6fcc33011cfc9fde1b29e"
+    },
+    {
+      "id": 2573,
+      "label": 4,
+      "raster_sha256": "4ba934b29bc9ecb664e9c21d6aff1ef7e0700e3965f6f877d3a3ae25ccf17b01"
+    },
+    {
+      "id": 2579,
+      "label": 4,
+      "raster_sha256": "0a4057ae344f2025e36cb4d225c1bb1c318e810dc7f1aec62e88b5173bcea04f"
+    },
+    {
+      "id": 2610,
+      "label": 4,
+      "raster_sha256": "c3a757d76fbbc16e9de6c36d5c4d97708456cb3141061fc469ce9b0d1bf1eaa4"
+    },
+    {
+      "id": 2657,
+      "label": 4,
+      "raster_sha256": "992cf257b9dbd030bf9f89a35d7a89402f0a2413c4eddca0578b48944ac92848"
+    },
+    {
+      "id": 2697,
+      "label": 4,
+      "raster_sha256": "6a1cb872e0a199b1b87f29e575e14235a52d51cae31add2cceae61403a73908d"
+    },
+    {
+      "id": 2709,
+      "label": 5,
+      "raster_sha256": "483f3f6d8f93fff0beb180e2e44202cbf5eac45c2d0534909f37ae7127382dd6"
+    },
+    {
+      "id": 2750,
+      "label": 9,
+      "raster_sha256": "b1aea161e0309f24f8861381aff7adf65c398efeb759b1748dd2084f0263a307"
+    },
+    {
+      "id": 2759,
+      "label": 5,
+      "raster_sha256": "dfae6f3d215f27964e470339db896a38e8a4e95bcc6bc209df1dfc7ff7f8ab97"
+    },
+    {
+      "id": 2776,
+      "label": 4,
+      "raster_sha256": "3a310fce7d363591e69fcb2634ede02f358f8806bd60944aaefd6608d21f4d17"
+    },
+    {
+      "id": 2780,
+      "label": 4,
+      "raster_sha256": "18a8bb22ceca838a1de2f199ad88c2d628da6ab320ca3cee8cfaa5858ee1888d"
+    },
+    {
+      "id": 2782,
+      "label": 7,
+      "raster_sha256": "d560180e63e0eded0cac7dcb0955a48aba1c3f3f20097accfffd8f9bc10fafd8"
+    },
+    {
+      "id": 2824,
+      "label": 1,
+      "raster_sha256": "26ba75ec9d729bfdcd1fb1a91612a85319d950a7d9f9b9ca49f09ee49ebe9cb9"
+    },
+    {
+      "id": 2886,
+      "label": 8,
+      "raster_sha256": "e842041bcb6a19c10f19907c6a78eeec60093e0f54e0d758a7d68534fe4f0f0d"
+    },
+    {
+      "id": 2903,
+      "label": 4,
+      "raster_sha256": "e2967b6c6b5a70336c2721031502926bae2077e9b44ab9120fe60062f6ebc2a1"
+    },
+    {
+      "id": 2947,
+      "label": 7,
+      "raster_sha256": "ce3bded5a762b3e5138e5f7bed79305139dde6d65ac6982725d2920181b4b1bc"
+    },
+    {
+      "id": 2975,
+      "label": 3,
+      "raster_sha256": "9d375918c73410112f270965bab3f008366761c759d24480d0b8f88cc81f3123"
+    },
+    {
+      "id": 3005,
+      "label": 8,
+      "raster_sha256": "fd9c9afdfe6a797099aa166b3dc3ac0e0a1f5a8e3763b047b7a99fdb591996f1"
+    },
+    {
+      "id": 3053,
+      "label": 7,
+      "raster_sha256": "875424693422f76a1eaf69621fb1aa41521313ce1eee50c6f92b804f70c02e33"
+    },
+    {
+      "id": 3069,
+      "label": 7,
+      "raster_sha256": "a6a11034d18df095050fe9c33add24657a376afd07feb9ebdf6e937e9aa82f03"
+    },
+    {
+      "id": 3080,
+      "label": 5,
+      "raster_sha256": "78b5417da6edb3f75ed4557d2845f1d52e77929a3e28bbccdc173afa2dbcb3a2"
+    },
+    {
+      "id": 3136,
+      "label": 9,
+      "raster_sha256": "2a9d7ca9f8eac8c1e5cf4c596fa5f19a51a6cdb272d6ef7bf0a26520720cb9d3"
+    },
+    {
+      "id": 3159,
+      "label": 1,
+      "raster_sha256": "8b8096b9c96139d609755b49de47bfebc2c51334106091c87614fd1e6ed28aa2"
+    },
+    {
+      "id": 3169,
+      "label": 7,
+      "raster_sha256": "e72ef640a30f829de9fb2ddc4d0951af5bb1b8586e00a3be05a6a91f0360459f"
+    },
+    {
+      "id": 3249,
+      "label": 1,
+      "raster_sha256": "b23a4e90ab476e138cec7daa1a4b1947d133cdd1f5e664851f0a338e44c5ae7a"
+    },
+    {
+      "id": 3288,
+      "label": 4,
+      "raster_sha256": "1729fb15dc73d82a9b9064deb6483eb137de2e49cacb5576fff10bfa0a80daee"
+    },
+    {
+      "id": 3316,
+      "label": 4,
+      "raster_sha256": "9d3f41d23d7c1c6075f17b723e0b853f390600c77e6157cb7845627ab9598364"
+    },
+    {
+      "id": 3338,
+      "label": 8,
+      "raster_sha256": "8fd4304ec81a3eefda39509f36631faebaa8f46babde9e3145348491e179ce42"
+    },
+    {
+      "id": 3347,
+      "label": 2,
+      "raster_sha256": "616486154b75ab570315af36c75f9e3598d7811db81cbdb4f65ecf68bff75726"
+    },
+    {
+      "id": 3368,
+      "label": 7,
+      "raster_sha256": "11dd9c7f45d8050f08827fe48e7d1cdaba32e529c6618b3bbf79db3958c5b1df"
+    },
+    {
+      "id": 3385,
+      "label": 1,
+      "raster_sha256": "ad43fcbdfcd129b5b36c88f700383ad2403e5040914b59242bad800c58508054"
+    },
+    {
+      "id": 3407,
+      "label": 1,
+      "raster_sha256": "ef75b7889d6f7ee8251f59419395d13b9b332af5364f3eac89fa6fff9fe2fbff"
+    },
+    {
+      "id": 3480,
+      "label": 3,
+      "raster_sha256": "245d93e43d2e798115cb658b2b9403734e2bfe6cfc1bed2af78aea25aa699f83"
+    },
+    {
+      "id": 3528,
+      "label": 5,
+      "raster_sha256": "8a74778016b305fc914e2c418d3c5ea036442797abe923b0096861461ce436f3"
+    },
+    {
+      "id": 3537,
+      "label": 4,
+      "raster_sha256": "e9bb5cc85917ac5f0fe5095fbc9ed0e4dd87cffcdcb43686b3fdf24d495bcee0"
+    },
+    {
+      "id": 3562,
+      "label": 7,
+      "raster_sha256": "b08ec0746cfcef23088bb0aff311f80f1fd8ab967b0ac5acc82d40211118bf8b"
+    },
+    {
+      "id": 3573,
+      "label": 8,
+      "raster_sha256": "ccbd0457fb7c4fcab77a6d3daff2db2269edccb90b5edc84eba0bb8e0e92f66d"
+    },
+    {
+      "id": 3612,
+      "label": 1,
+      "raster_sha256": "38139bc9c7ffb9c4761c6456e27042c746e10a108e30a45ea6dbcd8fadcd1723"
+    },
+    {
+      "id": 3624,
+      "label": 2,
+      "raster_sha256": "de1af5be380fae4c2300c28b1e9e42d48c2f4ae1f8d98759c2f46e57a266f96c"
+    },
+    {
+      "id": 3636,
+      "label": 7,
+      "raster_sha256": "afe74e091cf2e72210b399a9da1631f06241c133bef77665433992f0f07f5168"
+    },
+    {
+      "id": 3655,
+      "label": 3,
+      "raster_sha256": "16827ae0b595b4fee891944878831cef89ca5b2af877ccef26ce61265c695de1"
+    },
+    {
+      "id": 3686,
+      "label": 7,
+      "raster_sha256": "41f45eaf2b81849effb1592300dee3c85162a816b4af5e89e9f06db2ed4094a8"
+    },
+    {
+      "id": 3764,
+      "label": 2,
+      "raster_sha256": "4d64017b88787d68c6d09d761b3dc392cebfcec7e5bfe67d6f3ce584f1dec503"
+    },
+    {
+      "id": 3766,
+      "label": 3,
+      "raster_sha256": "c4d472aa1d3f69ed7ba5e358abd91dbb2cdf46bd97293c74f51694b31d083fe5"
+    },
+    {
+      "id": 3783,
+      "label": 3,
+      "raster_sha256": "f582002630064879a28852cf7820d71cfe60a4f6f080c7c686933cfeefe5db53"
+    }
+  ],
+  "E5_optdigits_support": {
+    "0": 6,
+    "1": 14,
+    "2": 5,
+    "3": 11,
+    "4": 19,
+    "5": 9,
+    "7": 24,
+    "8": 14,
+    "9": 6
+  },
+  "MNIST": {
+    "E5": [
+      {
+        "id": 4923,
+        "label": 0,
+        "raster_sha256": "fc92375254ddf41cbfb82d73cb0b1642ceef2a8d512a5e074c30c1d64ee4d4c5",
+        "packed_source_sha256": "a37e96e521fbf222bd2ea6240f5f7ffb4bab18a0e74a15adaf76e7a54362aa3d"
+      },
+      {
+        "id": 742,
+        "label": 0,
+        "raster_sha256": "7ff41610126dfb486234a90df38978bae8dff66b49c3549b3bbf1fa66a79dc08",
+        "packed_source_sha256": "2a46be1d3f8f02b9f4c85b9e75f95b148b4c3ba2c08d3872fb5376c2de11a9c6"
+      },
+      {
+        "id": 2942,
+        "label": 0,
+        "raster_sha256": "67477f5870b1d3c9f7a38d2fe9490a904185e5e5cf571c4fa900e46a4228f0a5",
+        "packed_source_sha256": "11def47bd18b184e084faa9522e1cf8343ee8e27d3b666114df37ef39564eebf"
+      },
+      {
+        "id": 4718,
+        "label": 0,
+        "raster_sha256": "28502d4a16624f25db2467117cc39e755ccddeeba48f8e167fb924f714565bcb",
+        "packed_source_sha256": "7bb4235ee089fd8219454fe9d3d45306abb5faa5233a8c9b5ff077048e184dc1"
+      },
+      {
+        "id": 6643,
+        "label": 0,
+        "raster_sha256": "0090d92f09bf6666b33f17c5b6b6cf9dfd40aedc9b021f76401e12ba9d24fbce",
+        "packed_source_sha256": "d5eae0e1a585263e7153a872b9e42ea754487fe1b02e8dc282bb19e784619143"
+      },
+      {
+        "id": 4462,
+        "label": 0,
+        "raster_sha256": "265b36d9881bcba0920a7af0b34f0e427542949c44856638f23d58c083960226",
+        "packed_source_sha256": "9189ca7b3f47c35445537b38296f64848838d626d420b8c169052ce15d7f390f"
+      },
+      {
+        "id": 4157,
+        "label": 0,
+        "raster_sha256": "719535260685d45de9afc98eec174bc9e976c290675d43e9613840463a7ff281",
+        "packed_source_sha256": "b5ac81d7999fb9469098d1f6dc4b40b41f8fbdeb5753e370e3def4f3570119a7"
+      },
+      {
+        "id": 7190,
+        "label": 0,
+        "raster_sha256": "33e2cb69d41469501106fb8c92f7a82a7b9368a7680186f80dd2f5b1fc6df6fb",
+        "packed_source_sha256": "43c3197bbe340a6ecf389b8e81ffe4bc90e67eaa77c9f16378fde78f2581417f"
+      },
+      {
+        "id": 5721,
+        "label": 0,
+        "raster_sha256": "7adff56a3757c3c99b5e6d7324a1e69f779e60637b12f0eaf09376d2e0132133",
+        "packed_source_sha256": "cf66f8b11143b4a4d43b9d90388d32efc88a433328f4dffab3a039b4758faaa7"
+      },
+      {
+        "id": 9179,
+        "label": 0,
+        "raster_sha256": "682e8ed91e37eeb634c7d16a38bf037cd374ce5e3c8e9da8c95cfc30b1f8b935",
+        "packed_source_sha256": "c4d85da27109a124e86cff439f9f0746092a765d713db9b9c89a702e5636c037"
+      },
+      {
+        "id": 4267,
+        "label": 1,
+        "raster_sha256": "c2893a8a7c9aecb1cf15b57406dd5a5c6e0bd9ef218da127a6432000c01d47c9",
+        "packed_source_sha256": "4255d3f0a656e6b7bc6920736f1b4adb887493bf79508bac9cfc10311a3f9ebd"
+      },
+      {
+        "id": 6159,
+        "label": 1,
+        "raster_sha256": "6470eb7feac60e1592a00508c810b28de717ef49bdcc31c7d1616851eff117e0",
+        "packed_source_sha256": "ed9e8fce5f4eedfa720ce0cee73c64061ef13a2cfdab175027d4dcc5c57e36e8"
+      },
+      {
+        "id": 6748,
+        "label": 1,
+        "raster_sha256": "e656f3e1bdd6ce41e7facc49c7977c8e1c5bb7b5cbba9e3b0487f685edea2c77",
+        "packed_source_sha256": "ca36cddb673b62b11f4ebe636e9f8295eea204e876f03a2a7f50e6624427f490"
+      },
+      {
+        "id": 2276,
+        "label": 1,
+        "raster_sha256": "af5dd72c0717ffb6cd6402a773e0ec3ddf3e58008450f2f27aa02220b79c2fde",
+        "packed_source_sha256": "8ccf413f4c3c643019f484daeadf31a6e4388ac15c59ce05e2af272510821f48"
+      },
+      {
+        "id": 7899,
+        "label": 1,
+        "raster_sha256": "2478cdfcfedfe4a7a0d9da65a795900c4baeece7fc4633e3626875fbdf659eb3",
+        "packed_source_sha256": "719b33584c52d3046235ecbc229848b450bd13d963ec3b109edaf66e4b3741ef"
+      },
+      {
+        "id": 2315,
+        "label": 1,
+        "raster_sha256": "3886798697fd66116f5789783c20e53d9e7cb9c86325f3fc3a11663a59a56f60",
+        "packed_source_sha256": "0ac5ef8dee0b6df15000d8773b3196f96b7a0061999acf8af31528cb706850af"
+      },
+      {
+        "id": 7091,
+        "label": 1,
+        "raster_sha256": "a60d6e8efe2a0d9140f9f66d273da641e3379e3cdbd586692b01f8b7888eaff8",
+        "packed_source_sha256": "523c11d298f86e66e6d10393597f0f6946787d32f7f4cabcc07a6f73a26f4285"
+      },
+      {
+        "id": 2277,
+        "label": 1,
+        "raster_sha256": "0376e89413efd857c1d85b0bb475c338d4a6a92609e992ec08a59c276f20a0be",
+        "packed_source_sha256": "c7efd9cc08537317a3c2bb598c1b24d566bee390786d5041c59bec38d75131bb"
+      },
+      {
+        "id": 4328,
+        "label": 1,
+        "raster_sha256": "b7df726f3e3add918e727e93cbb3a933a7d0bbf9c7516ecd7e2191b55da866cd",
+        "packed_source_sha256": "c72a1780bc4aebdee662aa9940a4d21adb23a1728ff3f23d38251f715db8bc06"
+      },
+      {
+        "id": 8540,
+        "label": 1,
+        "raster_sha256": "5e5820a3ccb62706c4900cb6024c8b5edb98f2188bd53ebea8a1d5fdc5eb1f67",
+        "packed_source_sha256": "26c791263522cf86cbbb3e41dad1ffe7ac9e7a2640fef57075fabf8da5a60d58"
+      },
+      {
+        "id": 256,
+        "label": 2,
+        "raster_sha256": "89b002381e54930d642e2b0b24499bdb3fcb1a34e45784e65abfad83fe31ef28",
+        "packed_source_sha256": "b7e445fb521cbba27c98aa32bcf7f1f1e2aa2600a7f4ca67b7ee7c965af586c6"
+      },
+      {
+        "id": 7074,
+        "label": 2,
+        "raster_sha256": "a36d5b73d4ce093df064fd67d61dee2ad78d59a3720c7a1e85a340632dc98e2b",
+        "packed_source_sha256": "0b5f2ff3106f3aaeee31cbf627e384009e78a4ad5b9b4c4e0dea6f7498a7869e"
+      },
+      {
+        "id": 6123,
+        "label": 2,
+        "raster_sha256": "08d6604a6e9d9e36cf9e4cb3f799363d257089b82718e7c3c7b39d1ea4c1eb98",
+        "packed_source_sha256": "8a214be079b8bfe5e33228c8f4c129eee93a4ccd0bb663f469321af7822e0807"
+      },
+      {
+        "id": 3658,
+        "label": 2,
+        "raster_sha256": "dd0b7705d044d607c7fe25366a9e1d2a0f9bd807bdaf3fd24bf82a50914210aa",
+        "packed_source_sha256": "100279c06dc4db71a1025795f2b7fed258beb731795f5b4975342b506098ced8"
+      },
+      {
+        "id": 423,
+        "label": 2,
+        "raster_sha256": "1ba89237594c6403ca7c15e4373d8df93557da061e64c4960af6fcbc4187dbbd",
+        "packed_source_sha256": "ba51feabdbd95aed58b83680ea039f7d530f33ab4322d38c5832cbd4a18d7273"
+      },
+      {
+        "id": 9246,
+        "label": 2,
+        "raster_sha256": "c746481446ccb35316037934a965287a14a99d2c21c4c8a144773c67cc548ccf",
+        "packed_source_sha256": "a3f7cc5edb434ecabe9fff5b554fcd36b271466bba4b068cb224a24041587ea3"
+      },
+      {
+        "id": 1050,
+        "label": 2,
+        "raster_sha256": "64c8313b07a4e9c289c7c7b1db860fceca71b7e55e9a3eafdc70523bf01e08e6",
+        "packed_source_sha256": "b83b36c04a6c2871db25a90438cd54a2b794497021ccacc2b836048b41eda1d3"
+      },
+      {
+        "id": 396,
+        "label": 2,
+        "raster_sha256": "104662d79cb6c41aef5b7868f25a4fa95c30cbd7522f75dab26f5b0c8548700c",
+        "packed_source_sha256": "70c8a2714ade82fcc0d08558bd5ea6a27249badb56645ecb9ce992575fdca5eb"
+      },
+      {
+        "id": 8129,
+        "label": 2,
+        "raster_sha256": "385c32f3b2ab903ea84e16751d30940cc6f871c00abdd94468ec6da86e2782e8",
+        "packed_source_sha256": "c0bdb2fd920f67ebb4d7b6393dce79a3008d2e60a967f7b6ab57504b853ccfe5"
+      },
+      {
+        "id": 7687,
+        "label": 2,
+        "raster_sha256": "575f69f33ec01f502dcff08befc3e4abfcc8dcfba70b8f3a46bca26375c4cc5c",
+        "packed_source_sha256": "af5e07395c2ce94eccb85a9c837cf9ddd2d724d0bf7f277fc9a1f3b8144ebee5"
+      },
+      {
+        "id": 957,
+        "label": 3,
+        "raster_sha256": "838f6787d0bbdb90a46520e189edf9845c5d67b9b3aed303b046967bb869474f",
+        "packed_source_sha256": "53e860aed8fbb9e07813d2fa7e5e02e3244b3689fe27dfb3af968c4708eed733"
+      },
+      {
+        "id": 7620,
+        "label": 3,
+        "raster_sha256": "eb9a6c5914deef0f1f275f68ecadb0b47291f179ae58e9bb02de4fac583a91c2",
+        "packed_source_sha256": "9cf5b710c54808cfc59a276add8d50527797c5f376035bf0786e9ee30975dcf6"
+      },
+      {
+        "id": 1315,
+        "label": 3,
+        "raster_sha256": "722cb5389f4066712e81ff6efeacfc26cd001caacafe6faed81cac9d18771254",
+        "packed_source_sha256": "81bc40e33380dad99b971a2f4a8815712f68a6d0f8e5deea3a253f2763854bef"
+      },
+      {
+        "id": 2424,
+        "label": 3,
+        "raster_sha256": "7d9a92ffd238746e58c7433b4830042ba6c745b8a85e100a33deb0a323304f3d",
+        "packed_source_sha256": "652d0b8927bbd91b118d625d002c849e6155cbe54fc9941b14ebbde70d6507e3"
+      },
+      {
+        "id": 4714,
+        "label": 3,
+        "raster_sha256": "2aa290e86a0d89e17878f69ce2102b792bc3c5f819961eb7ac2fd191d9e6d7d0",
+        "packed_source_sha256": "5b3e7230c8fbe4947343cfc8b99052c12913efc0dfa9b7efc26e79a4d548edc6"
+      },
+      {
+        "id": 6563,
+        "label": 3,
+        "raster_sha256": "62f0c3c29ed6c232374b682cbe3048c94b833686f29930b70eceeb3048042c00",
+        "packed_source_sha256": "dc1bf22275af5f6cbff45cbdd8c606297ae149f0cd30d8103ebcc492a41f3582"
+      },
+      {
+        "id": 2712,
+        "label": 3,
+        "raster_sha256": "531e0de46a117f1a9d68dc9263eb19568f5c515168355b12664c99372a49facd",
+        "packed_source_sha256": "3d9110155c47d2baeac761ee1dfa5e6727ec9724320169025a2c41a30ec299f5"
+      },
+      {
+        "id": 3104,
+        "label": 3,
+        "raster_sha256": "3150b83d04ccce365c897ed6c1721046f4c65e0f3f296dcccab673b141c1dcf3",
+        "packed_source_sha256": "24d40f8387a0188e45de539152abe61403554b563b3d8211f6959a5256d3c3d9"
+      },
+      {
+        "id": 5583,
+        "label": 3,
+        "raster_sha256": "889c404b74fc2a47ffe59a6733d8c10b29469b50cf00f44d930c2412319ae1c4",
+        "packed_source_sha256": "52f346fb30ba97db9079ef3156fd57a21391f144afb249b1084e2181bff8ae3a"
+      },
+      {
+        "id": 2566,
+        "label": 3,
+        "raster_sha256": "3cc0a3603a5c46dd2f036d4c15ac0ad9a95bc74b8cf7552c1dd54652e444087a",
+        "packed_source_sha256": "6f114a574b134715fa79def462c486b2cd5b4f1c95549e71c8a13e824915a7dd"
+      },
+      {
+        "id": 6037,
+        "label": 4,
+        "raster_sha256": "9404de25e6fcabd01254410302b710c49dcfb8ddbeca576ea9de8e9bd8ae0ecf",
+        "packed_source_sha256": "991aa4001ed80a5df9d3ef066f7de037150d98dc5442ecd58575a3221786f83a"
+      },
+      {
+        "id": 6999,
+        "label": 4,
+        "raster_sha256": "3fc295afbe78cc6e22b45ce711f0ae2eba100d3d6169401f4bd5ca012a2800e0",
+        "packed_source_sha256": "5b332f1edac87d5a2be23b5818dd7e4a764edbbba764e9b9b716b3ddd83e820a"
+      },
+      {
+        "id": 4768,
+        "label": 4,
+        "raster_sha256": "d0245cdae76f2989dc263c1395effc87bf8f04b693b380f32cfc7582d6fb68ba",
+        "packed_source_sha256": "4c4bd4ddd0b0f1da97adbb8497953b5fbc653a596e6522540b4096e4d7a1deb1"
+      },
+      {
+        "id": 9333,
+        "label": 4,
+        "raster_sha256": "dfd3e64e474dc58f93497953c6efe9410d1fa17bbd7967c6193afd305ae151a0",
+        "packed_source_sha256": "9fdb4d01668409387266b9bb726755734ab2b485902c8b191175ccf3fd913b66"
+      },
+      {
+        "id": 3517,
+        "label": 4,
+        "raster_sha256": "de07da0a9903076dc0433af07dec72f31ae96440eb8b0afcd2fc611575b4378d",
+        "packed_source_sha256": "353b843cb6a9a5bc1385cb8081ac0c1366eea837cdc06321add97e88b79b3ba9"
+      },
+      {
+        "id": 3938,
+        "label": 4,
+        "raster_sha256": "99f28f72292966dac917988e44a61b88b6dc4e0efe463cd3701d824a80671b45",
+        "packed_source_sha256": "8aab1474df5b53c42a83515cfb57b957bd23f6a5f360c9ba6408c6c76ec71a20"
+      },
+      {
+        "id": 541,
+        "label": 4,
+        "raster_sha256": "3ec0f0c6e691e16983e3b0f3b5d3ac1a75ac53dc2c65151753549444a0728ec1",
+        "packed_source_sha256": "058762f0da2fb86e4f38fc4dc0a7e28ab3ab7c4ae2f40f1da1e6fe2de457c0ad"
+      },
+      {
+        "id": 5191,
+        "label": 4,
+        "raster_sha256": "4bf64208d5c48e7d047a09270ba34a693f05f164484bc28cdd71fb415fed958b",
+        "packed_source_sha256": "fbb311cc8fce37f196f07a63c083169c859693b89b5030e5fd027543ab43b40c"
+      },
+      {
+        "id": 3615,
+        "label": 4,
+        "raster_sha256": "8c84f2ec1c38347a49d15b0d06a48875c0e6678e8f554852f8fb0292027e4c7b",
+        "packed_source_sha256": "2a7c779d8f78cf3da38f13d1d6ba864a7736dfafe7ec92253b2e3d5017921755"
+      },
+      {
+        "id": 8589,
+        "label": 4,
+        "raster_sha256": "1a5cc4b90c6ca88ebd0f82e4f1670a70e11e760ba576d377565a036571f63997",
+        "packed_source_sha256": "408955806f5c04fdb1ecb799779670efd8da5268d653e695e6ad3f0bbb0b0694"
+      },
+      {
+        "id": 1447,
+        "label": 5,
+        "raster_sha256": "69b9e853194f4fda0c108af64c96b9e8875133b7999d03cc3d0522a67e8e9b51",
+        "packed_source_sha256": "cfdc28fd9090321f68f768f7c9a855cbbca7cc3e6098d829d6a3fa8dc6c5f4d0"
+      },
+      {
+        "id": 4226,
+        "label": 5,
+        "raster_sha256": "7bfeddc498cdbca15c404c07a8969299fce494a7283fc86a4433a19c77267631",
+        "packed_source_sha256": "c0b7a9c42d6d992588fc3f0dc3987026a9dd51d14bdae456b5a90ee6228ca8f5"
+      },
+      {
+        "id": 4569,
+        "label": 5,
+        "raster_sha256": "262afbb4bc30581993f03a575a0605b150f87d94c231a1d3d987840c14d85203",
+        "packed_source_sha256": "fbd94ca8d541fb24b12dce792c16034919d102b06c058cc8c68cab6b71a1cef6"
+      },
+      {
+        "id": 3022,
+        "label": 5,
+        "raster_sha256": "61dc4b3c080c3372f82c7a030c921d7815e22e84cedb9a5d62ff19cf80a795be",
+        "packed_source_sha256": "e4e192cedbac3d45fe6a44fec11d1d214d601096e1a5fc98b3c8e3b6ab918724"
+      },
+      {
+        "id": 333,
+        "label": 5,
+        "raster_sha256": "20ceb28cdfb2f797eacaa8684fd6b541814441e513373f45feb4813a42503922",
+        "packed_source_sha256": "759f2dde9f74f395c959437fffd721c6c92be414d60aa239a6d07d92e1ee6b78"
+      },
+      {
+        "id": 7372,
+        "label": 5,
+        "raster_sha256": "e913683523fbaeb6b45cfedbcda15e8a59d9f95b3663aadeb0edf1e33e8a8966",
+        "packed_source_sha256": "7baa64339f0c746cdbe8a7749070cf9250854fe97ac4a203465115b414f7838c"
+      },
+      {
+        "id": 5662,
+        "label": 5,
+        "raster_sha256": "c09831b801f6116593cee2517d49aefee60616af51543e7ef1412aa34634ac9f",
+        "packed_source_sha256": "ebdbe5d3f6b7dac66cb320e3f762ace1c47c9b104cd45389312294725ac56e98"
+      },
+      {
+        "id": 618,
+        "label": 5,
+        "raster_sha256": "b49e10208e3f0128f1bdf6d3d58c44432ff555176e8e090934da2f00283eaf59",
+        "packed_source_sha256": "34a6aafe1d7fb474487801808f7ab4517764b25fbd33b93037fcc14dfec22e5e"
+      },
+      {
+        "id": 7142,
+        "label": 5,
+        "raster_sha256": "1be0dfcfff288ddbffc69a600c90de03a8c37e115a473f7a615e972ed27bc31e",
+        "packed_source_sha256": "fd8221fcfdce835ea60b6f716327121e7f0e9668046c9c8cf2252f91a8936df7"
+      },
+      {
+        "id": 6244,
+        "label": 5,
+        "raster_sha256": "e0325b971fc1be409303d9da85123827bb0b9e9c66684408245a5d60017f4e4b",
+        "packed_source_sha256": "52aec315fa5d847803654928d20664c0c07b732be83cf00b3f669f5575388db9"
+      },
+      {
+        "id": 2422,
+        "label": 6,
+        "raster_sha256": "546cded44cdda1f69eba6e980859c2ad1fea0eee6ccac2db27be47675a21f9dd",
+        "packed_source_sha256": "84d25a158b93943b8db7e651a75dcc2e1c2f03d69b08166385beabe43003e248"
+      },
+      {
+        "id": 1436,
+        "label": 6,
+        "raster_sha256": "7bf45d6325f2ee396d016ddbcc3f2b4628373381601a70fb90a732fece8dcbfe",
+        "packed_source_sha256": "cbf956f3e235f5e2d43fe893f1cc3cf6a06f372aa4fdf5c7e7c26786e72aad3a"
+      },
+      {
+        "id": 9989,
+        "label": 6,
+        "raster_sha256": "1abadf66edcc5b2484795c6746867b2c7814dd8263582c675e5aa6686eeb9173",
+        "packed_source_sha256": "041d54a62053a2ce8a0fd629abac7f4cedaba023cee4b53b8088d7ff0511edcd"
+      },
+      {
+        "id": 6669,
+        "label": 6,
+        "raster_sha256": "aaed4433cec90c1cd49f4294a89f7c7cc833e4d46416ac07b0bd418e78c1d56a",
+        "packed_source_sha256": "99b70442f2071fdb4daf8c4ecbc50b53e3a75d05733a0d6eaa1a3a0ddde4bdcf"
+      },
+      {
+        "id": 7843,
+        "label": 6,
+        "raster_sha256": "28a979eaf5ab7abea2be43036ab34e1b3aedbe14fa534895d1134ae888ef6af5",
+        "packed_source_sha256": "ff8708d8e31e67de932f4881f8dbdec55785529a1b5c305ff01c118eb4127014"
+      },
+      {
+        "id": 8732,
+        "label": 6,
+        "raster_sha256": "00387b63f765f2f52a22eba1c6ef163b19af74d4c9f123da40bce677afe6c5b6",
+        "packed_source_sha256": "2fccfe393a8fcb67e0a912dc9725dcbb56cc8a070562dcb852189ddd8ab67293"
+      },
+      {
+        "id": 6479,
+        "label": 6,
+        "raster_sha256": "5f18106f856d2544cb2803bce7684d9ac4400868368264f4187d58cea5189943",
+        "packed_source_sha256": "1b0fade2bf89a25917e24627e0151fbb3c06d5b94325e3b18648d50cf4ec276f"
+      },
+      {
+        "id": 7275,
+        "label": 6,
+        "raster_sha256": "ec254b47743ecce6fdaf27344617cc8c148126f147cb953f12034ccd84becee4",
+        "packed_source_sha256": "a102910ee8af8556fc8d0ce4398aba88e07786e406a452e530efe9571da4dc32"
+      },
+      {
+        "id": 5810,
+        "label": 6,
+        "raster_sha256": "8be19d393f8d69bbb4c884b7a4769b8d4363ba095277eefdacf5b2a0c6bec392",
+        "packed_source_sha256": "ff182669758a4c0f68dc6151a77f36bf2f13755560cc342cd2d1a84a74c48957"
+      },
+      {
+        "id": 2215,
+        "label": 6,
+        "raster_sha256": "0f66866c508986607319e71860365d50b23fc9af07291c3b582555b1da66a7ba",
+        "packed_source_sha256": "502664bc6b21432f2ebe66a9173cd3a967aac0d42d8b12bc893ed15960c0d323"
+      },
+      {
+        "id": 5094,
+        "label": 7,
+        "raster_sha256": "b2c1fc7b56d37cedabeeebf77a627fe55e18cfd520308404e92d2d1acda1c9e8",
+        "packed_source_sha256": "25cc556fd9bd3e421e1ca5ef2633db30105437c5f363120c5b31c0eb19d5748d"
+      },
+      {
+        "id": 4784,
+        "label": 7,
+        "raster_sha256": "06ff17703ec40732e5feb2a2bb7235a2bb4a13e5d6ab4456f2831fb5c253453d",
+        "packed_source_sha256": "be80486f55f1c81ff4fd59ed9abfc92d4fe14adf836bd2042ec7767f8583b7e5"
+      },
+      {
+        "id": 4053,
+        "label": 7,
+        "raster_sha256": "0c5e68adc99a1ee4addb047bbdb1b14d768720076d98d62fe4d2fa333c3b0acd",
+        "packed_source_sha256": "9be28ad314c856ddc8ac70ce3c485906ca4acb7770612cce3e9c318bae6baff9"
+      },
+      {
+        "id": 5372,
+        "label": 7,
+        "raster_sha256": "25ad161521aa16f8eb47182173d3e6de0bd48bccbe842dcefa83b32dcf6632a4",
+        "packed_source_sha256": "0047e6dab9e7a2fbc986b531512a8d896008610e35c3a9842b637154923dd491"
+      },
+      {
+        "id": 5498,
+        "label": 7,
+        "raster_sha256": "c3924a57f4fa8518f8899942643a0acde7f3f4275122945e08d614b479d23566",
+        "packed_source_sha256": "0b0a5d1afa6492632d49aad2699989f1ae14ef07053e102fc428ac8aabf6d1a7"
+      },
+      {
+        "id": 3136,
+        "label": 7,
+        "raster_sha256": "c1afdd387448e31873cd6a0d83b710d7cc2ea60a02c7038f05eaced32832b681",
+        "packed_source_sha256": "8c1193e7742b6b9f374d5bbac767a98a86498f438110a69ec2172a7d3f8eb83d"
+      },
+      {
+        "id": 7711,
+        "label": 7,
+        "raster_sha256": "1b8516fa480b31f69d2da4ae3a1b3576dd3836fe8ea8829ddd6df79d3b304fb2",
+        "packed_source_sha256": "2306d09b2864bc6d6f0a32201dc15367d192082220d3118dae42d4a7a96e45d0"
+      },
+      {
+        "id": 3376,
+        "label": 7,
+        "raster_sha256": "67749c9f179cd7dafdd4d38609983b7cca6f613d065e80bb4958dd324ab4646e",
+        "packed_source_sha256": "cc50158283df90de84b476b88036a8d7a4b5e12d54ce6989c33959503f4c6e5a"
+      },
+      {
+        "id": 1919,
+        "label": 7,
+        "raster_sha256": "584ba7e6fb2d16841bb098e13085633904f22d445e5062c0c5efa03092d2b71a",
+        "packed_source_sha256": "edbcf89f4974a8f9daa1764679094927f8f47e452b71901ddb0cb6b38137bc0c"
+      },
+      {
+        "id": 7565,
+        "label": 7,
+        "raster_sha256": "10679f42a1bf215e0d4dd6c385a3137c523d0dbf500a2119f2364c044b555a00",
+        "packed_source_sha256": "ffa20855294f0da47230c374f1d79ecad25d1ae2843875ed62f181f12ee3c347"
+      },
+      {
+        "id": 7597,
+        "label": 8,
+        "raster_sha256": "42aae1d50e495e8c97b26129dfae579827fbb962a331bfe2dc5df74f34a97238",
+        "packed_source_sha256": "513731301136b3363136f73d382db1bb3e0b23138c0dd302a49aa51eb5451638"
+      },
+      {
+        "id": 4543,
+        "label": 8,
+        "raster_sha256": "759faf867972418b10a5e5dde28702765ab63aa76b6bc00c3e2d9d13b52ce4e8",
+        "packed_source_sha256": "87d87ae17fa262369f79a94929fbf373aab06717247efafacea552992e92a06c"
+      },
+      {
+        "id": 5950,
+        "label": 8,
+        "raster_sha256": "226042239799375312d31bb314cb3a14f73914ddc23ccf7b0c5026831658f40b",
+        "packed_source_sha256": "409b80a2b486870b0607b15439172ce2bdff528de00efc58ac5fbff2d846f995"
+      },
+      {
+        "id": 3492,
+        "label": 8,
+        "raster_sha256": "b761835e8fd3a2f1c412ddafd928abe53662f7a19037ee208279b23fa0f8ceff",
+        "packed_source_sha256": "1810deecc0b29b07a76cbd8355ef82565f3d929c40b2082cd1352a990c09f0db"
+      },
+      {
+        "id": 9126,
+        "label": 8,
+        "raster_sha256": "94efb441ac6c05a2d0c9b88fbdde589dd5afc4ff7b8826819bd558d898565c3d",
+        "packed_source_sha256": "43248707b0f46898c4af0c120e7d9d42e70ffbcdbf2566568c37227eefd8ed6f"
+      },
+      {
+        "id": 9271,
+        "label": 8,
+        "raster_sha256": "d978c7f98d8763b0a7ce7e8263ddecf33b115f3fd9525db792aad689c9b60b89",
+        "packed_source_sha256": "0ccc28119e2de0de73bfea60afa4a2faa2e2bf4e4b3e50b8b0de3e64a9db8810"
+      },
+      {
+        "id": 6641,
+        "label": 8,
+        "raster_sha256": "54e2af945a52fa2fa80f53afa54812d73936202fa3df71c5cb20500c873b3fae",
+        "packed_source_sha256": "f236154b8b071b6e4ce6d44a6aea9c301308cacfa7a20be675bb7650ac872e7c"
+      },
+      {
+        "id": 7926,
+        "label": 8,
+        "raster_sha256": "0b587443a8bc90dca675132130e4b502381876a3da86078cf4d2cee32fbbbcb8",
+        "packed_source_sha256": "3cb613ece1210d1c1bfd6c0296a53f889e602537d398e2da024096d9184c698c"
+      },
+      {
+        "id": 7951,
+        "label": 8,
+        "raster_sha256": "8113351e734594ca693eba92fbc21bd09e76880d38a8fea6c9fbee1b826ec117",
+        "packed_source_sha256": "6a8c73bccbd003f356bbdf27a6c7cd6135ece37ffd17d3e4e674847c00a6eba9"
+      },
+      {
+        "id": 4508,
+        "label": 8,
+        "raster_sha256": "28aa92f126f4e4a987f6b998c8640eae973c4c8f8ff06be965bc4e05339766cf",
+        "packed_source_sha256": "a7147bb80df8af028e51da0fe2720d2d86d217518a544b65abc3d8bd66ebfba7"
+      },
+      {
+        "id": 5073,
+        "label": 9,
+        "raster_sha256": "928d7305026d6bb0206f93fdc4d1f148a95ccc51a9b3f4a1ed27f92bb76030ba",
+        "packed_source_sha256": "82dfc1c5778189ddbf4d47b892d2d38b769c0a5363cf2c65be06d18043b6a6a7"
+      },
+      {
+        "id": 4610,
+        "label": 9,
+        "raster_sha256": "6bc4ff65fbcba32b1dc95e9e044f3115f41f1175b2a1c47654a36168336d647b",
+        "packed_source_sha256": "ca3363e644d12937828af47aab1a9aba51e7b8c67b23c84f8710ee2efd13d688"
+      },
+      {
+        "id": 7236,
+        "label": 9,
+        "raster_sha256": "b770a0c2b289a6e56e3ef9c39e4ee8fb97d261d25321026c393af79b5c0a66fc",
+        "packed_source_sha256": "7a0740e008ee4ddfb68ce70130283c90cde47a7a4ee85e91b01332835d538c4e"
+      },
+      {
+        "id": 6249,
+        "label": 9,
+        "raster_sha256": "c03bbed9876b279c5f4b01c9c9e976f303c4b582aa13399d36d13c0df62b3144",
+        "packed_source_sha256": "7af7f97d64db8d2a10923bf2aad3371c2f8bc904a4360a1478baa41c9c6c5a9b"
+      },
+      {
+        "id": 501,
+        "label": 9,
+        "raster_sha256": "07be2d277a9c029404cfe6ec99c618bb9de7266dc1f0fdbbaf007939ae355f96",
+        "packed_source_sha256": "d4cf2bbd6badaeeb5ff1b5f87adba8e50001ffe21ce6fe3fae8d58b169751e2f"
+      },
+      {
+        "id": 7043,
+        "label": 9,
+        "raster_sha256": "6cfcd6722ded4a857221f44ea90e0daccb661a937787a7db3610dd7b31eecbc7",
+        "packed_source_sha256": "2076961edb0c80d5ad55af42de1d706c3acbf5aede030f9f5cb4af6e60d9213a"
+      },
+      {
+        "id": 8994,
+        "label": 9,
+        "raster_sha256": "24dbcfa3f4b6ff8f259ee881f5c28daeab3ef70152caad7e02de8175738db4bf",
+        "packed_source_sha256": "7c42f536d7f2552bc884f05ff8bb8def8c8572235334d2f62f85cdfc6302d808"
+      },
+      {
+        "id": 7426,
+        "label": 9,
+        "raster_sha256": "c7ae420e07d1c23baa8098e6a4892516cbdcce09abcac11a91825a676394a128",
+        "packed_source_sha256": "850e714e55dd03d5d0c00a232cf55f143c6cc95fb9e4ee0ef76d6a0ff549cebd"
+      },
+      {
+        "id": 2493,
+        "label": 9,
+        "raster_sha256": "912450010b42063af53ce2839d0455fe11836f7b54f935d30c90b1a2ccfbe384",
+        "packed_source_sha256": "1119bf89b8bc457c23c10968c1aead3da26777e794222c8e63c6f2edb6cb5da9"
+      },
+      {
+        "id": 7095,
+        "label": 9,
+        "raster_sha256": "c23d72223a550a3dab15c453303ad4d159407783e61c95fda4d726045101dff1",
+        "packed_source_sha256": "2a1ad830255f5ce002da7027cafff01002cb40575d01dcc95f897561a79ba0c1"
+      }
+    ],
+    "E2": [
+      {
+        "id": 498,
+        "label": 0,
+        "raster_sha256": "343ce78786227f6a710de072532d99a3ffff31551621caddfb7d215fa5dbd8a9",
+        "packed_source_sha256": "c9e598e0700d819994d89566820781ad1bafddbc4692dd4cc496f1ae495abbf3"
+      },
+      {
+        "id": 10,
+        "label": 0,
+        "raster_sha256": "2ac4b79349e2fbfc4eed9c91b26d345cd35852605451051cf9e148fd4a406bfc",
+        "packed_source_sha256": "7eb1fb3c92f49af21acc11b0422a6fb4eb2b67b5ea96168f0f6e0e43dee48b46"
+      },
+      {
+        "id": 4392,
+        "label": 0,
+        "raster_sha256": "8b0371e280f62428dfae4b19c95eb70598edd1e6048b99f8b042c1a9ee7f68bc",
+        "packed_source_sha256": "37bea4ad8b70501a0a689e5cddaa4a1d5b8ca7d2516897f8cdf2d62a237450d4"
+      },
+      {
+        "id": 5899,
+        "label": 0,
+        "raster_sha256": "b5aa7121070385a583709f3a9246ceee2a508bfe1d47fa2c58666cff4f8038b0",
+        "packed_source_sha256": "f6dc89778f23de4ae32f87ecb55d1f9f58a78fc11247d1f0f4f1d0d6e54f1ca2"
+      },
+      {
+        "id": 6309,
+        "label": 0,
+        "raster_sha256": "7616aff4eb3ca086b7e49571fa4e7368aba417a0ce41182724afc6b4dc1d6b82",
+        "packed_source_sha256": "d7aca9d0c11e711f392803167fd5a9f63300dae83f0fadad2cc94e3881853d2b"
+      },
+      {
+        "id": 7139,
+        "label": 0,
+        "raster_sha256": "9d49980acbb56c8a7f3dc7dadd05162ec9098616169a2d70739db600f40c8898",
+        "packed_source_sha256": "9ed24496d8c4a13afc86f78dae4837292d5dd24289c4e13ef01c7d86f00ee037"
+      },
+      {
+        "id": 9601,
+        "label": 0,
+        "raster_sha256": "c198da439c7515be11c500423c9a9c8fca1122180d52705bc3014d082ed4a499",
+        "packed_source_sha256": "611be1adc0d5fdcb3a386a405e2d9f2b0c5a8fa720da0da45f7db08e177a8ba0"
+      },
+      {
+        "id": 8351,
+        "label": 0,
+        "raster_sha256": "451331b001a4072e90e2ef0805b1d6bbbdb89cf11321613791931cf7e834c255",
+        "packed_source_sha256": "f6a239e3c95b3db1746b0f2ada5b33b6c7b237f75198bd30f3f9d6b3596964a4"
+      },
+      {
+        "id": 7446,
+        "label": 0,
+        "raster_sha256": "e259463e3ca145b3759fd23cdd1a29bc2fd424f3b5e7a697d360600d23d6accd",
+        "packed_source_sha256": "dc79e8389cb3b8bcd6f10f9afffc1bd453d4e1a06fe6ee69d1924d9e9842b35f"
+      },
+      {
+        "id": 5321,
+        "label": 0,
+        "raster_sha256": "505dc199805d896696d4334786e78ebad8a4c3bd9f15113d08d01e49f649b641",
+        "packed_source_sha256": "d641d3ea454f548652ec8188752c19d1054023c754e689c9b68d5e9fbb4d5bef"
+      },
+      {
+        "id": 9969,
+        "label": 1,
+        "raster_sha256": "d1786b242a154f3f1986fad41a60c3356f8a0ac9c97b8c40858f466fc390af01",
+        "packed_source_sha256": "e07c5e8e3adb6d01a5c4ed2c0de41ce6024b46aa518c1794cab925e9946b0011"
+      },
+      {
+        "id": 9689,
+        "label": 1,
+        "raster_sha256": "965941734164c582e5c5a3a2f546891425db92811f911503a9a7a2a1bbee7815",
+        "packed_source_sha256": "9c83d404a9cb1a2d6ea37e796f8124f51d565b3d302994f041101879466a104f"
+      },
+      {
+        "id": 749,
+        "label": 1,
+        "raster_sha256": "2c5da361b3bbd97bf603332e14620188306b5833e14d27659748f9c7a5f6d98e",
+        "packed_source_sha256": "26554e27eae46f3a4b7aaf0b7f1cae6aeac59a3a984f75dbcb72d5501f6f5d21"
+      },
+      {
+        "id": 6819,
+        "label": 1,
+        "raster_sha256": "d9a2bbc68fc3598c039f33131a4cfc27eaedd3484f2bea18f3d320e77716feda",
+        "packed_source_sha256": "da8c6177af78a4403133eecd0129ebe0f7d27b8fa7cf38fccd461d206c00601a"
+      },
+      {
+        "id": 4653,
+        "label": 1,
+        "raster_sha256": "80150c0a1d919c96f3e57db069e82a86eb1a90f3f658580eb27e97f77c65d601",
+        "packed_source_sha256": "0f2ae6e7978c8f393c013cd3a3409698540210eee717e22ef154688fdb266ff3"
+      },
+      {
+        "id": 3638,
+        "label": 1,
+        "raster_sha256": "c41a15f840f22f7d409e2f92595feabc06c8b69b537dece2dd5528c51a8a0b2d",
+        "packed_source_sha256": "3884794149057c74cd73e32653beca675a27ed504e02ccf72e39ad82564500dd"
+      },
+      {
+        "id": 2746,
+        "label": 1,
+        "raster_sha256": "07e9afd7f8d4b60087aec9e22714fc8184970a59ca132d0e052bf80f9099052f",
+        "packed_source_sha256": "ff271b5ad769f294af25a8e97344f47bac57c04017dae0e2eaaacbf1cb6d7af5"
+      },
+      {
+        "id": 9335,
+        "label": 1,
+        "raster_sha256": "a3bf7f5c204b4b4b53f26344c1118dd4f1fd6d3522ac58585efe69528cd31f95",
+        "packed_source_sha256": "9e1c5f2f298be5f2f5fdb979587ac50ba38c861c3da1dd728e26184a22226227"
+      },
+      {
+        "id": 6901,
+        "label": 1,
+        "raster_sha256": "0920a1a8ad40e08564dec60e61c682c98cfd6ae6b43ecd7331926675bea17a93",
+        "packed_source_sha256": "73e4acd37b58f8a61a9715f12d1f512f5e726dae45c016a164a38f224973fe64"
+      },
+      {
+        "id": 3894,
+        "label": 1,
+        "raster_sha256": "eef8f169e6c359db786cf964ea66a1df18aecbf4534915c8684b86da2f137447",
+        "packed_source_sha256": "b623157ecf0d0f8f66e88d06fad049e6aa78bf16d360ab29fe51f40cf2632ba0"
+      },
+      {
+        "id": 9154,
+        "label": 2,
+        "raster_sha256": "ef1c49727fc4bdddf6b97f86a533743554037d2ec5052a69ff9eec5a89c00fe5",
+        "packed_source_sha256": "890d71c1cff63da854ca25367d4192c02d0d38e44713b45d8218eff3d63ba518"
+      },
+      {
+        "id": 9703,
+        "label": 2,
+        "raster_sha256": "b09f957887670f3b84646fc9fac735943d8bc2e89ebd0df7ef81f8d2979ea2f0",
+        "packed_source_sha256": "0b50fb884d968aec2abb2c4c871fbf391c852908781774b4e5ebe658cf78495d"
+      },
+      {
+        "id": 2918,
+        "label": 2,
+        "raster_sha256": "43afe60bc26944128a03f35aac5e16639827dbd7ec6af187bffe470a89a56295",
+        "packed_source_sha256": "4bbdda1aece05059f87a782a3d48e3d0308af028305d958e8e8b29ae02d845ad"
+      },
+      {
+        "id": 4445,
+        "label": 2,
+        "raster_sha256": "78bfaaed306b9edf4a55b41ebff1ea1bfcbd6e8ddebfe28fb84d128baffc8170",
+        "packed_source_sha256": "e7649713d1970289920a001a63586e36eed70818fe805f76939b12ffece9b377"
+      },
+      {
+        "id": 7785,
+        "label": 2,
+        "raster_sha256": "d216e999dda3fe79c117a0f9ab8efc6871a8afc12af546d54fee2bf198509adb",
+        "packed_source_sha256": "39f302d0eb68fff1e9d2bfb74eee28ef736c9a8bd6ad4c2e82927067bfc15250"
+      },
+      {
+        "id": 4176,
+        "label": 2,
+        "raster_sha256": "4163344c926642d8f324440005766cc810b881044dd32a3f4b94e66c0340c2f0",
+        "packed_source_sha256": "b3bc080d891ea853ea47aa97de6c90b449a924a79cc6204c7f49acc3d2d84200"
+      },
+      {
+        "id": 4427,
+        "label": 2,
+        "raster_sha256": "df281a1a5873265933e85be927d42ce7c55fceb04bd790bb461d5c3a022bf783",
+        "packed_source_sha256": "676cabbbac61768e4a8f17bb4ca387f02e55efe0874bb7637f975cf03fcf70d2"
+      },
+      {
+        "id": 7627,
+        "label": 2,
+        "raster_sha256": "be1d287d7f67ba9fe45dd09e5015f4bfee7afd1675af89e5e473dd39fce01552",
+        "packed_source_sha256": "8185bb6582a2e8c4d915c7505a97930dba22097d8a2af1e87afe75cff8d3b6cf"
+      },
+      {
+        "id": 633,
+        "label": 2,
+        "raster_sha256": "91be1807ccc549dc90a1d2d0376790c13f3005e9c3da980e58edd967bf2d5b39",
+        "packed_source_sha256": "1345b7330dc4d9a1ba0e3760428a98195b5b26377fc880409b2af5888c54f341"
+      },
+      {
+        "id": 6828,
+        "label": 2,
+        "raster_sha256": "6cd3c2c850f5ed6ac1de561bd5be603dbb68e361795cda062808f451f2ff14c5",
+        "packed_source_sha256": "0682ebabd39de4d6ec45cca9471d8a31b8784e8466d49a065732633cefe345df"
+      },
+      {
+        "id": 4928,
+        "label": 3,
+        "raster_sha256": "0369e836ad8ad1807fe07d9267f116c280255b5739f835eeb7eadf67200cc1f1",
+        "packed_source_sha256": "4fc34be335a3a7230caf70fca8d75b0264ac486f117fcacf3febc52298a0237a"
+      },
+      {
+        "id": 6331,
+        "label": 3,
+        "raster_sha256": "fa6a063e7cd089e99d286eaaa5bc5b500608aa0ce0ebff8b8eba8e27e62d8f71",
+        "packed_source_sha256": "36cd70f25aed75aac12931c80048078a8cc90a5901818351b8c0219bbf639bb8"
+      },
+      {
+        "id": 8533,
+        "label": 3,
+        "raster_sha256": "ec42b14303cadcf77bace098d1606cc058c7531a3bfea71ef9fd11b80232d2b4",
+        "packed_source_sha256": "9a00ca3da83bc14aa519ca9e1171441512f93f00c14d213111fb64154fc5cf47"
+      },
+      {
+        "id": 2086,
+        "label": 3,
+        "raster_sha256": "e6d9446efbd85aa573f7bc4612e2c1e2ba516d11365110309fa557714e70c1ac",
+        "packed_source_sha256": "a48871277b719007a15891f914e1de4dd33a661a40d76882cf764d4da0647405"
+      },
+      {
+        "id": 3120,
+        "label": 3,
+        "raster_sha256": "cef9d14c6d8685a427f68a94e6ce0129c89d5fd63e4beef9bf440ad48795b22c",
+        "packed_source_sha256": "5e13edd273c9b53509cb8c4da4fd31e6eff3f038dbf9b940ca14e317040584c0"
+      },
+      {
+        "id": 9943,
+        "label": 3,
+        "raster_sha256": "cb39af6a8b43b53388ce2fa19c3aaa58cd453ebf576f6d1918ee89051390f205",
+        "packed_source_sha256": "5a2c614c6542db6a1e80fbe0987fae68413d8d9ede68338ba7326d12d365070d"
+      },
+      {
+        "id": 4528,
+        "label": 3,
+        "raster_sha256": "5be39700ba918dd28bc8239439d3b80983bc8c87ea96647b2e1939547670f497",
+        "packed_source_sha256": "e29e6fc64883c6e0c21707e37fead7f392da9dc78b384b7df4f5813554d57948"
+      },
+      {
+        "id": 9106,
+        "label": 3,
+        "raster_sha256": "cf08bb34a81b0dcbace25083c4bacbeb4d29df149310b76d43c879bddce44ce7",
+        "packed_source_sha256": "38d070785f699a492a3389ac9b4e052203858206f2a1c0ca6c6d2330b6151b54"
+      },
+      {
+        "id": 3390,
+        "label": 3,
+        "raster_sha256": "72124c8ee8272f57f7429258e71a0f89de8e772b298b586ed2763a60e7c405f0",
+        "packed_source_sha256": "6d1a4c411ce4c591fa7d0a8b2b80dbd515f0c8509396b49ad61d25ab925f4209"
+      },
+      {
+        "id": 2575,
+        "label": 3,
+        "raster_sha256": "21e7b91043ca12e9d25e7d507bdfe7153efa4fa2216efd4c0dc3187e3ed1315e",
+        "packed_source_sha256": "faf782b6e00850bfed92021f03bae96b463cb47361a8e51c042280a0d40a582c"
+      },
+      {
+        "id": 198,
+        "label": 4,
+        "raster_sha256": "60e5daa7e85bd3604e8a4978248607c4f6b51c30679462c991799e4c65ca29a2",
+        "packed_source_sha256": "61e2a29559c3b098d355b1fe572514d7cd87614a9abbef86574150edb4be3b57"
+      },
+      {
+        "id": 959,
+        "label": 4,
+        "raster_sha256": "923876370db8f0c88d13479846993a5ea5ef2c0751fe686338fb9824af51f883",
+        "packed_source_sha256": "93b61805b2b3017c439539016d8b6957bde7f4a3731a9942842831fd84bc7c86"
+      },
+      {
+        "id": 6861,
+        "label": 4,
+        "raster_sha256": "00881c4dfe465fabf38f7d3dd6b65cca5d2d98b7bcb63121eb60baa17b46bba0",
+        "packed_source_sha256": "1e5db515e23d57f23b08eec479d21b9f7069d5d010f97805e2375b478e1f6e13"
+      },
+      {
+        "id": 752,
+        "label": 4,
+        "raster_sha256": "9dfb0e81c44c575c641eb4bf6b8c0d23792a2472e2794f13488e54f2f81145a8",
+        "packed_source_sha256": "237f9b5a6017a1440ae05c40134079c985cdc941028a86178693e54836ab2ce9"
+      },
+      {
+        "id": 5294,
+        "label": 4,
+        "raster_sha256": "5f5dbaf1aaa49ccc8455f10585dba24c55937d322cab3d2a4a0fce95a2990135",
+        "packed_source_sha256": "c42a8bebe8a5b917de77baea28f60256a22dfc77a8944bb09e6779256e7f2108"
+      },
+      {
+        "id": 7301,
+        "label": 4,
+        "raster_sha256": "8f3b2b0f590c88466b3c56eb1d314261f46e4574f109cb2a79bd668d9cdf127a",
+        "packed_source_sha256": "4cfa038b7f04f5e277615e83bff351dea608e2eb95507ffe8ec20c1471d7395a"
+      },
+      {
+        "id": 376,
+        "label": 4,
+        "raster_sha256": "fd7486550457cb31c3d08fe6a0badc67935300df78d41bc04cbbbd82192ab217",
+        "packed_source_sha256": "1a0e2616a41967cee3f57d087eea8c0acde9e69207fe2e95dc4f7de08fa3956b"
+      },
+      {
+        "id": 971,
+        "label": 4,
+        "raster_sha256": "bfa1d59e3fdf570d5472bcf42a04afa510a7e538c841b54b39769dd9b2efb019",
+        "packed_source_sha256": "cc54cd839e658e10ba0d9ed6bfb06dc4b7a07b7acfa9e8969130d214331a0931"
+      },
+      {
+        "id": 7283,
+        "label": 4,
+        "raster_sha256": "3f0eb18552643964d475ffad6fa6d888c15e1eec7fda8e2dea072874dbf67382",
+        "packed_source_sha256": "b30ee770a60c46b18341683df859f0c12ee168a6c8039ea616f0b14c950adeec"
+      },
+      {
+        "id": 3915,
+        "label": 4,
+        "raster_sha256": "42be4aea256996aa7403266f9e4b4992868eb44d2a773b955a7a20a79f77f68b",
+        "packed_source_sha256": "a2f0d4aa51e4cd4cbb9ab40e4a1f2d13ea216c8f25f0ac467952292838e473c2"
+      },
+      {
+        "id": 6314,
+        "label": 5,
+        "raster_sha256": "9cb9008ee903dbd4258e2bd3fd3ce4e4d3969a79efab78c290d31b6b9f083407",
+        "packed_source_sha256": "5b207ea18de0f26473a9813b383d14b86f14a236a8ef2fc598824e1674e4d936"
+      },
+      {
+        "id": 9114,
+        "label": 5,
+        "raster_sha256": "dfe84f8626e049540927a183757718641e9b995cd6951c9a6541a92b0b496471",
+        "packed_source_sha256": "b87fb33cb381548a5fcd60dc817acd1e5f1c190f033a7f17691e502a7a48e8c3"
+      },
+      {
+        "id": 9035,
+        "label": 5,
+        "raster_sha256": "25dd99106ff6b54410e0c2b7d86e16b621539329151dc05089e48e980399fe4a",
+        "packed_source_sha256": "963b603c872691b025a927ea30bf74099bb32242b0e9f3266db9e6d1614c0996"
+      },
+      {
+        "id": 6186,
+        "label": 5,
+        "raster_sha256": "293e018557a23893c095ca49f579212719321c9636af1b09938f737f1caa61ba",
+        "packed_source_sha256": "195ed2aed2f8ad57a729399dd03f8733d60c101e8422af7b42306c246805087e"
+      },
+      {
+        "id": 1102,
+        "label": 5,
+        "raster_sha256": "387caa0f36abb9b0fcbcc12c356499fa725ece8ed13925503143b0c38eb32384",
+        "packed_source_sha256": "109dc955088dd79297383488534b643b5990c65d7905c10f2c3266f97ca2cf3f"
+      },
+      {
+        "id": 5021,
+        "label": 5,
+        "raster_sha256": "7553f95227a67e2755975d850c3708ef187f2e4eee63e413cef6a6026b6bcd69",
+        "packed_source_sha256": "26c55a85143231a2d5feccf0d51c440b7ccd2997ad05960e9c58b3c1447a3a06"
+      },
+      {
+        "id": 9600,
+        "label": 5,
+        "raster_sha256": "6b8335dc747d5ab45adeede772d760604be3b84ffd85b64373f84c16de27ec6e",
+        "packed_source_sha256": "dedbaae29bd715b7be6c08ba6479acf2e137931a629bce2903553ef85f7023e0"
+      },
+      {
+        "id": 2697,
+        "label": 5,
+        "raster_sha256": "999d85d62143eec84185363afbf7088db6ffb4b8108a12f5602ffecd66ac9d8f",
+        "packed_source_sha256": "907802636ad30f78a25a76371e381fb9c00803319f2082c49ceef8296cbc83ae"
+      },
+      {
+        "id": 218,
+        "label": 5,
+        "raster_sha256": "3d55288823434a25af85e73b83fef4b29e6c42ee664db40e888591d5d037e054",
+        "packed_source_sha256": "217de89b33c279cd2dedd28c6acc7e0f74424c81c71f214f153294d638f0386f"
+      },
+      {
+        "id": 9422,
+        "label": 5,
+        "raster_sha256": "21ee14000becde3f7eeaabdf169c8ab11d8422901b04c010d7e9f65e79c2d473",
+        "packed_source_sha256": "1557a3faf49370368993be4a2422dadacc3b042301fc78ea603b60472fceb7ff"
+      },
+      {
+        "id": 5834,
+        "label": 6,
+        "raster_sha256": "26e4851a252a2b1f25bb98d8974817cfd631123b3133fcb70afece903df2bb5c",
+        "packed_source_sha256": "c6c045f144d0ae1976d417a22c00d89b16068a2f8477588320135a499095e43c"
+      },
+      {
+        "id": 2795,
+        "label": 6,
+        "raster_sha256": "11b1ab24341e218299395a202fc9231f9592138165765752825752bc6391382b",
+        "packed_source_sha256": "1b27ce4ba3bfb621f827efa0ff8624732ad8862124ec9c3628492eee4cd35dd6"
+      },
+      {
+        "id": 4051,
+        "label": 6,
+        "raster_sha256": "74f4108a5b2609e3a9fbbc45c86ba7ec9f33de9392efe1fa56d3a2457a4a1e11",
+        "packed_source_sha256": "f3cc3c4078262489f34c7d9b3993bf66db7e85a14221c63699d624090d70e7ea"
+      },
+      {
+        "id": 5898,
+        "label": 6,
+        "raster_sha256": "33469200138f3f712cf395dbae93306016c0fe7516ae32c21fd2f034c708f818",
+        "packed_source_sha256": "073242d5228f763c488b505e795dafac5a1c0d8b3f2a9555a5603ced9757ace5"
+      },
+      {
+        "id": 1296,
+        "label": 6,
+        "raster_sha256": "db2e3e103e0a6b2c400a006d4cb8683fa251f96753c6b4f3e519dd6ecfa84b1e",
+        "packed_source_sha256": "543784fdf3614c2350945c578e757715bb6b83968234de8e5183b4a3cc57c340"
+      },
+      {
+        "id": 8769,
+        "label": 6,
+        "raster_sha256": "2b2ed6b0e7fd33a6716c0d490931602fdc73e7b1d97722567c2181fe31c8ff05",
+        "packed_source_sha256": "07755d90585fdc47e1bee4706bdeda7120f3301aa7170814bfbfed8daf8e07ba"
+      },
+      {
+        "id": 1491,
+        "label": 6,
+        "raster_sha256": "2de4b6b35e8130314482972d727b04bcbd79c6debc65f0a23ca63ce194ed92f3",
+        "packed_source_sha256": "c2f552874adbf411784f4f60ca1aa23f8ebd16b54d3c98d453dee687e97604b9"
+      },
+      {
+        "id": 2762,
+        "label": 6,
+        "raster_sha256": "54d271ed483c4f56081c2002fed1de106abc4dd3eb6da16680e6a59710af386e",
+        "packed_source_sha256": "baab2e3e2da1acfc2246bbcad0bc1ad6598128cd6edd72b5503a9c690504d842"
+      },
+      {
+        "id": 3307,
+        "label": 6,
+        "raster_sha256": "c5845a9b6df55935b3e7c1c3239a34c7e6eb1de34be07aa0d654e6f2015e4ddf",
+        "packed_source_sha256": "dceac687532fcedbbebb5546c39c87557947f77e1c397ee34ef9422da74e6fb4"
+      },
+      {
+        "id": 6615,
+        "label": 6,
+        "raster_sha256": "84aa8030f4d252bcd5bf24478ad3bb2f333522d8c09dd014a2e15e8c8ee6527e",
+        "packed_source_sha256": "0dcff0a826709d010231b56d413b534e0257c35cf86ceafd7876e440a4c6884d"
+      },
+      {
+        "id": 1805,
+        "label": 7,
+        "raster_sha256": "9e2f036875c53cb9e3e1de92afa9ee8ed4211e31b7912532cdeb6f079da709fd",
+        "packed_source_sha256": "854bb5931bb81b8f1afe8729bc35c3b7492fff9f3e3cf56c715de847ec0d6c26"
+      },
+      {
+        "id": 2666,
+        "label": 7,
+        "raster_sha256": "4fc6a2102f3ffbba2c419e293a9984d7a5cd26e019d020d017f2e606a5286cfe",
+        "packed_source_sha256": "648a4d8b3cb62c4fcf8ebbeaa2587983466a56a4cde01b646b7e67d737d56bd6"
+      },
+      {
+        "id": 1741,
+        "label": 7,
+        "raster_sha256": "1664fac95591f1b6effef75f8352ccafe9a939eb797ddcefef16918b524b9c18",
+        "packed_source_sha256": "d37b80281911562f922b5e70f0e8d8b900365aab31a041a54a9006961fcd6f6b"
+      },
+      {
+        "id": 7865,
+        "label": 7,
+        "raster_sha256": "e38bcc5ad0cec8bae15a82ed685d1e6bb4f55b528dbf00ab30c445ace13f277a",
+        "packed_source_sha256": "d5cd58005808fd932dbacc81dfb8a94a163a87d1c673ee89aa4966fe1f92369a"
+      },
+      {
+        "id": 9628,
+        "label": 7,
+        "raster_sha256": "9de360fc1d43bc44c3948769283b231a0f62ce5314e2340549b4939ddc1afc66",
+        "packed_source_sha256": "8be89ae75ec3910e9de35d3654ee784b0f6c66aa37b485205702b01564aecd02"
+      },
+      {
+        "id": 9000,
+        "label": 7,
+        "raster_sha256": "1c0b265a5d10cd72673fb853d9a520f1ac4b098e17b6be29c2979facb30b192a",
+        "packed_source_sha256": "c83d4b96c8a9d0e1cc6c5ee84d11b1a5c6b7c25baab23447ad0d27c0a532c19b"
+      },
+      {
+        "id": 2700,
+        "label": 7,
+        "raster_sha256": "be5ff4f2460064e0d83ebafb3fb912a3dd30ab6065c2e5a430e0a71a82ac7de6",
+        "packed_source_sha256": "2b11963ae720514702d8ba3337649571cf13a47fc125d83d0f0befa65970906a"
+      },
+      {
+        "id": 5205,
+        "label": 7,
+        "raster_sha256": "1e59beeb1338bd4a88add78ab6e5132e9ab14a1da6c5cb51f7d84a66d9c5812b",
+        "packed_source_sha256": "db292301839df4d7d82ddb7eb425075238a495f08b67d78126f4e1e4647a7193"
+      },
+      {
+        "id": 4868,
+        "label": 7,
+        "raster_sha256": "102a5f82971c63ba9f46642da836eebbffaf71436234a9e529109af47984fa44",
+        "packed_source_sha256": "a5a3acc7208221dcead83f045818481b426358a979be92453c62c687c144df52"
+      },
+      {
+        "id": 9899,
+        "label": 7,
+        "raster_sha256": "2fa79e6ae35957c3a6fb8fbd0644e66f72a514c7afccefcf0ec6dd908158730d",
+        "packed_source_sha256": "746eeab4404e3335a63fed42234654d8d0c7e076a8704c2e90ec2cc7c6b5d099"
+      },
+      {
+        "id": 1026,
+        "label": 8,
+        "raster_sha256": "dfd9e1409bd829439a802c16d6be8935925669d61334f55847060f29c3d50033",
+        "packed_source_sha256": "b7b862f51a6c9d453eeb7bb6b15df8a24ce207f4a8fae535230b45695db4db95"
+      },
+      {
+        "id": 5380,
+        "label": 8,
+        "raster_sha256": "65edc8981bb8f913e610cc319b0cce13484b4ebe3f295ddb73266420860d11cc",
+        "packed_source_sha256": "4ed83ca0d21d9f90923d1e91ca062d74d6a99abb0e5428850681d0f1739c6a80"
+      },
+      {
+        "id": 5204,
+        "label": 8,
+        "raster_sha256": "f4c46ea4163082b0a484b2276608ba6b55ca7ba5e18d27452af7b13970150d64",
+        "packed_source_sha256": "6feae89a4312eaea52bc5028101c147385ad33619f7931e34cfe187d38534b7c"
+      },
+      {
+        "id": 9892,
+        "label": 8,
+        "raster_sha256": "7fcebbaf5a88dbb2d7b05cacc57dd84e30f0eb739cad719ad9efac77c2a8d83e",
+        "packed_source_sha256": "5721d1f6c79b7e3c224aa2bae2bfd3d87ebd48d1c84e6f3f450ae5ac9c3f1082"
+      },
+      {
+        "id": 3627,
+        "label": 8,
+        "raster_sha256": "2d03547c100e8d2bf288040347b03f349181f58ccc264a5dec89cdef9bf684a7",
+        "packed_source_sha256": "9ae69f1f1bc7efc77f7fc648ae76c0fa75736afb5e64a497ab681ebe55d621fe"
+      },
+      {
+        "id": 2389,
+        "label": 8,
+        "raster_sha256": "835d3062bc012feca63b4deb4bc1955a2d6129cc32d5cbf9569dde166071768c",
+        "packed_source_sha256": "a06a5985b9379a17139c54ed1b4dc9d2d24ac9589f173ef2c170064e446db82a"
+      },
+      {
+        "id": 6327,
+        "label": 8,
+        "raster_sha256": "dc7eaad2fe74e2bc8446093e0f24faf98e3708376162775b2c7707e15489b548",
+        "packed_source_sha256": "4f8e7cd9f562d85ac1230628e74006b71c501ea7a441d21dd2e66b4e2a2f302d"
+      },
+      {
+        "id": 8522,
+        "label": 8,
+        "raster_sha256": "6664fd3e3d1077269874850968b1f5f75ff3a292266e2b8444039faba8a450ad",
+        "packed_source_sha256": "12b15fb129cb438326d1c2f1362bf5084dab19334c984125bcf5491d6c2f72b9"
+      },
+      {
+        "id": 465,
+        "label": 8,
+        "raster_sha256": "e4d89ab91dac8917460c506021934b6bd3fcb61425f187b4a09963589418cd01",
+        "packed_source_sha256": "949cf790e23275c0a9c5e9241e883a9a3533b3b39d7e0ae807ea480e73bc7daf"
+      },
+      {
+        "id": 1859,
+        "label": 8,
+        "raster_sha256": "0da874a7505f8523aef593adae71df3eba40d714911ca832014ba7267259071d",
+        "packed_source_sha256": "7a1df17ebd86c7f6753523db09abb356c4d41ff435e4dbf4d2941aa7afa6aa89"
+      },
+      {
+        "id": 3597,
+        "label": 9,
+        "raster_sha256": "b207445f2b86b5ae75ec85569f889118c2a011e4e0124d8de18ab58b88ddaf48",
+        "packed_source_sha256": "a468424915a3feb374785fa96ae58cfb5868bbe3001e751fe78f482065747c83"
+      },
+      {
+        "id": 2244,
+        "label": 9,
+        "raster_sha256": "f6825013690c79be49580e2703d0bac6a9a9af9e5ea403c0536ba1572c4acf0b",
+        "packed_source_sha256": "bbbd550f8292ebca6f59af4d7f2944a003c579333878fb147e2c678bd783fdc1"
+      },
+      {
+        "id": 8426,
+        "label": 9,
+        "raster_sha256": "956e13d1ae471244ceb140b7e3058d87aad9acd41011a87e37484f69eec893c5",
+        "packed_source_sha256": "c2bf6f587673f56e52de26fe20eccb575b4c7beb9d77dbb20dee0668170362c4"
+      },
+      {
+        "id": 1343,
+        "label": 9,
+        "raster_sha256": "d81c2b6879d23a3168c9031e2d2651c0de966ecddc45782079c832f735c68540",
+        "packed_source_sha256": "ba5e060c814619c0bfed878c97c2f3f3277efa1cf2eb79ef3a010e9af78ef950"
+      },
+      {
+        "id": 7008,
+        "label": 9,
+        "raster_sha256": "85df6bd70468a297b32e297bf93f0b11b6be8ca58b98b4af7bc91dd3e5c80eba",
+        "packed_source_sha256": "5a1ba3c640aaaf7f99592adf333a750355b1eb615270b1dd5e89c01983716442"
+      },
+      {
+        "id": 7382,
+        "label": 9,
+        "raster_sha256": "19d1fbb29901c44a8233f2a1d393af688f84945a0b7cb6477febdf630192be42",
+        "packed_source_sha256": "069851faffd88ebfd5a87c1d620da67d6da84554303a542c725cc1c91311f6cf"
+      },
+      {
+        "id": 1596,
+        "label": 9,
+        "raster_sha256": "3a095448c2f076f7f944c8309c4e1f6b26d073a3c5fe22d4882e2754a73420b5",
+        "packed_source_sha256": "7bba4512b4cbe723fe3f531c256418a9787afafae524e86f6febfe61823df9f6"
+      },
+      {
+        "id": 2633,
+        "label": 9,
+        "raster_sha256": "4aff2e9e6406d52c02ba596118866880177e93531be1caebaaf5da589d09b3a8",
+        "packed_source_sha256": "9e9e73ada63833b50a9f676c3a899951a205d35c8707068b2fc988e665db52ee"
+      },
+      {
+        "id": 9467,
+        "label": 9,
+        "raster_sha256": "cbfdd3dbde4c52a1e50794dce5f42de66aaf58f33312acc3b67739bee2060e58",
+        "packed_source_sha256": "691b6741ef71edd885f02cdd6d4ba6d41e22c5555af68d211732770c9a18a94b"
+      },
+      {
+        "id": 241,
+        "label": 9,
+        "raster_sha256": "ad9216bd2433816f68bb967cbb63bbbd7236ae1496344f02dd3000101d903709",
+        "packed_source_sha256": "2607d05ecbd1033227dc6c3cba97db0fe05245f17416a46e9774b9210dd32dd0"
+      }
+    ],
+    "E4": [
+      {
+        "id": 6016,
+        "label": 0,
+        "raster_sha256": "7c71ad2ab941d2896c007ea653c7ce8c20c0c67ffc774d5e4787cd3a19a68ca7",
+        "packed_source_sha256": "42696c43bddcd503204219a1e195d5f72acd4c8edd320b6ae769e4a32cbe4540"
+      },
+      {
+        "id": 5718,
+        "label": 0,
+        "raster_sha256": "040c6fab80e6a771bd83d4d74d52f5bab02fc6653a1c086b627610a4ffa94058",
+        "packed_source_sha256": "8459d3be505a44560793706cefa0f66934bbf4c2a7bc5a0270664362d1d9d375"
+      },
+      {
+        "id": 3774,
+        "label": 0,
+        "raster_sha256": "7a625e0f30c87a8d5f292e9da994bc43d58d6ba4dc5e748cbc097bf9df848cc5",
+        "packed_source_sha256": "7e5ba195833edf2237e1ce7b45e473e5f95e99e9e803972472ffef9c97073ea0"
+      },
+      {
+        "id": 5141,
+        "label": 0,
+        "raster_sha256": "bb2795483ca588e7c8f774f656b8214418782a259fa982eec361e0cb0d336aa2",
+        "packed_source_sha256": "39988bdad2df74f7f1a026890ec72981561dec8c0fe72b81deb691d25dcd7b2d"
+      },
+      {
+        "id": 9158,
+        "label": 0,
+        "raster_sha256": "f5b0333decfd6e4930aa9a56de7af6ba1793996eb2f9369f6fc452e331d90411",
+        "packed_source_sha256": "4a90328b2532480846a39b24942bf4a5b7a5b1dcf2aecc5aab8e0ae0ea7550f2"
+      },
+      {
+        "id": 5147,
+        "label": 0,
+        "raster_sha256": "4a86e716ae4523bbc63a59bb9ac43e34e8115420cdcec397abdaf35a2d950c93",
+        "packed_source_sha256": "a3c926882fc8e9327cc04b04f363f1a5790a40f274962b772936b77c9a753d55"
+      },
+      {
+        "id": 9325,
+        "label": 0,
+        "raster_sha256": "bca6522263817e60c6c4675425f0b02e0abe77023c1d7de39ea0cd674619efb3",
+        "packed_source_sha256": "745acec7c19c4bfe275ca72a22f182c3170b8857d458a2c51e8a5ff1ed275ecc"
+      },
+      {
+        "id": 3911,
+        "label": 0,
+        "raster_sha256": "d4b1e7274bcef5d83c1cbacdd3015918e2a186d5ee4e7c85b42afd9546317f21",
+        "packed_source_sha256": "9027bbc9c3875ab14db402554bb2149c53f403227075e4e41478d9fcbd216b3e"
+      },
+      {
+        "id": 1487,
+        "label": 0,
+        "raster_sha256": "ad9008653c236c4ffda45a336dd624263b078533ed42fffbfb0d780d074108e3",
+        "packed_source_sha256": "79f8c411e702930a4c704094f7076d91ce6cd4ca9559a15095e2b93d03300f4a"
+      },
+      {
+        "id": 6947,
+        "label": 0,
+        "raster_sha256": "41024adec9d474bfd989d5ce639986f7e5d5ae3855b2610030ab8d55763dc2e3",
+        "packed_source_sha256": "efce86284618b3e2e6f391985446f0fc401ab1bc7f41415d6885687d0cd183c4"
+      },
+      {
+        "id": 3777,
+        "label": 1,
+        "raster_sha256": "e862aae6d3d9083d11f86248159692271463ece74d61f0bdc5b94ca07b89d5ff",
+        "packed_source_sha256": "fc58d661780061f6965eb4dc63f577b6365f2198c86cb691ae07bb90096785ff"
+      },
+      {
+        "id": 3354,
+        "label": 1,
+        "raster_sha256": "d08fad8db583a2781383703601e42cba040ff9ffe0e08127c30a757cbb390ef9",
+        "packed_source_sha256": "42396fcb3fb2b9bf2731869e732c8c6706a6b3427ed82118664d27cc43c7801e"
+      },
+      {
+        "id": 1885,
+        "label": 1,
+        "raster_sha256": "96f4ee461087daaca1c099227037d2c9cd78a1fe95a22752577445d5a97dcb96",
+        "packed_source_sha256": "e8006a34397e7fcfc95973627e37939be8ddb16af45437fc9454612ceffb1eb3"
+      },
+      {
+        "id": 6456,
+        "label": 1,
+        "raster_sha256": "c0fe8e35b663c6943538ecb4280a665e5da742d7e35a4aa0fabaf3a0c429668d",
+        "packed_source_sha256": "32fcf573b05872c780348a2ee35cff05981b8cc3b3a67ea7569d68a59f751f1c"
+      },
+      {
+        "id": 7812,
+        "label": 1,
+        "raster_sha256": "88dbc29632016c065cd430a6f8c21146a250099041adcd0b716fbaacf8452f68",
+        "packed_source_sha256": "070c5e726c10e63efa9077899e0b09a4f221d1cf7c018228f2319df5057d3053"
+      },
+      {
+        "id": 1515,
+        "label": 1,
+        "raster_sha256": "8352b1cc67f0a2e9e2f6dc7a9fe975beff7670470f549fc4d370b264366f4482",
+        "packed_source_sha256": "bbe4d5e4293ee462ab5fd050c23639cc434862b7452fd4189e00be7e394de619"
+      },
+      {
+        "id": 2519,
+        "label": 1,
+        "raster_sha256": "b11675aed5ccdae1372dbd105146395f1e4728091085f248f6e2c29c862d00d3",
+        "packed_source_sha256": "11ecf548d4c6390c29d477b67121d00c5576d0707a4124de8ec053b613d52693"
+      },
+      {
+        "id": 1097,
+        "label": 1,
+        "raster_sha256": "a4c8cf57f08acf601c9e4a89ee6fcc9c1bb0af3e2daf2104a0c8a6a386287de4",
+        "packed_source_sha256": "57de32b5496beaaca83d784e61ccc3d072516c4a049731ce6f5b20302dd69269"
+      },
+      {
+        "id": 1582,
+        "label": 1,
+        "raster_sha256": "00c50c5f5c47e15bc972d7f2aa8e81106756fa640dfc6f0d42d7028877197a88",
+        "packed_source_sha256": "7eb71139a374518746a6cacb26a0cbaab5a7e1aa3ae302eff3cd4ba6ada59dc6"
+      },
+      {
+        "id": 2789,
+        "label": 1,
+        "raster_sha256": "4e32bc1a61ed44dbff917827aa051c628ca5d0aba519e3bc532bfe2c190c5296",
+        "packed_source_sha256": "549bff9da80dc6ae6f1fe7ea47d1622972614f7ce197ecc533bf3b9b1b8b7c48"
+      },
+      {
+        "id": 7570,
+        "label": 2,
+        "raster_sha256": "669c0465b2d5f1e8bb617fdf579f11aa066d932ed7f1187946c740f947aaa1fe",
+        "packed_source_sha256": "ee8b4932c26c316f781a9e40899bcdcedda759413d1c104f32b6182578071e6e"
+      },
+      {
+        "id": 1335,
+        "label": 2,
+        "raster_sha256": "0c4f7e11c0bae70140746cec2622bba5babcc64bbdec60dd5b9592e25e4e3b25",
+        "packed_source_sha256": "1aa904a4b600fa53c1ec29bc93cfed8811f34efd87ce56c5e6631f7aabdbf59b"
+      },
+      {
+        "id": 4205,
+        "label": 2,
+        "raster_sha256": "f430681b6a8aa37b839ba247ed5bf15180659a11e2902eeee2a545a3a3a95f87",
+        "packed_source_sha256": "f543c46d58fb21055fd0d4bd26115fe13e0681ad19b49974592fad6722cbb272"
+      },
+      {
+        "id": 6462,
+        "label": 2,
+        "raster_sha256": "b41b16b4d4eba5e4637c8bb7d378e5749b41e6ef71501f3dd3632a00e1a7706f",
+        "packed_source_sha256": "42ce0a02c48982aa57e0c71cf3f336a944a432c709c96358a4cf00a3d461ae1c"
+      },
+      {
+        "id": 3696,
+        "label": 2,
+        "raster_sha256": "b25ead7ebe444fcf3b2f7665993c7a7d613086c8dcc9a18acfb22b82676c5901",
+        "packed_source_sha256": "ad02112772cbbdd8f98425173b03c4ff144e2dfca7d18e6530d9d6fff5c803cb"
+      },
+      {
+        "id": 539,
+        "label": 2,
+        "raster_sha256": "a6434f4d5154dc3bc835f78c4c043491461ae8830cb6d1fe5398fe9f04e17984",
+        "packed_source_sha256": "09c8905c33d475af91528c745057c928545e15a593685b04dd8d688bc4ff4317"
+      },
+      {
+        "id": 225,
+        "label": 2,
+        "raster_sha256": "6c8eb30fceb40485bc1adb6d0c4cb0362b5e02aea7ac6270e869805a518c60c9",
+        "packed_source_sha256": "8c8fca8fd21baab250edee7bb2a0943862577325c07f6987e8bb2aa7406d04d4"
+      },
+      {
+        "id": 5907,
+        "label": 2,
+        "raster_sha256": "a9fef93d74072162545376715f37f60216489c823ff0eabbd659048a46e0664e",
+        "packed_source_sha256": "71c80778480c4be765fabedab546cdc4a3fdbbc5e48f8a5504a3d82b4254af8f"
+      },
+      {
+        "id": 6418,
+        "label": 2,
+        "raster_sha256": "70f4188b96229d08b0a7a20d60a46f833650ac77145ef5cdb18b31a31702863c",
+        "packed_source_sha256": "4dd2b4a490e4a5feec9a67b31a483f3dffdaaa0287ea7af836f5638c8b564113"
+      },
+      {
+        "id": 3904,
+        "label": 2,
+        "raster_sha256": "5db65f645e2f2248c198573a82e2f639c8f1955f8ee6a73c0917403c0987b485",
+        "packed_source_sha256": "988690060a9adbb267b19939bef63ab85ebf8533ee1d969ba9517aacc650ea69"
+      },
+      {
+        "id": 7529,
+        "label": 3,
+        "raster_sha256": "cfdb4717c3c2381d37015deddeac30059410ca5b23bf28230aa768500bee9074",
+        "packed_source_sha256": "da02b4394886253833c8060efc9cc655b37111ea605a2a8fa3cb55f4464383d1"
+      },
+      {
+        "id": 3739,
+        "label": 3,
+        "raster_sha256": "dfa3902ca0ac6108d45c0a9cfdd93518079a3382f70d1e7c09116d5554873bbe",
+        "packed_source_sha256": "af3d4013105fcd9593d970a997e65f998b753aec77e494993cb2450a8e0d56a8"
+      },
+      {
+        "id": 8014,
+        "label": 3,
+        "raster_sha256": "a05e896f6b154198e381ca5f27a557ce5a074c79174dab53c85544cad2e29353",
+        "packed_source_sha256": "feea375b026340a2476e2d09b2b8f27dc82e9ad542298af18083ebd3182ebd8e"
+      },
+      {
+        "id": 9925,
+        "label": 3,
+        "raster_sha256": "63b446479ac234bd2efd64decbf8dcb6bcf5b914a58604ff2372ac3ae4a5822b",
+        "packed_source_sha256": "067f04ee31c2c25ce529f0db78d13fa9285c3d846aee88777bae95785e634c6c"
+      },
+      {
+        "id": 890,
+        "label": 3,
+        "raster_sha256": "09524e94e1e10dd1902ae474fe79c56a6f3cf846aea9b295073514e3fd000cd9",
+        "packed_source_sha256": "32ca4fc3fa0cbfe9b8b98c9ba80e58575a26d578d075b317ec87b9ff2a60d159"
+      },
+      {
+        "id": 7476,
+        "label": 3,
+        "raster_sha256": "2f48baaa100ac9419d91105170305aa07378befa3c5dec9250f2acc9498d340d",
+        "packed_source_sha256": "a629a162372154eabd844a21cba1df381fc19445546630766ad5deaf1238cfc0"
+      },
+      {
+        "id": 4586,
+        "label": 3,
+        "raster_sha256": "eeaa1d2d61d74eda270f015f72f48b4a49e8a8db04a7519e7eac5bffcfcea0a0",
+        "packed_source_sha256": "8022a7942b5a916b3820cacd66f705c4cb8157cfce68c85cec51be9eb37e7a45"
+      },
+      {
+        "id": 1997,
+        "label": 3,
+        "raster_sha256": "01badffc3f7a52752baa50e12aafa8973a649552c656fc1f34f82afaef8b46ca",
+        "packed_source_sha256": "f709e3bf43b22d36636ce6e4f734086ed200199c87808c624e973ff7c9c3895b"
+      },
+      {
+        "id": 6103,
+        "label": 3,
+        "raster_sha256": "415ba85d39073fa47fa60b8d15f5129bd572982f183e02c2d15024dda9a377d2",
+        "packed_source_sha256": "ee238743becab481c2113e51eafc73aa647722511988524cbd075a411e9caedc"
+      },
+      {
+        "id": 686,
+        "label": 3,
+        "raster_sha256": "91f2ee32eaf2499a77248834fc722ff794aa5541f1f52005709202c2e609fbee",
+        "packed_source_sha256": "cbc9701afd5aea82d5e5b24b0c372155e7c089eb214425dfd4f187319af20eb0"
+      },
+      {
+        "id": 6990,
+        "label": 4,
+        "raster_sha256": "a85d6e1258281eb2953be88767211789d233834a2ba89409d65b5b5bb88c9f8e",
+        "packed_source_sha256": "4a5670f44e9a85799a71aef4fc033458b8ddc1085934c71e81c9e1e4efbd4c23"
+      },
+      {
+        "id": 4396,
+        "label": 4,
+        "raster_sha256": "b4430d1279d3f0afcec5f2d1ddef31ecbbf2cce5065a5276aaf579315933d5c4",
+        "packed_source_sha256": "ed455cde1cbd575002ae7f710b8dbf22452475ab774b80dd514dc4549c57166a"
+      },
+      {
+        "id": 6025,
+        "label": 4,
+        "raster_sha256": "06090a9ab6dbe69a56cc0d0ad71d664f60b4de45cd8c83b3f4cbf2b05668cda2",
+        "packed_source_sha256": "9ddffaf5604eaefbab83567c71fff8e34887ce33add0d23ac631217313e84130"
+      },
+      {
+        "id": 7425,
+        "label": 4,
+        "raster_sha256": "150e73e496d64f0a9b38810b8f4703dbc4af5c7e6159f7b8a046a8a2c12553aa",
+        "packed_source_sha256": "4dda0f2bb24e64cec3a493cc7240e066e22e8889ffed41c5a34acd8d9653ce61"
+      },
+      {
+        "id": 9708,
+        "label": 4,
+        "raster_sha256": "66823fef8f2eb0dda11e95c0dd0fb10ba87d48dadbe25c0bf4367c7601cefc35",
+        "packed_source_sha256": "73456bf9fe8da88dcc446f55d62462615db719575633338e2db7ea4c3886cbe7"
+      },
+      {
+        "id": 6102,
+        "label": 4,
+        "raster_sha256": "25b2617c585ea512b5e7d543c300273e9e091ef58ee2a0437eec49cd6ebdca33",
+        "packed_source_sha256": "d167cffde817dd8867f165429c06267fc4457f17b32e513afe17666a54e579ae"
+      },
+      {
+        "id": 2205,
+        "label": 4,
+        "raster_sha256": "bd1a3b342698a1e59f7a1cbafeb7eb04a38bfc91fd197074c714227c82a4b105",
+        "packed_source_sha256": "f4c0fb52cffd73f4abe733113c4a175c5adc0100e8b9dc610c3e1992e5a2ebb9"
+      },
+      {
+        "id": 1077,
+        "label": 4,
+        "raster_sha256": "e265a2ce49a7b4664e8754c9525e9b5adcfb0ce5324a9cc6be72ecabd74f55b9",
+        "packed_source_sha256": "7c3d69a6b6d9e9fec4cdb5b7ae11dc3adf43024bb127f658503175eb5a99d8dd"
+      },
+      {
+        "id": 1010,
+        "label": 4,
+        "raster_sha256": "7870b850d24a421dc2e9bd02ac421f4f03dba731a41a56d3c9dd697169d5af93",
+        "packed_source_sha256": "06d9cd7ad4c9941d6460cddcf2503d3ac57ef729baba95030406ebc5296e6b51"
+      },
+      {
+        "id": 116,
+        "label": 4,
+        "raster_sha256": "ea519657c5a9e8cd0be0a6c603769149efa65793a29bec000da8a83233d430fd",
+        "packed_source_sha256": "e2cd3f62d0587552e844645e5e9a45a0de47deb28751775f48c8313923ac9de2"
+      },
+      {
+        "id": 1405,
+        "label": 5,
+        "raster_sha256": "39420b4a509586a4c428ef195f4e33a52b565962a95bdc60bb861f198207e3f9",
+        "packed_source_sha256": "8cfef0e90cf97e28938c08625ab0f0edbd184837c0d974b945fa0ff10acba5f9"
+      },
+      {
+        "id": 4312,
+        "label": 5,
+        "raster_sha256": "3b64786737cc9ec19a4d578edf584986bd2f61cfe7ef24435d8ba93c56f66481",
+        "packed_source_sha256": "97baf7028ae29ece2c7a2eed63d785bf224d88127eb04a14762ad8465d905377"
+      },
+      {
+        "id": 7659,
+        "label": 5,
+        "raster_sha256": "b0045921be3e6a7598620f014b3add720b892377ad7ea5bd06be1a8c35b371d2",
+        "packed_source_sha256": "1b4e62d8cc4d659e1e44791684387286cafe085cfb9c1a99a6b29b0c15435444"
+      },
+      {
+        "id": 3053,
+        "label": 5,
+        "raster_sha256": "d5899218b8702bd50af3f99afc9907e5183806f42cf9f1daac573b47e28fd872",
+        "packed_source_sha256": "07e0e73893ea3d6a55d79d6e02ecdb08e5766a44387db62e996a5d7dccf27b11"
+      },
+      {
+        "id": 2668,
+        "label": 5,
+        "raster_sha256": "7cd46c06dc112d5b08966c7583ae8233d0a966888a96fffed2eb0b85c9ae454e",
+        "packed_source_sha256": "726227a95dded31db090fa2d021a912fe17cfc2dc07d071113fc44042b2ee123"
+      },
+      {
+        "id": 8327,
+        "label": 5,
+        "raster_sha256": "e1d7a5a941be0c745e29e5ba999ebf306a09ccd71b907ac83e3ffd0bf1674714",
+        "packed_source_sha256": "ba6966ac88c22ebeb6b58aae71750541aadd9f81f936b557c22d78e28d345fb1"
+      },
+      {
+        "id": 2586,
+        "label": 5,
+        "raster_sha256": "1c32d53526c14678bf994903df810d8cedc039160aa1ba14d245e917baddb91e",
+        "packed_source_sha256": "818ef6ed37b86e00e600d5a156e8b2f798c58fd32c7e34dc9d9825503474a693"
+      },
+      {
+        "id": 162,
+        "label": 5,
+        "raster_sha256": "54a4e4aa2b6e06c975c8bbc51dad8482f1d8db4b310406f9ad28cf4d3e338aa8",
+        "packed_source_sha256": "581705cce06277595ec059af5a0ecaef1209677c56b97a8783bfa6b447830d4e"
+      },
+      {
+        "id": 8788,
+        "label": 5,
+        "raster_sha256": "c48a4164174f3ee184aa84cf94a7e563806288c75d3be2cf9ce6d81a9a4b87ad",
+        "packed_source_sha256": "c51f4396940c96990c3651b2630c90c08cc7c4963d16dcb903f5f99caccac6e6"
+      },
+      {
+        "id": 7240,
+        "label": 5,
+        "raster_sha256": "0f408f8d258f8e0e7f6b5e502e6b439ab7bc7aad6dcbd52d39d011bab811b439",
+        "packed_source_sha256": "00a2ce97367595c2e144e6158b8de130f24e959b1deee9fbd4672f3fa891d367"
+      },
+      {
+        "id": 3901,
+        "label": 6,
+        "raster_sha256": "e28fbb176b7b18f6ba00c0723e9b95e8e29cbcc08540c6a6a4bdfd8bee4c02f5",
+        "packed_source_sha256": "32d4ad4c72d63de797ee150dc4b189c4bf1cdf028027a761a90d4293d1909939"
+      },
+      {
+        "id": 4814,
+        "label": 6,
+        "raster_sha256": "749d3830c8fc426c8665fbb6da39e34b092b85e1d7a4e09b94af3adbc979c1b3",
+        "packed_source_sha256": "135265f92fbdae6e1d8fec645ea3e80be257b5a2789ee7836663986ddb4bfdc2"
+      },
+      {
+        "id": 7721,
+        "label": 6,
+        "raster_sha256": "d28ab966f156b5d2bbda221bb0655a7c37e19a982f875e8e30c4db5591d59915",
+        "packed_source_sha256": "e935736982cf85b0eecad99d68037868ea7b07547a7a7646b63418e6fda7d50f"
+      },
+      {
+        "id": 3135,
+        "label": 6,
+        "raster_sha256": "d9d624a2bf0d0e74bfb852badcc3a93f6c54e00816704c785da52fa25ef13769",
+        "packed_source_sha256": "51b493c7e0e496a90277b83648d1f88905784c60242a303a1e72537d0bdc03e8"
+      },
+      {
+        "id": 4875,
+        "label": 6,
+        "raster_sha256": "734e618349cf068dc29a809b681eb9d0d6182126e4584bfe4c9e375a671fb3d6",
+        "packed_source_sha256": "8711582658f6d8477d93a47a4dcd8a00af1e48eb7baa7d9dedb4550e82b6156d"
+      },
+      {
+        "id": 3144,
+        "label": 6,
+        "raster_sha256": "263d7b669fc25fa41457da243782ca741d99c2df9abc090a1b62aee74ac37fe2",
+        "packed_source_sha256": "6f343ae16fe115e4ac1398465eaec412fc72f0f32a57fe61f149a20b4cab6d09"
+      },
+      {
+        "id": 3238,
+        "label": 6,
+        "raster_sha256": "94413ae51df4e25d61ea34473b01ed90b3b3e6b07bcffd97135ca1e36f206362",
+        "packed_source_sha256": "7f8c346b1392da21b0e9ec079df851b34264be8ee7eac4be1be9e3087901d920"
+      },
+      {
+        "id": 5702,
+        "label": 6,
+        "raster_sha256": "e7525f6fdb540416b7f16792fa77108805a223cb1cd80b91c35bc98398e55cbc",
+        "packed_source_sha256": "06250502aab5f01835d0f0ef2292b7811f3f9e8ecf4ee1ef3b9c5d80c66a0d7d"
+      },
+      {
+        "id": 8814,
+        "label": 6,
+        "raster_sha256": "81fecdf70b84aae46bc22a44ca98f8aa405699ed08c0db38d0f9f1f9db70313d",
+        "packed_source_sha256": "5f056bf4a5a0c2c37ea780c81d5978eb9152daad5ffbd8732bf73fb2831e0df4"
+      },
+      {
+        "id": 3067,
+        "label": 6,
+        "raster_sha256": "1928909f899afd6bd25a6fb4b1a52a2bd6ef97c5788bab7a80937c19b142bfe7",
+        "packed_source_sha256": "afa36a8b1494afdf911a8648049dcdb650f33d6f394e5dd43eb74e0c2351ee77"
+      },
+      {
+        "id": 5939,
+        "label": 7,
+        "raster_sha256": "fe920112fc38c44c43ad5ee35171a949ed5efc1b86a234c03cc4d65a2af25771",
+        "packed_source_sha256": "cca6064ec349196ff038463af4d881358219efc448881299b26df2dbf4c0834d"
+      },
+      {
+        "id": 6263,
+        "label": 7,
+        "raster_sha256": "d095604137837845c5db44d9539934cbfd03e4c8374b672800d94912341fb9d5",
+        "packed_source_sha256": "ba82cdc72cf9a108b89c9e47331bfa5815c22862e8247d2bdc623a7a2df6072c"
+      },
+      {
+        "id": 6449,
+        "label": 7,
+        "raster_sha256": "9b2e1465ec482ff8ea7441f691e0d33c4bd02aa2936681ff154b737c2f938e1f",
+        "packed_source_sha256": "f55a5c47fa0bac945dec030e25a4ea6f4291541f28c90fdbe99a43c0c51e7ae2"
+      },
+      {
+        "id": 4357,
+        "label": 7,
+        "raster_sha256": "cf76f13f7634de1b097aaa7c1be3624261132458fbec547c99605757f62d3b86",
+        "packed_source_sha256": "83cbb11ba6366574355b015ecb22b59c674827b4511dea25f977e6445b60e698"
+      },
+      {
+        "id": 83,
+        "label": 7,
+        "raster_sha256": "50f082bcd0af405a1cef27bebc7fd7016258187460453f27a47ab8019170954f",
+        "packed_source_sha256": "f98482d476b5b6b056518a67e90b55062b18d095dbef02d77bf41bc1f694dbc4"
+      },
+      {
+        "id": 5640,
+        "label": 7,
+        "raster_sha256": "ee82313b5d02c7ef4ea634c913e6c5ed40fea40783e7d947dc91a1e8cfcc8450",
+        "packed_source_sha256": "f8be55e2a7366995984b7e7b865bacdd16fc9401dab665c97d422b8e055dadf0"
+      },
+      {
+        "id": 2843,
+        "label": 7,
+        "raster_sha256": "e5a21c5f5f737050dedc7ef6e3bf4d0b57ebc211bce2e6fcba464c0609a45a92",
+        "packed_source_sha256": "e94f105d7a1a4dce0240f77948408fa3083423b894a01a115c16fba444547de8"
+      },
+      {
+        "id": 1321,
+        "label": 7,
+        "raster_sha256": "d6d9109c152b227f682ea2133d751143ed6d829bac44523f347ef57a4d637a4c",
+        "packed_source_sha256": "6b24336a6242d2b2dd05e3469935f15c364a3d29d103ff67a03eef6dff3a3470"
+      },
+      {
+        "id": 3572,
+        "label": 7,
+        "raster_sha256": "003908e3689eaaaa045ed7193c62bdd1bd0fc0ce552f7cf7aeaf4efd9a3d8fd9",
+        "packed_source_sha256": "813d8dc0c6eb57b3fec2c8a058b0c8917a7d2b65f80f871927c54436f61684d8"
+      },
+      {
+        "id": 5058,
+        "label": 7,
+        "raster_sha256": "f2fcc0a18e6ccf711dc9cb92fd3702c2a0242b24affeb2158ed384a0c6eed55a",
+        "packed_source_sha256": "c81158eaea390894f3050a1799c3ae5d9f043babe7cb72b3aa4438a80723af24"
+      },
+      {
+        "id": 4978,
+        "label": 8,
+        "raster_sha256": "5f59dd18d7b2f6d6c415d070c5ccca638bad39aa8547ed70631f6ec5a8fbcf42",
+        "packed_source_sha256": "dad36a575e5dbc5d141930ba1f97ca3442fb1979063cefd6a11f57707459804d"
+      },
+      {
+        "id": 4895,
+        "label": 8,
+        "raster_sha256": "ee86da4712e00fc4df1098887c9cda6b414282088f0acc50fd9d1e994acc899e",
+        "packed_source_sha256": "628f5507e939c194a2a5578380f98865177b37061d71f4b13536043d8f6ca80e"
+      },
+      {
+        "id": 9213,
+        "label": 8,
+        "raster_sha256": "dc5fd00eb32bd291391f771593755c9499020156512a223943f19f9accfab635",
+        "packed_source_sha256": "cf2b51f0c54deeb4c44a607a6be0a452940dc850fe043c72b90b34b3a29d2db8"
+      },
+      {
+        "id": 4922,
+        "label": 8,
+        "raster_sha256": "4a7f0cbdf874d27e26fa3ffb9223b5506b2373c11d12c4d759e410a1a5955226",
+        "packed_source_sha256": "2590962edac4202f11a9dce3f383036dec41e35ac35dcb13dadf101906c0081e"
+      },
+      {
+        "id": 4640,
+        "label": 8,
+        "raster_sha256": "db032d553bc7709846bb5037d837606179debbcfb41510b69c7ab90f31da5305",
+        "packed_source_sha256": "f040914cc17e89a4b452c3a074bc1232980b1236643c01229248beb1473a8533"
+      },
+      {
+        "id": 3389,
+        "label": 8,
+        "raster_sha256": "21bd43a1fe786916db37995e7ab167f45b661ffbd4b950b547d27a67ccf6972e",
+        "packed_source_sha256": "1989549d146aca592f645939b1cf8fe8059ebff188677c62276c0547dcc90fb8"
+      },
+      {
+        "id": 5857,
+        "label": 8,
+        "raster_sha256": "1fe2f5b1f683d492d618a59c0a290d43e002f1146e3c53692ce68794d53b4b0d",
+        "packed_source_sha256": "6f95c710f4cf5d4ac7c5b8a83c9749082d3ca6099eb4d99c1c809196ffb66b72"
+      },
+      {
+        "id": 6145,
+        "label": 8,
+        "raster_sha256": "f0a6353facd5337fdf94e2eea3112517107831ac05fb0740f675ebdfe2c54a18",
+        "packed_source_sha256": "cf15588031bd93f073da1b772658ab76b860ee33966810d8eda925f904b90d20"
+      },
+      {
+        "id": 9354,
+        "label": 8,
+        "raster_sha256": "374312f0f88414fcd87f7babf540d92fa9deb0e61240398cb6de95f1e04fdbcf",
+        "packed_source_sha256": "24ce4c2774034315db14a0525a5115e96f1282bdd758a53c5ca5174039b4ce49"
+      },
+      {
+        "id": 6657,
+        "label": 8,
+        "raster_sha256": "7c1fa5946a60185b42cf2775b3d4fc30c13d06d220738d0774f22e413d45ea07",
+        "packed_source_sha256": "3bdcf855b9fabb607ce01b5738db657e40a060f5949153792f858bb322cff170"
+      },
+      {
+        "id": 8084,
+        "label": 9,
+        "raster_sha256": "3c3603e8aa2b467abb5853df118f5fc6e342316b49bdcc304c495afb4bb74c2d",
+        "packed_source_sha256": "7526a8bb1e4385e35792f8a2693c974b4ced1a027eb4e42158c9a0f70e2d77d7"
+      },
+      {
+        "id": 6592,
+        "label": 9,
+        "raster_sha256": "d5370f6ea74d7732d6c685c1061a975e41b50275e0f19fb79a9500c6f70fbd4f",
+        "packed_source_sha256": "d4c9fb7acd930b365e556a9f43a8be24b6dcc1c9b8418f09ba1922867aa7def7"
+      },
+      {
+        "id": 7377,
+        "label": 9,
+        "raster_sha256": "451f811f0bf3fd0ca1e2ee8c4ea748cfc772210e6ffaa9bb5431e2001eba6128",
+        "packed_source_sha256": "02fec33b7416fcae7530eed88a81333291f03aaeb5bf4a2cc92e1ce6ceddc4b9"
+      },
+      {
+        "id": 8781,
+        "label": 9,
+        "raster_sha256": "87e0aa8a318c9d90c8f0329f7fc15e70c5a23503cf93d3d7f7dbfa50823d122a",
+        "packed_source_sha256": "0dc0ea8496394d920587535ee0b67c24bb2b232e8c29dafb04f2e23ba23c29b6"
+      },
+      {
+        "id": 9054,
+        "label": 9,
+        "raster_sha256": "e19cb5278b0eae08b8616f17b926f4bbbb56e8486d337e04d30fa3ad934a3796",
+        "packed_source_sha256": "41c21b2cc29fef762fd13612eb39561d0ab6429111e525ad1dd06c884eb95d15"
+      },
+      {
+        "id": 2966,
+        "label": 9,
+        "raster_sha256": "045e151b523f57ac62caa2b72b708976ae2e1962ea3b6f63330626414aa15e78",
+        "packed_source_sha256": "7c26f8326e9bd2ed348f1108392e4dc8e3c269e60bcc3d3172fe4385b0e662bb"
+      },
+      {
+        "id": 4009,
+        "label": 9,
+        "raster_sha256": "b4f9011d85bebbfff9177fb412127703dce739506a69d7ade27d6a8c03532b70",
+        "packed_source_sha256": "ee4ddd84e934d1107f0f70b642e650a7077adc0d803b19c48586efd46fc7e543"
+      },
+      {
+        "id": 7336,
+        "label": 9,
+        "raster_sha256": "a94f8fb38aa487bb02e50fb32bb5d298cd6c2e43694471545f03d8b295e59b1b",
+        "packed_source_sha256": "b858bca599b6dcc0d9f02a4cea43e4f9f7b0be9fe629ca07e8d6c7343206c7fd"
+      },
+      {
+        "id": 5753,
+        "label": 9,
+        "raster_sha256": "595585c9abeecccc9a6974ef60ec75c03d440c3cbc0d47d4d3317cd64a643fcb",
+        "packed_source_sha256": "654178c0a83fe0056e33515495326a846e0162c39cd723737b6cfbd07e3f0209"
+      },
+      {
+        "id": 8053,
+        "label": 9,
+        "raster_sha256": "c28cd0c6471a6bfda9779842b8d94f8a3e352b6b4bdb0e5bbe240c383d576156",
+        "packed_source_sha256": "fd7c794c3c952b932c31e51873d76fe5d4702a1c1472ec5e88af1f14d35497dc"
+      }
+    ]
+  },
+  "MNIST_historical_excluded_ids": [
+    0,
+    7,
+    8,
+    19,
+    27,
+    33,
+    40,
+    52,
+    56,
+    71,
+    90,
+    93,
+    96,
+    98,
+    102,
+    103,
+    109,
+    110,
+    111,
+    115,
+    122,
+    124,
+    130,
+    132,
+    139,
+    149,
+    155,
+    159,
+    165,
+    181,
+    187,
+    188,
+    189,
+    190,
+    192,
+    194,
+    212,
+    214,
+    220,
+    231,
+    233,
+    240,
+    245,
+    254,
+    265,
+    266,
+    283,
+    284,
+    285,
+    287,
+    292,
+    294,
+    305,
+    320,
+    322,
+    325,
+    326,
+    329,
+    330,
+    331,
+    337,
+    339,
+    342,
+    373,
+    380,
+    383,
+    387,
+    389,
+    391,
+    401,
+    412,
+    433,
+    438,
+    441,
+    443,
+    448,
+    449,
+    450,
+    452,
+    467,
+    469,
+    475,
+    484,
+    488,
+    491,
+    493,
+    494,
+    497,
+    525,
+    526,
+    537,
+    542,
+    544,
+    548,
+    554,
+    557,
+    558,
+    562,
+    563,
+    565,
+    566,
+    572,
+    585,
+    586,
+    592,
+    595,
+    601,
+    609,
+    610,
+    613,
+    617,
+    623,
+    625,
+    630,
+    632,
+    637,
+    639,
+    642,
+    643,
+    649,
+    656,
+    679,
+    681,
+    692,
+    693,
+    706,
+    713,
+    715,
+    721,
+    736,
+    755,
+    757,
+    758,
+    761,
+    765,
+    768,
+    770,
+    778,
+    780,
+    782,
+    784,
+    797,
+    799,
+    804,
+    814,
+    818,
+    821,
+    837,
+    838,
+    841,
+    844,
+    845,
+    852,
+    855,
+    860,
+    873,
+    880,
+    895,
+    898,
+    905,
+    912,
+    917,
+    918,
+    921,
+    933,
+    937,
+    940,
+    942,
+    949,
+    958,
+    965,
+    966,
+    976,
+    977,
+    980,
+    982,
+    989,
+    995,
+    998,
+    1006,
+    1009,
+    1014,
+    1015,
+    1019,
+    1022,
+    1023,
+    1027,
+    1029,
+    1030,
+    1032,
+    1033,
+    1035,
+    1038,
+    1040,
+    1043,
+    1046,
+    1049,
+    1053,
+    1055,
+    1059,
+    1060,
+    1066,
+    1078,
+    1088,
+    1095,
+    1099,
+    1100,
+    1103,
+    1104,
+    1109,
+    1113,
+    1120,
+    1132,
+    1149,
+    1157,
+    1159,
+    1160,
+    1163,
+    1165,
+    1171,
+    1178,
+    1182,
+    1187,
+    1188,
+    1189,
+    1193,
+    1199,
+    1206,
+    1213,
+    1220,
+    1221,
+    1229,
+    1237,
+    1243,
+    1244,
+    1246,
+    1254,
+    1255,
+    1256,
+    1259,
+    1266,
+    1274,
+    1298,
+    1299,
+    1304,
+    1305,
+    1306,
+    1310,
+    1311,
+    1312,
+    1314,
+    1316,
+    1317,
+    1318,
+    1328,
+    1333,
+    1344,
+    1345,
+    1346,
+    1347,
+    1353,
+    1361,
+    1366,
+    1377,
+    1382,
+    1385,
+    1386,
+    1388,
+    1398,
+    1414,
+    1418,
+    1423,
+    1429,
+    1432,
+    1433,
+    1443,
+    1444,
+    1450,
+    1452,
+    1455,
+    1458,
+    1462,
+    1463,
+    1472,
+    1474,
+    1482,
+    1484,
+    1486,
+    1497,
+    1503,
+    1516,
+    1519,
+    1521,
+    1523,
+    1540,
+    1543,
+    1544,
+    1545,
+    1562,
+    1575,
+    1577,
+    1583,
+    1585,
+    1587,
+    1592,
+    1595,
+    1602,
+    1609,
+    1615,
+    1617,
+    1618,
+    1619,
+    1622,
+    1631,
+    1632,
+    1638,
+    1640,
+    1645,
+    1647,
+    1671,
+    1673,
+    1682,
+    1685,
+    1687,
+    1690,
+    1692,
+    1715,
+    1716,
+    1719,
+    1726,
+    1734,
+    1744,
+    1748,
+    1750,
+    1757,
+    1765,
+    1773,
+    1775,
+    1780,
+    1785,
+    1786,
+    1790,
+    1792,
+    1799,
+    1800,
+    1811,
+    1812,
+    1814,
+    1815,
+    1820,
+    1821,
+    1823,
+    1829,
+    1833,
+    1841,
+    1842,
+    1853,
+    1863,
+    1866,
+    1868,
+    1875,
+    1879,
+    1882,
+    1886,
+    1888,
+    1892,
+    1895,
+    1898,
+    1901,
+    1904,
+    1905,
+    1907,
+    1908,
+    1909,
+    1911,
+    1920,
+    1921,
+    1924,
+    1928,
+    1934,
+    1935,
+    1936,
+    1937,
+    1939,
+    1947,
+    1948,
+    1949,
+    1957,
+    1958,
+    1959,
+    1963,
+    1979,
+    1980,
+    1981,
+    1982,
+    1983,
+    1986,
+    1998,
+    2001,
+    2003,
+    2006,
+    2007,
+    2008,
+    2021,
+    2022,
+    2026,
+    2028,
+    2035,
+    2041,
+    2048,
+    2049,
+    2054,
+    2055,
+    2064,
+    2071,
+    2081,
+    2088,
+    2091,
+    2092,
+    2095,
+    2099,
+    2105,
+    2106,
+    2123,
+    2124,
+    2128,
+    2133,
+    2135,
+    2138,
+    2140,
+    2144,
+    2147,
+    2152,
+    2153,
+    2156,
+    2169,
+    2170,
+    2172,
+    2176,
+    2186,
+    2188,
+    2189,
+    2201,
+    2202,
+    2210,
+    2217,
+    2221,
+    2223,
+    2226,
+    2234,
+    2237,
+    2238,
+    2239,
+    2247,
+    2248,
+    2252,
+    2261,
+    2268,
+    2270,
+    2278,
+    2279,
+    2282,
+    2284,
+    2285,
+    2290,
+    2300,
+    2305,
+    2306,
+    2319,
+    2322,
+    2323,
+    2326,
+    2330,
+    2334,
+    2341,
+    2344,
+    2345,
+    2357,
+    2383,
+    2388,
+    2393,
+    2395,
+    2396,
+    2398,
+    2404,
+    2409,
+    2410,
+    2419,
+    2420,
+    2430,
+    2433,
+    2435,
+    2436,
+    2438,
+    2442,
+    2444,
+    2449,
+    2450,
+    2451,
+    2454,
+    2463,
+    2464,
+    2466,
+    2468,
+    2476,
+    2485,
+    2491,
+    2495,
+    2507,
+    2509,
+    2513,
+    2521,
+    2526,
+    2527,
+    2532,
+    2536,
+    2537,
+    2541,
+    2543,
+    2555,
+    2557,
+    2558,
+    2559,
+    2564,
+    2569,
+    2574,
+    2587,
+    2588,
+    2594,
+    2601,
+    2605,
+    2614,
+    2622,
+    2628,
+    2629,
+    2632,
+    2637,
+    2639,
+    2646,
+    2651,
+    2653,
+    2658,
+    2677,
+    2681,
+    2689,
+    2694,
+    2699,
+    2701,
+    2705,
+    2709,
+    2714,
+    2715,
+    2719,
+    2735,
+    2743,
+    2769,
+    2774,
+    2781,
+    2782,
+    2783,
+    2785,
+    2788,
+    2793,
+    2798,
+    2799,
+    2801,
+    2802,
+    2804,
+    2807,
+    2810,
+    2815,
+    2816,
+    2820,
+    2821,
+    2823,
+    2825,
+    2829,
+    2830,
+    2831,
+    2845,
+    2851,
+    2853,
+    2859,
+    2860,
+    2861,
+    2866,
+    2896,
+    2897,
+    2900,
+    2904,
+    2907,
+    2909,
+    2911,
+    2922,
+    2925,
+    2927,
+    2929,
+    2930,
+    2934,
+    2941,
+    2945,
+    2949,
+    2953,
+    2958,
+    2971,
+    2973,
+    2977,
+    2979,
+    2980,
+    2984,
+    3000,
+    3006,
+    3010,
+    3011,
+    3012,
+    3019,
+    3027,
+    3034,
+    3037,
+    3043,
+    3056,
+    3058,
+    3060,
+    3085,
+    3088,
+    3099,
+    3103,
+    3105,
+    3112,
+    3113,
+    3117,
+    3131,
+    3133,
+    3137,
+    3141,
+    3145,
+    3146,
+    3149,
+    3151,
+    3152,
+    3156,
+    3160,
+    3165,
+    3171,
+    3172,
+    3177,
+    3183,
+    3186,
+    3189,
+    3209,
+    3215,
+    3224,
+    3230,
+    3233,
+    3239,
+    3240,
+    3243,
+    3244,
+    3246,
+    3257,
+    3262,
+    3264,
+    3273,
+    3276,
+    3281,
+    3290,
+    3295,
+    3302,
+    3303,
+    3311,
+    3317,
+    3318,
+    3327,
+    3330,
+    3333,
+    3370,
+    3375,
+    3388,
+    3393,
+    3395,
+    3397,
+    3403,
+    3406,
+    3408,
+    3409,
+    3410,
+    3415,
+    3419,
+    3422,
+    3429,
+    3441,
+    3443,
+    3444,
+    3446,
+    3449,
+    3450,
+    3452,
+    3454,
+    3460,
+    3461,
+    3466,
+    3482,
+    3493,
+    3495,
+    3509,
+    3511,
+    3512,
+    3516,
+    3520,
+    3521,
+    3533,
+    3536,
+    3538,
+    3541,
+    3545,
+    3549,
+    3550,
+    3554,
+    3555,
+    3556,
+    3559,
+    3584,
+    3592,
+    3607,
+    3614,
+    3617,
+    3618,
+    3619,
+    3620,
+    3625,
+    3631,
+    3632,
+    3633,
+    3634,
+    3635,
+    3640,
+    3651,
+    3660,
+    3662,
+    3663,
+    3666,
+    3670,
+    3672,
+    3676,
+    3681,
+    3682,
+    3684,
+    3687,
+    3693,
+    3701,
+    3714,
+    3716,
+    3720,
+    3721,
+    3723,
+    3728,
+    3738,
+    3748,
+    3751,
+    3754,
+    3757,
+    3763,
+    3764,
+    3765,
+    3766,
+    3768,
+    3769,
+    3771,
+    3772,
+    3775,
+    3781,
+    3782,
+    3787,
+    3798,
+    3802,
+    3804,
+    3819,
+    3823,
+    3835,
+    3844,
+    3847,
+    3849,
+    3855,
+    3861,
+    3876,
+    3880,
+    3882,
+    3889,
+    3893,
+    3899,
+    3903,
+    3905,
+    3906,
+    3907,
+    3909,
+    3919,
+    3941,
+    3944,
+    3952,
+    3954,
+    3957,
+    3959,
+    3960,
+    3963,
+    3965,
+    3969,
+    3970,
+    3976,
+    3978,
+    3983,
+    3991,
+    3996,
+    4013,
+    4015,
+    4024,
+    4026,
+    4031,
+    4035,
+    4036,
+    4037,
+    4038,
+    4052,
+    4054,
+    4056,
+    4057,
+    4067,
+    4072,
+    4076,
+    4081,
+    4083,
+    4085,
+    4086,
+    4089,
+    4098,
+    4107,
+    4116,
+    4119,
+    4124,
+    4125,
+    4126,
+    4130,
+    4132,
+    4133,
+    4134,
+    4141,
+    4142,
+    4145,
+    4147,
+    4149,
+    4150,
+    4153,
+    4155,
+    4162,
+    4163,
+    4164,
+    4172,
+    4178,
+    4180,
+    4188,
+    4191,
+    4198,
+    4201,
+    4206,
+    4215,
+    4216,
+    4221,
+    4223,
+    4225,
+    4238,
+    4240,
+    4242,
+    4247,
+    4248,
+    4251,
+    4254,
+    4259,
+    4263,
+    4268,
+    4269,
+    4270,
+    4274,
+    4278,
+    4282,
+    4284,
+    4287,
+    4288,
+    4291,
+    4304,
+    4307,
+    4313,
+    4318,
+    4321,
+    4327,
+    4331,
+    4344,
+    4346,
+    4350,
+    4354,
+    4356,
+    4373,
+    4374,
+    4376,
+    4390,
+    4409,
+    4413,
+    4416,
+    4417,
+    4435,
+    4436,
+    4447,
+    4449,
+    4452,
+    4454,
+    4459,
+    4460,
+    4461,
+    4482,
+    4491,
+    4496,
+    4497,
+    4498,
+    4517,
+    4521,
+    4524,
+    4525,
+    4536,
+    4538,
+    4540,
+    4547,
+    4551,
+    4554,
+    4555,
+    4556,
+    4557,
+    4558,
+    4559,
+    4560,
+    4562,
+    4594,
+    4601,
+    4603,
+    4613,
+    4614,
+    4617,
+    4626,
+    4631,
+    4633,
+    4642,
+    4644,
+    4646,
+    4657,
+    4662,
+    4665,
+    4677,
+    4687,
+    4689,
+    4693,
+    4695,
+    4720,
+    4721,
+    4728,
+    4731,
+    4732,
+    4733,
+    4737,
+    4742,
+    4744,
+    4758,
+    4767,
+    4772,
+    4775,
+    4777,
+    4794,
+    4796,
+    4797,
+    4800,
+    4801,
+    4802,
+    4805,
+    4806,
+    4815,
+    4819,
+    4827,
+    4829,
+    4832,
+    4833,
+    4837,
+    4841,
+    4844,
+    4849,
+    4852,
+    4853,
+    4863,
+    4864,
+    4876,
+    4878,
+    4885,
+    4893,
+    4904,
+    4911,
+    4916,
+    4931,
+    4939,
+    4943,
+    4944,
+    4945,
+    4953,
+    4954,
+    4955,
+    4958,
+    4959,
+    4965,
+    4966,
+    4971,
+    4975,
+    4979,
+    4981,
+    4985,
+    4989,
+    4990,
+    4991,
+    4994,
+    4996,
+    4997,
+    5002,
+    5006,
+    5018,
+    5023,
+    5034,
+    5042,
+    5044,
+    5048,
+    5054,
+    5059,
+    5062,
+    5064,
+    5065,
+    5069,
+    5075,
+    5077,
+    5080,
+    5087,
+    5092,
+    5095,
+    5104,
+    5108,
+    5109,
+    5113,
+    5114,
+    5119,
+    5126,
+    5127,
+    5129,
+    5130,
+    5143,
+    5148,
+    5153,
+    5158,
+    5159,
+    5168,
+    5174,
+    5176,
+    5177,
+    5178,
+    5183,
+    5196,
+    5214,
+    5215,
+    5217,
+    5222,
+    5223,
+    5226,
+    5227,
+    5229,
+    5230,
+    5232,
+    5234,
+    5236,
+    5237,
+    5239,
+    5241,
+    5244,
+    5249,
+    5259,
+    5260,
+    5263,
+    5271,
+    5281,
+    5283,
+    5285,
+    5291,
+    5297,
+    5301,
+    5303,
+    5310,
+    5311,
+    5315,
+    5322,
+    5325,
+    5329,
+    5330,
+    5343,
+    5344,
+    5354,
+    5361,
+    5362,
+    5371,
+    5385,
+    5386,
+    5394,
+    5395,
+    5397,
+    5399,
+    5402,
+    5407,
+    5411,
+    5420,
+    5422,
+    5423,
+    5426,
+    5429,
+    5431,
+    5438,
+    5440,
+    5445,
+    5446,
+    5451,
+    5456,
+    5457,
+    5461,
+    5463,
+    5469,
+    5473,
+    5478,
+    5479,
+    5481,
+    5483,
+    5490,
+    5496,
+    5499,
+    5503,
+    5505,
+    5509,
+    5523,
+    5536,
+    5541,
+    5545,
+    5547,
+    5555,
+    5558,
+    5559,
+    5566,
+    5575,
+    5577,
+    5581,
+    5582,
+    5584,
+    5585,
+    5586,
+    5595,
+    5596,
+    5598,
+    5600,
+    5603,
+    5612,
+    5619,
+    5627,
+    5629,
+    5633,
+    5651,
+    5663,
+    5664,
+    5671,
+    5672,
+    5675,
+    5677,
+    5681,
+    5690,
+    5691,
+    5703,
+    5708,
+    5711,
+    5716,
+    5724,
+    5729,
+    5750,
+    5752,
+    5763,
+    5765,
+    5775,
+    5777,
+    5782,
+    5788,
+    5793,
+    5798,
+    5812,
+    5818,
+    5820,
+    5838,
+    5839,
+    5840,
+    5842,
+    5843,
+    5851,
+    5855,
+    5856,
+    5861,
+    5863,
+    5868,
+    5873,
+    5874,
+    5877,
+    5882,
+    5883,
+    5890,
+    5896,
+    5902,
+    5905,
+    5910,
+    5915,
+    5916,
+    5918,
+    5932,
+    5936,
+    5943,
+    5963,
+    5965,
+    5966,
+    5972,
+    5973,
+    5975,
+    5982,
+    5990,
+    6003,
+    6004,
+    6017,
+    6028,
+    6038,
+    6044,
+    6045,
+    6046,
+    6047,
+    6052,
+    6056,
+    6077,
+    6080,
+    6081,
+    6085,
+    6094,
+    6107,
+    6111,
+    6116,
+    6119,
+    6120,
+    6134,
+    6135,
+    6143,
+    6148,
+    6150,
+    6151,
+    6155,
+    6162,
+    6168,
+    6171,
+    6175,
+    6207,
+    6227,
+    6230,
+    6241,
+    6248,
+    6251,
+    6253,
+    6259,
+    6262,
+    6266,
+    6276,
+    6277,
+    6280,
+    6281,
+    6289,
+    6290,
+    6302,
+    6305,
+    6317,
+    6318,
+    6321,
+    6322,
+    6328,
+    6333,
+    6336,
+    6337,
+    6345,
+    6350,
+    6354,
+    6358,
+    6360,
+    6361,
+    6362,
+    6364,
+    6376,
+    6377,
+    6386,
+    6388,
+    6394,
+    6399,
+    6402,
+    6409,
+    6415,
+    6423,
+    6426,
+    6428,
+    6429,
+    6440,
+    6448,
+    6455,
+    6463,
+    6466,
+    6467,
+    6470,
+    6476,
+    6477,
+    6481,
+    6482,
+    6486,
+    6488,
+    6489,
+    6491,
+    6498,
+    6499,
+    6500,
+    6501,
+    6510,
+    6517,
+    6528,
+    6535,
+    6536,
+    6537,
+    6547,
+    6549,
+    6553,
+    6556,
+    6559,
+    6561,
+    6567,
+    6574,
+    6575,
+    6576,
+    6584,
+    6585,
+    6591,
+    6596,
+    6597,
+    6600,
+    6606,
+    6610,
+    6625,
+    6629,
+    6631,
+    6647,
+    6652,
+    6653,
+    6664,
+    6673,
+    6675,
+    6679,
+    6686,
+    6697,
+    6699,
+    6707,
+    6712,
+    6713,
+    6716,
+    6720,
+    6721,
+    6723,
+    6730,
+    6733,
+    6734,
+    6739,
+    6746,
+    6758,
+    6759,
+    6775,
+    6797,
+    6799,
+    6801,
+    6805,
+    6806,
+    6810,
+    6812,
+    6813,
+    6816,
+    6826,
+    6830,
+    6846,
+    6848,
+    6850,
+    6851,
+    6864,
+    6866,
+    6871,
+    6872,
+    6873,
+    6876,
+    6885,
+    6887,
+    6888,
+    6892,
+    6897,
+    6904,
+    6906,
+    6908,
+    6909,
+    6913,
+    6918,
+    6919,
+    6925,
+    6929,
+    6937,
+    6940,
+    6942,
+    6959,
+    6960,
+    6962,
+    6964,
+    6969,
+    6972,
+    6973,
+    6977,
+    6979,
+    6988,
+    6989,
+    6996,
+    7000,
+    7003,
+    7004,
+    7006,
+    7012,
+    7021,
+    7022,
+    7025,
+    7032,
+    7041,
+    7042,
+    7044,
+    7045,
+    7046,
+    7051,
+    7055,
+    7057,
+    7065,
+    7069,
+    7071,
+    7079,
+    7080,
+    7084,
+    7088,
+    7089,
+    7096,
+    7107,
+    7108,
+    7109,
+    7111,
+    7112,
+    7113,
+    7131,
+    7133,
+    7136,
+    7160,
+    7163,
+    7164,
+    7172,
+    7173,
+    7182,
+    7183,
+    7185,
+    7188,
+    7192,
+    7197,
+    7198,
+    7200,
+    7201,
+    7204,
+    7208,
+    7214,
+    7221,
+    7224,
+    7227,
+    7229,
+    7239,
+    7242,
+    7248,
+    7249,
+    7253,
+    7254,
+    7257,
+    7258,
+    7262,
+    7263,
+    7266,
+    7271,
+    7273,
+    7274,
+    7286,
+    7289,
+    7295,
+    7298,
+    7299,
+    7304,
+    7310,
+    7314,
+    7317,
+    7318,
+    7322,
+    7324,
+    7327,
+    7329,
+    7332,
+    7342,
+    7346,
+    7348,
+    7352,
+    7353,
+    7358,
+    7359,
+    7360,
+    7366,
+    7367,
+    7370,
+    7376,
+    7384,
+    7387,
+    7389,
+    7393,
+    7402,
+    7403,
+    7421,
+    7432,
+    7434,
+    7437,
+    7444,
+    7450,
+    7459,
+    7460,
+    7468,
+    7470,
+    7474,
+    7479,
+    7483,
+    7486,
+    7494,
+    7498,
+    7499,
+    7507,
+    7514,
+    7515,
+    7526,
+    7534,
+    7537,
+    7543,
+    7544,
+    7545,
+    7552,
+    7557,
+    7559,
+    7560,
+    7564,
+    7567,
+    7568,
+    7569,
+    7571,
+    7580,
+    7581,
+    7583,
+    7587,
+    7591,
+    7600,
+    7603,
+    7607,
+    7613,
+    7615,
+    7616,
+    7617,
+    7618,
+    7634,
+    7635,
+    7636,
+    7642,
+    7643,
+    7649,
+    7655,
+    7661,
+    7666,
+    7672,
+    7682,
+    7685,
+    7701,
+    7724,
+    7725,
+    7726,
+    7727,
+    7729,
+    7730,
+    7731,
+    7735,
+    7738,
+    7741,
+    7744,
+    7745,
+    7747,
+    7774,
+    7788,
+    7791,
+    7809,
+    7810,
+    7818,
+    7821,
+    7825,
+    7831,
+    7832,
+    7835,
+    7839,
+    7842,
+    7852,
+    7856,
+    7858,
+    7860,
+    7873,
+    7876,
+    7878,
+    7886,
+    7887,
+    7890,
+    7892,
+    7897,
+    7898,
+    7904,
+    7917,
+    7920,
+    7921,
+    7929,
+    7934,
+    7935,
+    7936,
+    7939,
+    7943,
+    7946,
+    7947,
+    7948,
+    7949,
+    7984,
+    7986,
+    7987,
+    7988,
+    7990,
+    7999,
+    8001,
+    8012,
+    8019,
+    8023,
+    8024,
+    8027,
+    8029,
+    8030,
+    8032,
+    8034,
+    8039,
+    8041,
+    8042,
+    8046,
+    8049,
+    8054,
+    8055,
+    8063,
+    8082,
+    8095,
+    8104,
+    8122,
+    8131,
+    8147,
+    8148,
+    8153,
+    8156,
+    8159,
+    8161,
+    8162,
+    8163,
+    8171,
+    8178,
+    8179,
+    8180,
+    8183,
+    8195,
+    8199,
+    8200,
+    8208,
+    8210,
+    8213,
+    8215,
+    8216,
+    8227,
+    8228,
+    8237,
+    8253,
+    8256,
+    8257,
+    8266,
+    8267,
+    8269,
+    8274,
+    8292,
+    8293,
+    8294,
+    8299,
+    8305,
+    8307,
+    8309,
+    8314,
+    8320,
+    8322,
+    8330,
+    8332,
+    8341,
+    8354,
+    8361,
+    8366,
+    8370,
+    8377,
+    8382,
+    8386,
+    8393,
+    8396,
+    8400,
+    8402,
+    8406,
+    8415,
+    8418,
+    8421,
+    8422,
+    8425,
+    8428,
+    8429,
+    8431,
+    8438,
+    8440,
+    8445,
+    8446,
+    8447,
+    8448,
+    8449,
+    8459,
+    8466,
+    8475,
+    8476,
+    8483,
+    8484,
+    8485,
+    8487,
+    8494,
+    8498,
+    8503,
+    8511,
+    8518,
+    8526,
+    8538,
+    8539,
+    8542,
+    8553,
+    8561,
+    8563,
+    8564,
+    8573,
+    8579,
+    8587,
+    8588,
+    8593,
+    8598,
+    8602,
+    8603,
+    8607,
+    8611,
+    8617,
+    8618,
+    8625,
+    8641,
+    8645,
+    8654,
+    8656,
+    8657,
+    8662,
+    8668,
+    8669,
+    8670,
+    8675,
+    8676,
+    8680,
+    8681,
+    8682,
+    8688,
+    8690,
+    8695,
+    8701,
+    8711,
+    8712,
+    8714,
+    8717,
+    8718,
+    8721,
+    8728,
+    8734,
+    8740,
+    8745,
+    8747,
+    8753,
+    8757,
+    8763,
+    8767,
+    8770,
+    8776,
+    8783,
+    8784,
+    8785,
+    8786,
+    8795,
+    8801,
+    8802,
+    8803,
+    8810,
+    8817,
+    8819,
+    8820,
+    8821,
+    8824,
+    8826,
+    8840,
+    8841,
+    8845,
+    8865,
+    8866,
+    8874,
+    8876,
+    8877,
+    8879,
+    8880,
+    8884,
+    8889,
+    8890,
+    8893,
+    8900,
+    8902,
+    8910,
+    8912,
+    8916,
+    8918,
+    8921,
+    8929,
+    8938,
+    8942,
+    8946,
+    8948,
+    8957,
+    8960,
+    8968,
+    8969,
+    8972,
+    8973,
+    8975,
+    8987,
+    8989,
+    8992,
+    8996,
+    9002,
+    9012,
+    9015,
+    9023,
+    9029,
+    9031,
+    9041,
+    9055,
+    9056,
+    9064,
+    9070,
+    9071,
+    9076,
+    9086,
+    9087,
+    9094,
+    9111,
+    9115,
+    9118,
+    9120,
+    9121,
+    9127,
+    9132,
+    9133,
+    9136,
+    9137,
+    9138,
+    9152,
+    9157,
+    9163,
+    9168,
+    9171,
+    9173,
+    9174,
+    9176,
+    9181,
+    9190,
+    9192,
+    9199,
+    9207,
+    9210,
+    9212,
+    9217,
+    9229,
+    9237,
+    9239,
+    9242,
+    9243,
+    9244,
+    9251,
+    9253,
+    9261,
+    9264,
+    9265,
+    9268,
+    9277,
+    9281,
+    9282,
+    9286,
+    9287,
+    9294,
+    9295,
+    9299,
+    9301,
+    9302,
+    9312,
+    9314,
+    9315,
+    9321,
+    9330,
+    9339,
+    9340,
+    9342,
+    9344,
+    9351,
+    9355,
+    9356,
+    9364,
+    9367,
+    9373,
+    9377,
+    9378,
+    9383,
+    9387,
+    9391,
+    9393,
+    9394,
+    9397,
+    9399,
+    9406,
+    9407,
+    9411,
+    9412,
+    9414,
+    9415,
+    9419,
+    9426,
+    9441,
+    9460,
+    9461,
+    9471,
+    9472,
+    9478,
+    9481,
+    9484,
+    9485,
+    9487,
+    9489,
+    9490,
+    9497,
+    9499,
+    9501,
+    9502,
+    9504,
+    9513,
+    9519,
+    9520,
+    9525,
+    9526,
+    9527,
+    9528,
+    9532,
+    9533,
+    9534,
+    9542,
+    9552,
+    9558,
+    9565,
+    9579,
+    9580,
+    9582,
+    9595,
+    9602,
+    9603,
+    9604,
+    9609,
+    9618,
+    9619,
+    9621,
+    9622,
+    9625,
+    9634,
+    9641,
+    9643,
+    9650,
+    9658,
+    9663,
+    9668,
+    9676,
+    9680,
+    9682,
+    9686,
+    9687,
+    9688,
+    9691,
+    9698,
+    9706,
+    9709,
+    9717,
+    9719,
+    9722,
+    9732,
+    9735,
+    9747,
+    9749,
+    9753,
+    9770,
+    9774,
+    9783,
+    9784,
+    9787,
+    9792,
+    9813,
+    9814,
+    9818,
+    9825,
+    9828,
+    9833,
+    9835,
+    9839,
+    9847,
+    9850,
+    9856,
+    9857,
+    9862,
+    9871,
+    9879,
+    9882,
+    9883,
+    9887,
+    9888,
+    9894,
+    9897,
+    9898,
+    9902,
+    9909,
+    9910,
+    9929,
+    9938,
+    9945,
+    9948,
+    9950,
+    9952,
+    9953,
+    9956,
+    9957,
+    9963,
+    9966,
+    9973,
+    9979,
+    9986,
+    9987,
+    9988,
+    9992,
+    9999
+  ],
+  "interpretation": "All remaining OptDigits images with the archived exact-raster exclusions. No OptDigits rows remain for digit 6. MNIST is an independently hash-disjoint cross-source panel, with additional distinct reservations for E2 or E4 if reached."
+}

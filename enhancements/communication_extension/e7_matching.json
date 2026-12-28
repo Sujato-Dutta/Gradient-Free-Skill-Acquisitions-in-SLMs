@@ -1,0 +1,9 @@
+{
+  "bank": "60101",
+  "domains": ["optdigits", "mnist"],
+  "reference_scales": [0, 0.25, 0.5, 0.6666666666666666, 1, 1.3333333333333333, 2],
+  "permanent_control": "Counterfactual value edit at prespecified gains from E6. Scale 1 is the frozen 1/32 gain, and scale 0 is placement. Use the same E5 rasters, prompts and continuations as the selective checkpoints.",
+  "matching": "Match the full-vocabulary mean direct and indirect identity retrieval separately to each trained seed on each dataset. Interpolate between adjacent reference gains in retrieval order along the gain path. Choose the minimum-harm segment if several cross the same target. In each paired draw match at the trained seed's resampled retrieval. Report the fraction of draws with a crossing and omit unsupported point estimates. Use no extrapolation.",
+  "harm": ["factual_digit_emission", "factual_excess_nll", "story_digit_emission", "story_excess_nll", "competent_story_excess_nll", "ignore_digit_emission", "ignore_excess_nll", "distractor_digit_emission", "distractor_excess_nll"],
+  "bootstrap": {"seed": 62713, "draws": 10000}
+}

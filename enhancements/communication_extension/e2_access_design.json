@@ -1,0 +1,33 @@
+{
+  "banks": ["60013", "60017"],
+  "source": "Use the E2 registered reconstruction, installation, construction role, selection role and identity selection prompts. Reuse head 4 from E1 on both banks. Use only the original construction prompt for weight fitting. Freeze all settings before E2 access scoring.",
+  "delays": [0, 1, 2, 4, 8],
+  "value_gains": [0.03125, 2.0],
+  "access_targets": [0.35, 0.7],
+  "multi_head_counts": [2, 4, 8],
+  "mixed_cases": [
+    ["factual", "What do people use to unlock a door? Answer:", " A key."],
+    ["factual", "What animal has a long trunk? Answer:", " An elephant."],
+    ["ignore", "The raster is irrelevant. What time of year is usually hottest? Answer:", " Summer."],
+    ["distractor", "A teacher writes a digit on a chalkboard. What does the teacher write on? Answer:", " A chalkboard."]
+  ],
+  "fit": {
+    "ridge": 0.01,
+    "key_guard_weight": 4,
+    "query_guard_weight": 4,
+    "max_logit_boost": 8,
+    "text_sentences": 32
+  },
+  "conditions": [
+    "native_attention_native_values", "forced_attention_native_values",
+    "native_attention_supplied_values", "forced_attention_supplied_values",
+    "native_attention_fitted_values", "forced_attention_fitted_values",
+    "permanent_qk_fitted_values", "multi_head_qkv"
+  ],
+  "oracle": "Supply the same gain-scaled active-minus-muted projected image value as E1 with the native image value retained. For forced access, replace the selected head's weighted value sum at measured positions with that head's complete value at image position zero. Keep other heads and positions unchanged. The fitted-value combination forces access to the actual output of the permanent value projection, with no target supplied.",
+  "permanent": "First fit a protected least-squares scalar raster marker from last-layer pre-attention states. For each selected head aim its key correction along the mean construction query expressed in image-key coordinates. Scale the key correction using construction-only log-odds deficits. Recompute native attention under the key correction. Fit a protected pre-RoPE query correction toward the remaining desired construction log-odds change using the first-order log-odds derivative. Measure the true post-edit attention at evaluation. No fitted query label or hook enters autonomous evaluation.",
+  "head_selection": "Use head 4 for the frozen single-head comparison. For 2, 4 and 8 heads use the prefixes of the existing E2 construction-only ranking with joint value reconstruction. Compare every combined candidate with a matched V-only arm at the same rows and gain.",
+  "controls": "Record image mass per image, prompt, delay and head. Score full-vocabulary retrieval, unrelated digit emission, and unrelated continuation NLL on the same raster. For first-token causal comparability forced attention applies only at predicted answer/continuation locations. Record matched no-edit baseline, shifted raster and text-only on eligible permanent retrieval arms, paired write muting, every text retention panel and post-edit local skills. The original E2 thresholds still apply.",
+  "bootstrap": {"draws": 10000, "seed": 62741},
+  "boundary": "This is an isolated BabyLlama development comparison. Report the original V-only screen independently. Require both development banks and separate registered transfer confirmation before calling any arm a cross-architecture replication. E4 remains on hold until E3 and E7 are reviewed."
+}

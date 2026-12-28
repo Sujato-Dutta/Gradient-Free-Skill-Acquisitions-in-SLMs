@@ -1,0 +1,130 @@
+{
+  "bank": "60101",
+  "design_sha256": "6ab9659480bcd319c87f6dad41b73b003d7b0362497e43ebbd5ea19528a2fb9d",
+  "chosen_method": "selective_QV",
+  "chosen_checkpoint": {
+    "seed": 62721,
+    "retrieval": 0.5327777777777778,
+    "excess_nll": 0.09704873141120451,
+    "edited_parameters": 73728,
+    "checkpoint": "e7_60101_selective_QV_62721.pt",
+    "sha256": "d59420786a48eb8f1ef493a5391a7a20d86d250539c8403bc70ac097e91e5e21"
+  },
+  "rule": "Rank the method by the registered E7 development objective averaged over the three fixed seeds. Use the first predesignated seed for the single-checkpoint causal comparison, and evaluate all seeds for the full E7 performance comparison.",
+  "methods": {
+    "selective_V": {
+      "seed_mean_retrieval": 0.5276851851851853,
+      "seed_mean_excess_nll": 1.2650580717847237,
+      "first_seed": {
+        "seed": 62721,
+        "retrieval": 0.5347222222222222,
+        "excess_nll": 1.3824487106472834,
+        "edited_parameters": 36864,
+        "checkpoint": "e7_60101_selective_V_62721.pt",
+        "sha256": "2e1fca9717787175c3995e8c7e5749d0fd2aeaf5db3c4cda186c850338c8d26d"
+      },
+      "all_seeds": [
+        {
+          "seed": 62721,
+          "retrieval": 0.5347222222222222,
+          "excess_nll": 1.3824487106472834,
+          "edited_parameters": 36864,
+          "checkpoint": "e7_60101_selective_V_62721.pt",
+          "sha256": "2e1fca9717787175c3995e8c7e5749d0fd2aeaf5db3c4cda186c850338c8d26d"
+        },
+        {
+          "seed": 62722,
+          "retrieval": 0.5475,
+          "excess_nll": 1.3693019736046885,
+          "edited_parameters": 36864,
+          "checkpoint": "e7_60101_selective_V_62722.pt",
+          "sha256": "acc42201a6d5ba230b7d6dc50e165c2f85c9f84471f9e2105e64a363cf79a7ad"
+        },
+        {
+          "seed": 62723,
+          "retrieval": 0.5008333333333334,
+          "excess_nll": 1.0434235311021993,
+          "edited_parameters": 36864,
+          "checkpoint": "e7_60101_selective_V_62723.pt",
+          "sha256": "3c89e363c1ce6b206d2eea266f3d48166cf42045112f34b76feabcb34cfc6249"
+        }
+      ]
+    },
+    "selective_QV": {
+      "seed_mean_retrieval": 0.5730555555555555,
+      "seed_mean_excess_nll": 0.08960837008906353,
+      "first_seed": {
+        "seed": 62721,
+        "retrieval": 0.5327777777777778,
+        "excess_nll": 0.09704873141120451,
+        "edited_parameters": 73728,
+        "checkpoint": "e7_60101_selective_QV_62721.pt",
+        "sha256": "d59420786a48eb8f1ef493a5391a7a20d86d250539c8403bc70ac097e91e5e21"
+      },
+      "all_seeds": [
+        {
+          "seed": 62721,
+          "retrieval": 0.5327777777777778,
+          "excess_nll": 0.09704873141120451,
+          "edited_parameters": 73728,
+          "checkpoint": "e7_60101_selective_QV_62721.pt",
+          "sha256": "d59420786a48eb8f1ef493a5391a7a20d86d250539c8403bc70ac097e91e5e21"
+        },
+        {
+          "seed": 62722,
+          "retrieval": 0.6266666666666667,
+          "excess_nll": 0.12457343643786878,
+          "edited_parameters": 73728,
+          "checkpoint": "e7_60101_selective_QV_62722.pt",
+          "sha256": "03ac546aca985e406c5b83ccda4e9213bded815158085146cd6b1aec56063738"
+        },
+        {
+          "seed": 62723,
+          "retrieval": 0.5597222222222222,
+          "excess_nll": 0.04720294241811729,
+          "edited_parameters": 73728,
+          "checkpoint": "e7_60101_selective_QV_62723.pt",
+          "sha256": "5419ccb7b72411d7a598d9a6ca9d4c376b1fcdecab6b572ae67032c99e3badc6"
+        }
+      ]
+    },
+    "selective_QKV": {
+      "seed_mean_retrieval": 0.5264814814814814,
+      "seed_mean_excess_nll": 0.18059928744447026,
+      "first_seed": {
+        "seed": 62721,
+        "retrieval": 0.6311111111111111,
+        "excess_nll": 0.27207791571523643,
+        "edited_parameters": 110592,
+        "checkpoint": "e7_60101_selective_QKV_62721.pt",
+        "sha256": "a452b9a520b4618c43922beb693014ec529999de3be6c54a037eaad3dd8c9fae"
+      },
+      "all_seeds": [
+        {
+          "seed": 62721,
+          "retrieval": 0.6311111111111111,
+          "excess_nll": 0.27207791571523643,
+          "edited_parameters": 110592,
+          "checkpoint": "e7_60101_selective_QKV_62721.pt",
+          "sha256": "a452b9a520b4618c43922beb693014ec529999de3be6c54a037eaad3dd8c9fae"
+        },
+        {
+          "seed": 62722,
+          "retrieval": 0.5325,
+          "excess_nll": 0.24682900484870451,
+          "edited_parameters": 110592,
+          "checkpoint": "e7_60101_selective_QKV_62722.pt",
+          "sha256": "27c2ab4b6370700d054a539af8269eb262081ef2ac78423a2e56fb2fb7829d3b"
+        },
+        {
+          "seed": 62723,
+          "retrieval": 0.41583333333333333,
+          "excess_nll": 0.02289094176946982,
+          "edited_parameters": 110592,
+          "checkpoint": "e7_60101_selective_QKV_62723.pt",
+          "sha256": "4b15f946095c47394275e21c45efa7adf2dde5a27abe21774cabca5c823bc20b"
+        }
+      ]
+    }
+  }
+}

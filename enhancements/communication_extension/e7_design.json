@@ -1,0 +1,17 @@
+{
+  "source": "Frozen counterfactual calibration at gain 1/32 and the E3 construction and selection data roles. Baselines use the same decoder, source classifier, and train/evaluation roles. The old-objective control receives the construction code target and protection moment. Selective arms receive gold retrieval targets and placement distributions on the same construction raster source with task prompts.",
+  "seeds": [62721, 62722, 62723],
+  "methods": {"analytical_V": "v", "adamw_existing_V": "v", "selective_V": "v", "selective_QV": "qv", "selective_QKV": "qkv"},
+  "selective": {
+    "steps": 480,
+    "save_at": [120, 240, 480],
+    "rate": [0.0001, 0.0003],
+    "kl_weight_sets": [[1, 1, 1], [4, 2, 2]],
+    "batch_images": 8,
+    "grad_clip": 1.0,
+    "initialization": "Initialize V to the same frozen counterfactual delta and any editable Q/K rows to zero delta. No previous E5 outputs participate.",
+    "dev_rank": "Use relevance retrieval and unrelated continuation on all E3 selection families, positions and rasters. Rank first by whether retrieval reaches 50%, then by lowest unrelated continuation excess NLL among eligible candidates, then by greater retrieval and total training steps. For wholly ineligible sweeps use greatest development retrieval, then least excess NLL."
+  },
+  "controls": "Evaluate all retained settings on the fixed E5 suite at matched measured retrieval. Test local digit, garment and dot accuracy and pure-text retention within each bank. Do not compare across Q/K/V budgets without reporting editable parameter counts.",
+  "training_budget": "CPU pilot measures runtime with no alteration to optimizer settings. Start any GPU launch only if the pilot duration requires it and remaining aggregate and E7 allocations are confirmed."
+}

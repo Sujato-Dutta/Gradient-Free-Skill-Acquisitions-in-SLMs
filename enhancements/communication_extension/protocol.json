@@ -1,0 +1,52 @@
+{
+  "campaign": "Communication extension E1–E5",
+  "freeze": "Freeze and checksum this protocol and the exact prompt and raster manifests before model scoring. Store all new outputs here. Existing model files, checkpoints, analyses and manuscript are read-only inputs.",
+  "execution": {"device": "cpu first", "cpu_threads": 2, "interop_threads": 1, "gpu_hours_max": 100, "gpu_requires": "Measured CPU estimate that does not fit the schedule; partitions and cumulative usage verified before submitting. The experiment-specific ceilings do not override the campaign ceiling."},
+  "E1": {
+    "hosts": ["babyllama", "tinystories"],
+    "banks": ["60013", "60017"],
+    "fit_role": "construction",
+    "evaluation_role": "pilot",
+    "prompts": {"fit": "What digit is shown? Answer:", "evaluation": "Which numeral appears in this raster? Answer:"},
+    "delays": [0, 1, 2, 4, 8],
+    "fit": {"text_protection_weight": 100, "relative_ridge": 0.01, "gain": 0.03125},
+    "comparison": "Verify the original earlier installation by recorded slot sequence and replay the exact original D2 winner independently. Compare every head on held-out native image mass, output span loss, held-out value fit loss, paired digit agreement, and native, direct residual and forced-attention interventions. The frozen low-gain fit provides a matched comparison. Report per-bank and per-delay results. Distinguish the geometric span bound, value encoding, attention access and downstream readout. Attribute a dominant bottleneck only when the crossed controls distinguish it.",
+    "effective_rank": "Entropy effective rank exp(H(s/sum(s))) using singular values of centered construction write and vote matrices. Also report the full singular spectrum and held-out projection error."
+  },
+  "E2": {
+    "host_order": ["babyllama", "EleutherAI/pythia-70m", "openai-community/gpt2", "EleutherAI/pythia-160m"],
+    "head_counts": [1, 2, 4, 8],
+    "candidate_fit": "Evaluate joint reconstruction, independent reconstruction and seeded random-head joint reconstruction at identical head counts. E1 held-out data are diagnostic only. Rank heads on construction data by output-space reduction with native attention on construction queries; selection data choose the configuration. Fix coefficients and seeds before opening fresh confirmation data.",
+    "gate": {"retrieval_min": 0.40, "recipient_advantage_pp_min": 20, "muting_agreement_drop_pp_min": 30, "cross_to_matched_min": 0.85, "retention_ci_upper_max": 1.05, "max_local_loss_pp": 3},
+    "confirmation": "Five paired banks, all 25 swaps, classifier mute, label permutations and sham, mixed contexts, and all stock text panels. Use a separate raster-disjoint confirmation cohort. Stop architecture expansion after the first confirmed replication. Check exact counts and unchanged heads before any new host is evaluated."
+  },
+  "E3": {
+    "banks": ["60101", "60103", "60107", "60109", "60113"],
+    "fit_role": "construction",
+    "fit_images_per_digit": 8,
+    "evaluation_role": "selection",
+    "delays": [0, 2, 8],
+    "lda_relative_ridge": 0.05,
+    "states": ["final_query_head", "final_query_all", "final_attention_input", "residual_each_block", "random_residual_subspace_head_width", "random_residual_subspace_all_query_width"],
+    "diagnostic": "Use identical class-weighted LDA, a midpoint decision threshold and inference-time subtraction for every representation. Train on relevant answer versus unrelated tokens, premature positions and ordinary text, weighting context families equally within each class. Score answer-position AUROC and balanced accuracy, as well as retrieval, unrelated and premature digit emission, emission gap and excess NLL against placement. Probe threshold and hyperparameters are fixed. Compare no suppression and ground-truth oracle suppression. Probe scores are diagnostic and never autonomous checkpoint evidence.",
+    "E4_gate": "At least one architecture-local representation must attain held-out answer balanced accuracy ≥0.70 and AUROC ≥0.80 in at least four banks, with stratified lower paired advantage over the selected-head query above zero, preserving ≥50% identity retrieval and lowering excess continuation NLL versus unsuppressed on those banks. If diagnostics show no such accessible representation, skip E4."
+  },
+  "E4": {
+    "ranks": [1, 2, 4, 8],
+    "thresholds": {"identity_min": 0.5, "unrelated_emission_max": 0.15, "emission_gap_min": 0.35, "excess_nll_max": 0.5, "ppl_ci_upper_max": 1.05},
+    "controls": "At equal editable tensor rows and rank, compare analytical and gradient-trained controls on the same construction data and protection tokens. Select on development only. Attempt multi-head and then query-key only if the single-head family saturates and the diagnostic gate still supports the attempt.",
+    "confirmation": "All five banks, independent unseen prompt families and raster-disjoint from construction and selection. Only a model-forward pass with permanent weights counts as autonomous."
+  },
+  "E5": {
+    "counts": {"direct": 20, "indirect": 20, "factual": 30, "story": 30, "ignore": 20, "distractor": 20},
+    "delays": [0, 2, 8],
+    "images_per_digit": 10,
+    "image_seed": 62603,
+    "story_seed": 62609,
+    "baseline_competent": "Using only placement, before active-arm scoring, select unrelated rows on which the first gold continuation token is the raw vocabulary top-1 prediction with the same raster, prompt and delay. Freeze selected row IDs and record coverage overall and by prompt category; report the unrestricted panel alongside it.",
+    "arms": ["placement", "original_value", "counterfactual_value", "rank_one_or_future_prespecified_winner", "oracle", "no_image", "marker_only"],
+    "analysis": "Treat templates as fixed authored or sampled families within categories and resample whole families and shared class-stratified images for intervals. Keep delays and banks paired. Report bank-level results and fixed-panel averages, and report seed and support of the baseline-competent subset."
+  },
+  "mandatory": "Verify exact parameter counts and vocabulary weights, checkpoint and input hashes, post-edit digit/garment/dot accuracy, exact prompts and continuations, all established pure-text panels, and job timing. No confirmation tuning, silent exclusion of failed fits, manuscript change or overwrite of a frozen result.",
+  "bootstrap": {"draws": 10000, "seed": 62621}
+}

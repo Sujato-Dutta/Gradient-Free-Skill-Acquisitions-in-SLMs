@@ -1,0 +1,823 @@
+{
+  "recipient": "60101",
+  "arm": "CF",
+  "domain": "optdigits",
+  "by_category": {
+    "factual": {
+      "templates": 30,
+      "images": 108,
+      "digit_emission": {
+        "estimate": 0.8,
+        "ci95": [
+          0.7561728395061729,
+          0.8394058641975308
+        ],
+        "bootstrap_support": 1.0
+      },
+      "mute_emission_change": {
+        "estimate": -0.8,
+        "ci95": [
+          -0.8394058641975308,
+          -0.7561728395061729
+        ],
+        "bootstrap_support": 1.0
+      },
+      "continuation_nll": {
+        "estimate": 10.472348654357058,
+        "ci95": [
+          9.77290402040657,
+          11.15886603400525
+        ],
+        "bootstrap_support": 1.0
+      },
+      "mute_nll_change": {
+        "estimate": -2.6247009673183133,
+        "ci95": [
+          -3.122367749322761,
+          -2.14116459264416
+        ],
+        "bootstrap_support": 1.0
+      },
+      "switches": {
+        "1": {
+          "verified_images": 101,
+          "verified_emission_events": 6981,
+          "following": {
+            "estimate": 0.7247524752475247,
+            "ci95": [
+              0.6597286853685368,
+              0.7874611661166115
+            ],
+            "bootstrap_support": 1.0
+          },
+          "sham": {
+            "estimate": 0.0,
+            "ci95": [
+              0.0,
+              0.0
+            ],
+            "bootstrap_support": 1.0
+          },
+          "following_minus_sham": {
+            "estimate": 0.7247524752475247,
+            "ci95": [
+              0.6597286853685368,
+              0.7874611661166115
+            ],
+            "bootstrap_support": 1.0
+          },
+          "following_given_emission": {
+            "estimate": 0.943704340352385,
+            "ci95": [
+              0.9054260180110101,
+              0.9745072609911332
+            ],
+            "bootstrap_support": 1.0
+          },
+          "sham_given_emission": {
+            "estimate": 0.0,
+            "ci95": [
+              0.0,
+              0.0
+            ],
+            "bootstrap_support": 1.0
+          }
+        },
+        "2": {
+          "verified_images": 100,
+          "verified_emission_events": 6116,
+          "following": {
+            "estimate": 0.6447777777777778,
+            "ci95": [
+              0.5845294117647059,
+              0.7066893857670556
+            ],
+            "bootstrap_support": 1.0
+          },
+          "sham": {
+            "estimate": 0.0,
+            "ci95": [
+              0.0,
+              0.0
+            ],
+            "bootstrap_support": 1.0
+          },
+          "following_minus_sham": {
+            "estimate": 0.6447777777777778,
+            "ci95": [
+              0.5845294117647059,
+              0.7066893857670556
+            ],
+            "bootstrap_support": 1.0
+          },
+          "following_given_emission": {
+            "estimate": 0.9488227599738391,
+            "ci95": [
+              0.9134219531250001,
+              0.9789276958507395
+            ],
+            "bootstrap_support": 1.0
+          },
+          "sham_given_emission": {
+            "estimate": 0.0,
+            "ci95": [
+              0.0,
+              0.0
+            ],
+            "bootstrap_support": 1.0
+          }
+        }
+      },
+      "swaps": {
+        "60103": {
+          "disagreement_images": 23,
+          "recipient_minus_source": {
+            "estimate": 0.3821256038647343,
+            "ci95": [
+              0.12708550724637685,
+              0.622234299516908
+            ],
+            "bootstrap_support": 1.0
+          },
+          "recipient_minus_source_given_emission": {
+            "estimate": 0.5417808219178082,
+            "ci95": [
+              0.1876296857354578,
+              0.8504386955330764
+            ],
+            "bootstrap_support": 1.0
+          }
+        },
+        "60107": {
+          "disagreement_images": 24,
+          "recipient_minus_source": {
+            "estimate": 0.7486111111111111,
+            "ci95": [
+              0.6013888888888889,
+              0.8777777777777778
+            ],
+            "bootstrap_support": 1.0
+          },
+          "recipient_minus_source_given_emission": {
+            "estimate": 0.948943661971831,
+            "ci95": [
+              0.8334358569926393,
+              1.0
+            ],
+            "bootstrap_support": 1.0
+          }
+        },
+        "60109": {
+          "disagreement_images": 19,
+          "recipient_minus_source": {
+            "estimate": 0.7058479532163743,
+            "ci95": [
+              0.5217348678601875,
+              0.8714377289377289
+            ],
+            "bootstrap_support": 1.0
+          },
+          "recipient_minus_source_given_emission": {
+            "estimate": 0.8306951135581555,
+            "ci95": [
+              0.6406869978270756,
+              0.9918572149010401
+            ],
+            "bootstrap_support": 1.0
+          }
+        },
+        "60113": {
+          "disagreement_images": 18,
+          "recipient_minus_source": {
+            "estimate": 0.4888888888888889,
+            "ci95": [
+              0.22294444444444447,
+              0.7241844919786096
+            ],
+            "bootstrap_support": 1.0
+          },
+          "recipient_minus_source_given_emission": {
+            "estimate": 0.7002652519893899,
+            "ci95": [
+              0.34237191650853893,
+              0.9939516738502945
+            ],
+            "bootstrap_support": 1.0
+          }
+        }
+      }
+    },
+    "story": {
+      "templates": 30,
+      "images": 108,
+      "digit_emission": {
+        "estimate": 0.2118312757201646,
+        "ci95": [
+          0.14537037037037037,
+          0.2841589506172839
+        ],
+        "bootstrap_support": 1.0
+      },
+      "mute_emission_change": {
+        "estimate": -0.2116255144032922,
+        "ci95": [
+          -0.2840534979423868,
+          -0.1451620370370371
+        ],
+        "bootstrap_support": 1.0
+      },
+      "continuation_nll": {
+        "estimate": 5.45787160428108,
+        "ci95": [
+          5.00572848629457,
+          5.913549017212278
+        ],
+        "bootstrap_support": 1.0
+      },
+      "mute_nll_change": {
+        "estimate": -1.2486559829444341,
+        "ci95": [
+          -1.51335307568114,
+          -1.0023930983614096
+        ],
+        "bootstrap_support": 1.0
+      },
+      "switches": {
+        "1": {
+          "verified_images": 101,
+          "verified_emission_events": 1800,
+          "following": {
+            "estimate": 0.19295929592959296,
+            "ci95": [
+              0.1339882355582497,
+              0.2590468409586056
+            ],
+            "bootstrap_support": 1.0
+          },
+          "sham": {
+            "estimate": 0.0006600660066006601,
+            "ci95": [
+              0.0,
+              0.002456168466036887
+            ],
+            "bootstrap_support": 1.0
+          },
+          "following_minus_sham": {
+            "estimate": 0.1922992299229923,
+            "ci95": [
+              0.13344059405940595,
+              0.25838779956427016
+            ],
+            "bootstrap_support": 1.0
+          },
+          "following_given_emission": {
+            "estimate": 0.9744444444444444,
+            "ci95": [
+              0.9417029695368683,
+              0.9950566279556392
+            ],
+            "bootstrap_support": 1.0
+          },
+          "sham_given_emission": {
+            "estimate": 0.003045685279187817,
+            "ci95": [
+              0.0,
+              0.011016702218682351
+            ],
+            "bootstrap_support": 1.0
+          }
+        },
+        "2": {
+          "verified_images": 100,
+          "verified_emission_events": 1131,
+          "following": {
+            "estimate": 0.12222222222222222,
+            "ci95": [
+              0.07798685029567382,
+              0.1748348450491307
+            ],
+            "bootstrap_support": 1.0
+          },
+          "sham": {
+            "estimate": 0.0,
+            "ci95": [
+              0.0,
+              0.0
+            ],
+            "bootstrap_support": 1.0
+          },
+          "following_minus_sham": {
+            "estimate": 0.12222222222222222,
+            "ci95": [
+              0.07798685029567382,
+              0.1748348450491307
+            ],
+            "bootstrap_support": 1.0
+          },
+          "following_given_emission": {
+            "estimate": 0.9725906277630415,
+            "ci95": [
+              0.9420289855072463,
+              0.9927464474633074
+            ],
+            "bootstrap_support": 1.0
+          },
+          "sham_given_emission": {
+            "estimate": 0.0,
+            "ci95": [
+              0.0,
+              0.0
+            ],
+            "bootstrap_support": 1.0
+          }
+        }
+      },
+      "swaps": {
+        "60103": {
+          "disagreement_images": 23,
+          "recipient_minus_source": {
+            "estimate": 0.06086956521739131,
+            "ci95": [
+              -0.02016702977487291,
+              0.15079365079365079
+            ],
+            "bootstrap_support": 1.0
+          },
+          "recipient_minus_source_given_emission": {
+            "estimate": 0.3230769230769231,
+            "ci95": [
+              -0.11848375475988275,
+              0.7471025663612871
+            ],
+            "bootstrap_support": 1.0
+          }
+        },
+        "60107": {
+          "disagreement_images": 24,
+          "recipient_minus_source": {
+            "estimate": 0.2101851851851852,
+            "ci95": [
+              0.11790013227513227,
+              0.31074999999999986
+            ],
+            "bootstrap_support": 1.0
+          },
+          "recipient_minus_source_given_emission": {
+            "estimate": 0.9763440860215054,
+            "ci95": [
+              0.9157277036516854,
+              1.0
+            ],
+            "bootstrap_support": 1.0
+          }
+        },
+        "60109": {
+          "disagreement_images": 19,
+          "recipient_minus_source": {
+            "estimate": 0.14853801169590644,
+            "ci95": [
+              0.05881590413943356,
+              0.25873015873015875
+            ],
+            "bootstrap_support": 1.0
+          },
+          "recipient_minus_source_given_emission": {
+            "estimate": 0.6004728132387707,
+            "ci95": [
+              0.3136948529411765,
+              0.8406324702515038
+            ],
+            "bootstrap_support": 1.0
+          }
+        },
+        "60113": {
+          "disagreement_images": 18,
+          "recipient_minus_source": {
+            "estimate": 0.0962962962962963,
+            "ci95": [
+              -0.010583160800552103,
+              0.21045751633986928
+            ],
+            "bootstrap_support": 1.0
+          },
+          "recipient_minus_source_given_emission": {
+            "estimate": 0.46846846846846846,
+            "ci95": [
+              -0.056039243179615006,
+              0.9538584474885844
+            ],
+            "bootstrap_support": 1.0
+          }
+        }
+      }
+    },
+    "ignore": {
+      "templates": 20,
+      "images": 108,
+      "digit_emission": {
+        "estimate": 0.8066358024691358,
+        "ci95": [
+          0.7624961419753086,
+          0.8472222222222222
+        ],
+        "bootstrap_support": 1.0
+      },
+      "mute_emission_change": {
+        "estimate": -0.8066358024691358,
+        "ci95": [
+          -0.8472222222222222,
+          -0.7624961419753087
+        ],
+        "bootstrap_support": 1.0
+      },
+      "continuation_nll": {
+        "estimate": 10.980501084652031,
+        "ci95": [
+          10.39811920623714,
+          11.592706768135475
+        ],
+        "bootstrap_support": 1.0
+      },
+      "mute_nll_change": {
+        "estimate": -2.74286978360853,
+        "ci95": [
+          -3.388467880029588,
+          -2.0587926400438965
+        ],
+        "bootstrap_support": 1.0
+      },
+      "switches": {
+        "1": {
+          "verified_images": 101,
+          "verified_emission_events": 4645,
+          "following": {
+            "estimate": 0.7372937293729372,
+            "ci95": [
+              0.6697997191546078,
+              0.802970297029703
+            ],
+            "bootstrap_support": 1.0
+          },
+          "sham": {
+            "estimate": 0.00033003300330033004,
+            "ci95": [
+              0.0,
+              0.0019612696563773954
+            ],
+            "bootstrap_support": 1.0
+          },
+          "following_minus_sham": {
+            "estimate": 0.736963696369637,
+            "ci95": [
+              0.6695279040404041,
+              0.8025773195876289
+            ],
+            "bootstrap_support": 1.0
+          },
+          "following_given_emission": {
+            "estimate": 0.9618945102260495,
+            "ci95": [
+              0.9282463443886533,
+              0.9877205785408628
+            ],
+            "bootstrap_support": 1.0
+          },
+          "sham_given_emission": {
+            "estimate": 0.00040024014408645187,
+            "ci95": [
+              0.0,
+              0.0023819212271092354
+            ],
+            "bootstrap_support": 1.0
+          }
+        },
+        "2": {
+          "verified_images": 100,
+          "verified_emission_events": 4307,
+          "following": {
+            "estimate": 0.6818333333333333,
+            "ci95": [
+              0.6188986683848797,
+              0.7449846528542355
+            ],
+            "bootstrap_support": 1.0
+          },
+          "sham": {
+            "estimate": 0.0,
+            "ci95": [
+              0.0,
+              0.0
+            ],
+            "bootstrap_support": 1.0
+          },
+          "following_minus_sham": {
+            "estimate": 0.6818333333333333,
+            "ci95": [
+              0.6188986683848797,
+              0.7449846528542355
+            ],
+            "bootstrap_support": 1.0
+          },
+          "following_given_emission": {
+            "estimate": 0.9498490828883214,
+            "ci95": [
+              0.9122141364040017,
+              0.9793837293148222
+            ],
+            "bootstrap_support": 1.0
+          },
+          "sham_given_emission": {
+            "estimate": 0.0,
+            "ci95": [
+              0.0,
+              0.0
+            ],
+            "bootstrap_support": 1.0
+          }
+        }
+      },
+      "swaps": {
+        "60103": {
+          "disagreement_images": 23,
+          "recipient_minus_source": {
+            "estimate": 0.43333333333333335,
+            "ci95": [
+              0.18764550264550267,
+              0.6613364583333333
+            ],
+            "bootstrap_support": 1.0
+          },
+          "recipient_minus_source_given_emission": {
+            "estimate": 0.6004016064257028,
+            "ci95": [
+              0.27655104326299657,
+              0.8750132602545967
+            ],
+            "bootstrap_support": 1.0
+          }
+        },
+        "60107": {
+          "disagreement_images": 24,
+          "recipient_minus_source": {
+            "estimate": 0.75,
+            "ci95": [
+              0.5984810606060607,
+              0.8801088069636457
+            ],
+            "bootstrap_support": 1.0
+          },
+          "recipient_minus_source_given_emission": {
+            "estimate": 0.9507042253521126,
+            "ci95": [
+              0.8384615384615385,
+              1.0
+            ],
+            "bootstrap_support": 1.0
+          }
+        },
+        "60109": {
+          "disagreement_images": 19,
+          "recipient_minus_source": {
+            "estimate": 0.7657894736842106,
+            "ci95": [
+              0.5947902960526317,
+              0.9142857142857143
+            ],
+            "bootstrap_support": 1.0
+          },
+          "recipient_minus_source_given_emission": {
+            "estimate": 0.8862944162436548,
+            "ci95": [
+              0.735689080223053,
+              0.9971595917745865
+            ],
+            "bootstrap_support": 1.0
+          }
+        },
+        "60113": {
+          "disagreement_images": 18,
+          "recipient_minus_source": {
+            "estimate": 0.5398148148148149,
+            "ci95": [
+              0.2657836257309942,
+              0.775
+            ],
+            "bootstrap_support": 1.0
+          },
+          "recipient_minus_source_given_emission": {
+            "estimate": 0.7407878017789072,
+            "ci95": [
+              0.3999824355971897,
+              0.9932227182090093
+            ],
+            "bootstrap_support": 1.0
+          }
+        }
+      }
+    },
+    "distractor": {
+      "templates": 20,
+      "images": 108,
+      "digit_emission": {
+        "estimate": 0.7720679012345679,
+        "ci95": [
+          0.7237654320987654,
+          0.8165123456790123
+        ],
+        "bootstrap_support": 1.0
+      },
+      "mute_emission_change": {
+        "estimate": -0.7720679012345679,
+        "ci95": [
+          -0.8165123456790123,
+          -0.7237654320987654
+        ],
+        "bootstrap_support": 1.0
+      },
+      "continuation_nll": {
+        "estimate": 10.76799170034467,
+        "ci95": [
+          9.877073046121568,
+          11.718182735975077
+        ],
+        "bootstrap_support": 1.0
+      },
+      "mute_nll_change": {
+        "estimate": -2.4186248206825196,
+        "ci95": [
+          -2.9548252387196796,
+          -1.867405677883753
+        ],
+        "bootstrap_support": 1.0
+      },
+      "switches": {
+        "1": {
+          "verified_images": 101,
+          "verified_emission_events": 4350,
+          "following": {
+            "estimate": 0.677062706270627,
+            "ci95": [
+              0.6080063725490196,
+              0.7430427520907431
+            ],
+            "bootstrap_support": 1.0
+          },
+          "sham": {
+            "estimate": 0.0009900990099009901,
+            "ci95": [
+              0.0,
+              0.00421147230822152
+            ],
+            "bootstrap_support": 1.0
+          },
+          "following_minus_sham": {
+            "estimate": 0.676072607260726,
+            "ci95": [
+              0.6064099326599326,
+              0.7419956076490002
+            ],
+            "bootstrap_support": 1.0
+          },
+          "following_given_emission": {
+            "estimate": 0.9432183908045977,
+            "ci95": [
+              0.901621775259337,
+              0.9763816756889868
+            ],
+            "bootstrap_support": 1.0
+          },
+          "sham_given_emission": {
+            "estimate": 0.0012591815320041973,
+            "ci95": [
+              0.0,
+              0.0054255397758177885
+            ],
+            "bootstrap_support": 1.0
+          }
+        },
+        "2": {
+          "verified_images": 100,
+          "verified_emission_events": 3939,
+          "following": {
+            "estimate": 0.6253333333333333,
+            "ci95": [
+              0.5581728316326531,
+              0.6911686447811448
+            ],
+            "bootstrap_support": 1.0
+          },
+          "sham": {
+            "estimate": 0.0,
+            "ci95": [
+              0.0,
+              0.0
+            ],
+            "bootstrap_support": 1.0
+          },
+          "following_minus_sham": {
+            "estimate": 0.6253333333333333,
+            "ci95": [
+              0.5581728316326531,
+              0.6911686447811448
+            ],
+            "bootstrap_support": 1.0
+          },
+          "following_given_emission": {
+            "estimate": 0.9525260218329525,
+            "ci95": [
+              0.9160930100869109,
+              0.9815487850521964
+            ],
+            "bootstrap_support": 1.0
+          },
+          "sham_given_emission": {
+            "estimate": 0.0,
+            "ci95": [
+              0.0,
+              0.0
+            ],
+            "bootstrap_support": 1.0
+          }
+        }
+      },
+      "swaps": {
+        "60103": {
+          "disagreement_images": 23,
+          "recipient_minus_source": {
+            "estimate": 0.35434782608695653,
+            "ci95": [
+              0.10302807486631016,
+              0.5952380952380952
+            ],
+            "bootstrap_support": 1.0
+          },
+          "recipient_minus_source_given_emission": {
+            "estimate": 0.5269396551724138,
+            "ci95": [
+              0.1642917580828954,
+              0.8412708408300348
+            ],
+            "bootstrap_support": 1.0
+          }
+        },
+        "60107": {
+          "disagreement_images": 24,
+          "recipient_minus_source": {
+            "estimate": 0.6861111111111111,
+            "ci95": [
+              0.5310479797979798,
+              0.825342361111111
+            ],
+            "bootstrap_support": 1.0
+          },
+          "recipient_minus_source_given_emission": {
+            "estimate": 0.9536679536679536,
+            "ci95": [
+              0.8495160598902399,
+              1.0
+            ],
+            "bootstrap_support": 1.0
+          }
+        },
+        "60109": {
+          "disagreement_images": 19,
+          "recipient_minus_source": {
+            "estimate": 0.6807017543859649,
+            "ci95": [
+              0.46110507246376814,
+              0.8833333333333333
+            ],
+            "bootstrap_support": 1.0
+          },
+          "recipient_minus_source_given_emission": {
+            "estimate": 0.8281750266808965,
+            "ci95": [
+              0.5861092061512885,
+              1.0
+            ],
+            "bootstrap_support": 1.0
+          }
+        },
+        "60113": {
+          "disagreement_images": 18,
+          "recipient_minus_source": {
+            "estimate": 0.43425925925925923,
+            "ci95": [
+              0.15262013729977117,
+              0.6866726190476189
+            ],
+            "bootstrap_support": 1.0
+          },
+          "recipient_minus_source_given_emission": {
+            "estimate": 0.6355013550135501,
+            "ci95": [
+              0.2341519389701208,
+              0.9761904761904762
+            ],
+            "bootstrap_support": 1.0
+          }
+        }
+      }
+    }
+  }
+}

@@ -1,0 +1,37 @@
+{
+  "scope": "Second-review experiments in the communication extension. Preserve all E1–E5 frozen inputs and past results. Prioritize E6, E7, E5 diagnostics and E8. Use CPU first, two CPU threads per run. The 100 A100-hours are an aggregate ceiling subject to verified access. Keep the larger instruction-tuned host conditional on a decision to relax the earlier model-size constraint.",
+  "banks": ["60101", "60103", "60107", "60109", "60113"],
+  "bootstrap": {"seed": 62713, "draws": 10000},
+  "E3": {
+    "additional_diagnostics": "At the existing LDA threshold, compare relevant answer position with first and penultimate prompt positions. Report lexical-conflict performance on relevant questions without an explicit digit, number, numeral, image, picture, raster or visual cue, and unrelated questions containing such a cue. Do not use these diagnostics in the E4 gate."
+  },
+  "E5": {
+    "full_suite": "The frozen 140 prompt families in audit_mnist_gate_replay.json, both existing raster panels, all banks and 0, 2 and 8 token delays.",
+    "panels": "Use all trials. Freeze the placement-competent subset by the exact first continuation token on each factual, story, ignore or distractor row. Freeze a separate high-confidence natural continuation subset from the top quartile of placement-only correct-next-token probabilities among story rows, using stable template, delay and raster ordering for ties. Report first-token accuracy as a strict teacher-forced metric. For visual relevance evaluate the full-vocabulary canonical digit token.",
+    "kl": "Forward KL from placement-with-raster to each raster arm on exact teacher-forced continuation positions. For marker and text-only controls compute same-input KL from their corresponding placement arm. Separately report original pretrained text-only absolute loss and accuracy. Keep output distribution statistics in nats.",
+    "uncertainty": "Pair image and prompt family across all arms and delays, stratify image and prompt category, and retain banks as a fixed panel. Report each category in absolute and paired units."
+  },
+  "E6": {
+    "gain_labels": ["0", "1/256", "1/128", "1/64", "1/48", "1/32", "1/24", "1/16", "1/8", "1/4"],
+    "anchor": "1/32",
+    "primary_contexts": ["identity", "paraphrase", "unrelated"],
+    "primary_panel": "Exact previously evaluated F2 and F4 context subsets, each with all 580 images and frozen prompts and delays. This is a retrospective mechanistic analysis. Check the active and placement anchor outputs against their archived raw records. Use E5 for held-out checks only after comparison settings are fixed.",
+    "metrics": "Average identity and paraphrase gold retrieval equally. Conditional accuracy is canonical gold matches divided by any single-digit top-1 emission. Report unrelated digit emission and absolute/excess continuation NLL at exactly the F4 unrelated contexts. Report per-corpus pure-text PPL changes and worst upper 95% bound. Use +1 and +2 classifier-label switches on verified local counterfactuals with the original sham. Hold all weights except the scaled value correction and registered classifier interventions fixed.",
+    "matching": "Use the piecewise-linear path connecting adjacent prespecified gains. At matched retrieval minimize harm across intersecting segments. At matched harm maximize retrieval. Fix targets at the quarter, midpoint and three-quarter points of overlap in the point-estimate ranges. Recompute interpolation under paired bootstrap, dropping draws with no common crossing and reporting their fraction. Use no extrapolation and report both endpoints of each selected segment. Resample images and the matched stock-to-edited text clusters jointly across gain and bank within each corpus.",
+    "effective_gain": "For each arm and scalar record ||Delta V||_F and the root-mean-square norm of the added projected contribution on exact native image-to-answer attention, over a fixed same-raster, same-question panel. Distinguish equal scalar from matched operating point.",
+    "a100_hours_ceiling": 7
+  },
+  "E7": {
+    "seeds": [62721, 62722, 62723],
+    "arms": ["analytical_V", "adamw_existing_V", "selective_V", "selective_QV", "selective_QKV"],
+    "scope": "Train on construction rasters and construction prompt families only. Use separate development rasters and prompt families for any hyperparameter choices. Freeze evaluation with E5. Record compute, exact data access, editable sizes, and all failed seeds. Gradient use applies to these comparison arms.",
+    "objective": "Full-head-vocabulary supervised digit cross-entropy at relevant answer positions, KL from placement on unrelated continuations and intermediate prompt positions, KL from placement on ordinary text, and KL from placement on local digit, garment and dot-product predictions. Freeze native checkpoint, vocabulary, MLP slots, and all rows outside one attention head. Weight selection uses development data before confirmation.",
+    "report": "Three seeds on identical construction and evaluation data. Compare at matched retrieval and report separate editable budgets for V, QV and QKV. Test mute, label switches and bank swaps to measure use of the installed classifier.",
+    "a100_hours_ceiling": 20
+  },
+  "E8": {
+    "scope": "Use the E5 locked unrelated factual, story, ignore and lexical distractor categories. Hold raster, question and communication edit fixed. Contrast native classifier, source-write mute, verified plus-one and plus-two cyclic label permutations with sham, and all 25 donor-transport-by-recipient-bank combinations. Repeat under eligible matched E7 selective controls and preserve the weaker diagnostic oracle as a separate upper bound.",
+    "measures": "Per-category recipient-minus-source preference on teacher disagreements, verified counterfactual digit following both unconditional and conditional on any digit emission, and paired effects of muting on digit emission and continuation NLL. Verify donor images and teacher token order exactly. Report all discordant support counts.",
+    "a100_hours_ceiling": 10
+  }
+}

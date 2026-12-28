@@ -1,0 +1,308 @@
+{
+  "protocol_sha256": "6a988b450b0321d145a934188b946e31e867a85372fd33404662643f68a71873",
+  "stage_b_plan_sha256": "a0a893f175f1868d52131efe1f3f9cf349728356e392bedf698d111c3e9e8eee",
+  "evaluation": {
+    "optdigits": [
+      {
+        "raster_sha256": "37aa6e54cc4093c84acbf4003864cb5b35e1dc8f0f6d601523dfb69443cdffdf"
+      },
+      {
+        "raster_sha256": "51156ebb2b266b1b363053922674647497a6c24823e073166d2d942ced5350ab"
+      },
+      {
+        "raster_sha256": "897c5d0f7d83fddd2ea069c2e7d5729e938de9ae8e698767d9420d149ff9b072"
+      },
+      {
+        "raster_sha256": "0c2f8bf231f9aff216864dac20e4f178422a7f323936c697b5da08659a605b44"
+      },
+      {
+        "raster_sha256": "aa93badba4a816636b5392f0a7c43bbc222c2993007f6bb0e315b3a9e0cc8205"
+      },
+      {
+        "raster_sha256": "3ab9720cd3d4d772fe11ab49274df5aa695a8962355cedc15a0594f46c188896"
+      },
+      {
+        "raster_sha256": "51964d3fd993207f60c02eefa21f7141c450439ed38d8747d4b4a7206d85af4a"
+      },
+      {
+        "raster_sha256": "54c32d8f3f13bed08998f14976638db92d44461e8e41324f0583939c2a7cf8c7"
+      },
+      {
+        "raster_sha256": "3d00aa16328b6ffb1342be2c9820930482c066c9bf9f5a36559fd64bc2f2ce89"
+      },
+      {
+        "raster_sha256": "6ede3c448645bbef0c5d3df29f1625a3022e88e04f43f63213d33d64b9d904ed"
+      },
+      {
+        "raster_sha256": "35fc21b08e7f5f37463e37b485550d39e4eedd18f3c8335f8ca58bb99144fd10"
+      },
+      {
+        "raster_sha256": "6418c9bc57117e4e74671f7a077b5ae19ac9871c247a48c51b82a3f5acba56fd"
+      },
+      {
+        "raster_sha256": "5259f6e8e66c5a8df048113c498c657d6d24bba17e40b5ba8b1bf18e3bf9b314"
+      },
+      {
+        "raster_sha256": "8e3a4d3a2a871d139fbdb85d5a4ebc9654876ccd3f822c8021b94279d577ac47"
+      },
+      {
+        "raster_sha256": "2adac1e9c1b537d96e36461f040e38b09995bc770dc7cd10a6929121087092ae"
+      },
+      {
+        "raster_sha256": "8f2d62fa2d354907c8da0908b4e407ee1129e06264a85e4a7ae29db07de721c2"
+      },
+      {
+        "raster_sha256": "793afa015d8840de21b697f771b161a0f12a541ce5fb8cfa095bc231529b2b41"
+      },
+      {
+        "raster_sha256": "8d06f6d6ee0728938327080987eb3069a163d5d1509f8b4defd7f473c0aa21fa"
+      },
+      {
+        "raster_sha256": "86033bd1b873e461359489da3df17ceac43134a047dd25f9fa6919e6fe26c21c"
+      },
+      {
+        "raster_sha256": "1cc0ae8c6be2d6a14c356f19e702861eb7a0fa63a22a25cabdab742b7a473d14"
+      },
+      {
+        "raster_sha256": "7060723e2c89d6c3ea6ca5e9d0eb0e6132d56613efb3048bd19455c7e043d700"
+      },
+      {
+        "raster_sha256": "d50c028cc4e4e0e601f88711e95e97bc6f416534be0f0332461baabbabcc980c"
+      },
+      {
+        "raster_sha256": "957e23c0a00cfee3e46b1caaa20180b556a097bf7bd438caff816c5e9aa6a4e4"
+      },
+      {
+        "raster_sha256": "d2565b672033b7740f0c6249eed921ec676ac633032b15557dd53c16b0891fa6"
+      },
+      {
+        "raster_sha256": "0323b1569d4b4a8037281e26239d3e8ca6d0857b6624ab43b94557489d9e8bcd"
+      },
+      {
+        "raster_sha256": "4ea1c39a74cc5ff81bb55f7dc841a8507100934082b551ad33792840da78c293"
+      },
+      {
+        "raster_sha256": "b3d3c4008c69cfaeaf8f090320ca713dbeb88d887bd59ceed93abeb83d2ff43f"
+      },
+      {
+        "raster_sha256": "db343d123af2b51c77d05386954be57fa285e178a0d5cb7f8fa2442707895bdb"
+      },
+      {
+        "raster_sha256": "f137bf02bc4b9dd243a5eeef318ca70b7783e981f0d40ddbd580515c32cf8963"
+      },
+      {
+        "raster_sha256": "efb6b239bb864e7eb304e9be122f78fca2aa6d771f9ad1618b24c07821644c09"
+      },
+      {
+        "raster_sha256": "de68a899339ea6fc447a6e60cddafa68ae9e2ef0aac8e9dcabc4c29b2c64a834"
+      },
+      {
+        "raster_sha256": "284935c6fe7487d401d1f0d0e9ee7287e04050b069b50215652b43b016c4d20b"
+      },
+      {
+        "raster_sha256": "c51bf91f5ff24c70a9c41c5f681cb0279bfed2e37677124066ffe03f80e5d596"
+      },
+      {
+        "raster_sha256": "62f8fde7630d811ff9d516cf06b15f865bd2d3b4b413de3130fdbea0a620dc0f"
+      },
+      {
+        "raster_sha256": "f974ada43f10d11cd672746dc11e19d4faff2aa2fb0cb5dde827410b78d7ec9b"
+      },
+      {
+        "raster_sha256": "e617ea3daa30c9ead6151d98e716f0d8f3215e4986bb2bf84218a9d70c7777f4"
+      },
+      {
+        "raster_sha256": "0d6b105d6dc60816a246372ff448f999b302b5cf703df04224e388d5d9ae8e43"
+      },
+      {
+        "raster_sha256": "d80c217df2a9d099b9f324170a0ea9d79684ab84b68c8f87eec940147503502e"
+      },
+      {
+        "raster_sha256": "67e4c5267b42393f6f5a0156908850dd058e627c63fed64dea7191e0031c71c1"
+      },
+      {
+        "raster_sha256": "df0c41b995566961ad098b9d4a31fff8b488b2aae373749622fbc7f46850a893"
+      },
+      {
+        "raster_sha256": "a37077704787ef32f693f88c2c9492e6dbc3ff9131b392a9a70d014c28f4cbe1"
+      },
+      {
+        "raster_sha256": "83f5a6b989cd9d1a249e70b6abe706bd91670844de6db6dcae1754e064433cb8"
+      },
+      {
+        "raster_sha256": "309ddb6718ff42b8802043b228ff080c393e95675a290c81a95b4d6bff2cf0eb"
+      },
+      {
+        "raster_sha256": "82c6c39d71bc47342841a951402fdf97207e56c9154c79d0b2055743fdd7951e"
+      },
+      {
+        "raster_sha256": "6bc850331d9f118b6aa98f42d0b5cbcc1bbeeea0620ccaeabc3fd6d0a883883c"
+      },
+      {
+        "raster_sha256": "b2ae814d553f5d93a2e4508cff8dc6e48012e540c98d9c0b5f24ee9d486e30ac"
+      },
+      {
+        "raster_sha256": "61b4b0a41c0d503583f568165cd441a85bac02f2d2e6ad92b43b03587e3fffe5"
+      },
+      {
+        "raster_sha256": "01a27fbee1d71b6efd21de82fb28214a429c18791f8a01a5fd360980dfde44b9"
+      },
+      {
+        "raster_sha256": "eca92d3c2f9f51d2f8f25baddce3ad2370d928f0d914a0e6720975dd97f53d2a"
+      },
+      {
+        "raster_sha256": "70527cc14c76cb814f83c5a7e1dfcc92c6d1f48da0523f10d6c09dd6d4733e90"
+      },
+      {
+        "raster_sha256": "19fa7c29e46d676d53d8783069b57ca91806e0f5f5644a6fe70772aa227378bb"
+      },
+      {
+        "raster_sha256": "e7a3dc67ed3d454fa89a70c3766a999cc4160d8ca4c776753bbff1e50ecaef1f"
+      },
+      {
+        "raster_sha256": "d6f38ddeca5831da641408b2686af76e8cbb4cb286c7a829014921227cdc543e"
+      },
+      {
+        "raster_sha256": "dc13ca3be3cda19c84791aabe436f6a62341402500b04adc83f62c93da94bd84"
+      },
+      {
+        "raster_sha256": "97f561d17020b9ce50bbf4ed6848fba61166bf1a4fdab027b6bcb4d9afebf8c9"
+      },
+      {
+        "raster_sha256": "84441c82ca15bfe25056e711cd46972583d66a47822906db4b23aa47fd8a3389"
+      },
+      {
+        "raster_sha256": "c9486525c047596c4f45955aa56d7594ad9527ab445697e03b0bd3aeee709da9"
+      },
+      {
+        "raster_sha256": "2083d24fe77a96e56ddbb28d296b0b8619dfa3de44781026382308aba1214575"
+      },
+      {
+        "raster_sha256": "2b0158a37e9c1daa691815e88db2d08ae583bf9d49b44f38c2a4fa41b74c1988"
+      },
+      {
+        "raster_sha256": "31463148f8013da57535e2858382a201c0ca4ea2239d9a65dcc9fd56d641b09d"
+      },
+      {
+        "raster_sha256": "2b950bc13920c27f7a0245c79b84c657b4945f722162993f49ef9e1daec74e72"
+      },
+      {
+        "raster_sha256": "1f2ce2b51d3ab5717e3a09ce9b5a9a62ec69dd3e81a803ba7ee90f7d83d4cbdf"
+      },
+      {
+        "raster_sha256": "0615930ffab4e550465a613a47e9415a2e141496448291c415294359e58dacef"
+      },
+      {
+        "raster_sha256": "6f5c95ab69be81eddb250ea71010db7bb5f252014eb8c41fa97312526a3a17dd"
+      },
+      {
+        "raster_sha256": "be70315b7f5dfe599d89654237a7010eb1d5396b0c7b4429dcc086bb3b9f1b4f"
+      },
+      {
+        "raster_sha256": "2e0340949682d59acec90f8b8d0eb3a43a40994e37f6b19a90de95b4fb0df0f8"
+      },
+      {
+        "raster_sha256": "04f316b2be719651d741f018b16afe9bd7ff29e49a01b7d1fe40b8818b25a8ec"
+      },
+      {
+        "raster_sha256": "940dbc998b53e1676382f8e6bb9e76e8cf95c4969a453a8bc1b17cb91708e2f7"
+      },
+      {
+        "raster_sha256": "bfb3ffb86bf93ddcb43024fa46a7553856617865510ff7e42955ce7c3b07bff8"
+      },
+      {
+        "raster_sha256": "d21d77f071d220d269b98d5b63626a20e656c2c1f390b91d5963f56b4da5d8f7"
+      },
+      {
+        "raster_sha256": "c04b2bcd4cb710614ca09569362081b2e021dcdb913c6028d54331d06d586706"
+      },
+      {
+        "raster_sha256": "c7a17dfe664e5ff3a0d046bb190ffb69071f56c9fdd1199a6425f1dcf6341efe"
+      },
+      {
+        "raster_sha256": "fb6bcb588c17f3545bea5d80fdec813edf10ef642dac28b163c6df850906ced2"
+      },
+      {
+        "raster_sha256": "a670c4d08296bd72c6aea0c4f03ea51041342d5916d2cc029370187561e36505"
+      },
+      {
+        "raster_sha256": "bb90b55e231556239eb79c07d9ac4a39ccb10c6f3a743981a14bacb51a69799e"
+      },
+      {
+        "raster_sha256": "b7d3b2e35bce297d7fed92d9a2a66b3b65710df729a0c5a8a376da97baef9844"
+      },
+      {
+        "raster_sha256": "6782c7e42e1ef4da77466fabfaa8fef2237fa90ab73eb6ae506ed6977e99cfe7"
+      },
+      {
+        "raster_sha256": "085924bcb72a71d42efcf5a0d097c617480ab30706f27db9d1fe7387522a562a"
+      },
+      {
+        "raster_sha256": "6d00f7e8246533c72ba91ed950c1869c41f8a1b5bb5e1e359de74a66e1e61c7c"
+      },
+      {
+        "raster_sha256": "d53b3225312d60fe37d74d6d2a51631187a4776ce63856773c78dcf81dc775c8"
+      },
+      {
+        "raster_sha256": "934430fcf2cc3f145a6adfcd00c3617637b5dc0ddff384074081caa015c9468f"
+      },
+      {
+        "raster_sha256": "11aa6b0284d4f460cdb7c927b1f0aa140745814fbca06d0ab7d285f4a2f16e3a"
+      },
+      {
+        "raster_sha256": "5ba77791a09456eec8886dc425bfa6eb3436f765a52c18f4f587f247f135fe91"
+      },
+      {
+        "raster_sha256": "99b3e3a5839c531b428e83cad84cf0497bae44bfb868229a93211df2b41b40b6"
+      },
+      {
+        "raster_sha256": "40e3a5e6e1334295028760992121fbf0d8c77dcbb4d741a9cdc235cf491804e7"
+      },
+      {
+        "raster_sha256": "9e2419fd001a254cd65b4a6399fecd1f625532ef86879bd7b4ca0902058722e4"
+      },
+      {
+        "raster_sha256": "4850ca37ccc2e02265c2b18754519497075609d08d85fef73bfb95fd0ac56580"
+      },
+      {
+        "raster_sha256": "60e31a86a7dd0c68408d70a15b549ac53710e4ba0e982a5e4e3db2bbec239068"
+      },
+      {
+        "raster_sha256": "68dd5374158a32fa447bc3061e78f43116a8c13effc479b0c14719962e9d5478"
+      },
+      {
+        "raster_sha256": "77227d02506beb9b37c59448dd78655fc98d61630ee7b592e4302c0f9cdd769d"
+      },
+      {
+        "raster_sha256": "1432fc5c14f81616b5d59d0dd2743975662f37c9a0dc5465eebadc19b8a40229"
+      },
+      {
+        "raster_sha256": "edb5e9611cf11bb591454e66a429b49cecd62817f46e127317701d43c59b3a26"
+      },
+      {
+        "raster_sha256": "a43c33b2470f5b8b304d3337f315daaf4620f4eb77fb8ac980a7c8df47a58d61"
+      },
+      {
+        "raster_sha256": "a451c3ede044beda9c70564792820c1b589c7a4a2e0cce527c7529f1227f5ddb"
+      },
+      {
+        "raster_sha256": "73d4ff1d343c3b997bec84cf3e92af5566c7a0e69aa4d7025ad6b654d5a98aa0"
+      },
+      {
+        "raster_sha256": "6f61c48a3669dce25a5d5d0de1528455eac5437abc1d8271c471fd25d785b5b6"
+      },
+      {
+        "raster_sha256": "fbf8208e8d454cbf7933f233ea86c11bbbf4bec0183e5afe899e03704c26647a"
+      },
+      {
+        "raster_sha256": "6c641a7883c15be36f9212f02e37664a7a0b8af49de8f061c62f2ccacfd2a8c4"
+      },
+      {
+        "raster_sha256": "8cdf03426b2586ac7d0195afe98e66a4e56a509166231d26811e2213301a3210"
+      },
+      {
+        "raster_sha256": "e04d2e9a8eebd770165dfcc1ec9f0d2b8334cd852739298a7788244e8f8ba3d8"
+      }
+    ]
+  }
+}

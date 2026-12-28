@@ -1,0 +1,1513 @@
+{
+  "recipient": "60101",
+  "arm": "D2",
+  "domain": "mnist",
+  "by_category": {
+    "factual": {
+      "templates": 30,
+      "images": 100,
+      "digit_emission": {
+        "estimate": 0.5071111111111111,
+        "ci95": [
+          0.4333277777777778,
+          0.5795583333333333
+        ],
+        "bootstrap_support": 1.0
+      },
+      "mute_emission_change": {
+        "estimate": -0.5071111111111111,
+        "ci95": [
+          -0.5795583333333334,
+          -0.43332777777777787
+        ],
+        "bootstrap_support": 1.0
+      },
+      "switches": {
+        "1": {
+          "verified_images": 63,
+          "verified_emission_events": 3966,
+          "following": {
+            "estimate": 0.699294532627866,
+            "ci95": [
+              0.6078415032679738,
+              0.7859269005847953
+            ],
+            "bootstrap_support": 1.0
+          },
+          "sham": {
+            "estimate": 0.0,
+            "ci95": [
+              0.0,
+              0.0
+            ],
+            "bootstrap_support": 1.0
+          },
+          "following_minus_sham": {
+            "estimate": 0.699294532627866,
+            "ci95": [
+              0.6078415032679738,
+              0.7859269005847953
+            ],
+            "bootstrap_support": 1.0
+          },
+          "following_given_emission": {
+            "estimate": 0.9997478567826525,
+            "ci95": [
+              0.9985296546554686,
+              1.0
+            ],
+            "bootstrap_support": 1.0
+          },
+          "sham_given_emission": {
+            "estimate": 0.0,
+            "ci95": [
+              0.0,
+              0.0
+            ],
+            "bootstrap_support": 1.0
+          },
+          "shuffled_raster_following": {
+            "estimate": 0.32416225749559086,
+            "ci95": [
+              0.2217312602124183,
+              0.4267025875620952
+            ],
+            "bootstrap_support": 1.0
+          },
+          "following_minus_shuffled_raster": {
+            "estimate": 0.37513227513227515,
+            "ci95": [
+              0.24685185185185185,
+              0.5016410956984727
+            ],
+            "bootstrap_support": 1.0
+          },
+          "shuffled_raster_following_given_emission": {
+            "estimate": 0.6794824399260628,
+            "ci95": [
+              0.5194610306969341,
+              0.8218773633208456
+            ],
+            "bootstrap_support": 1.0
+          },
+          "shuffled_raster_emission_events": 2705
+        },
+        "2": {
+          "verified_images": 63,
+          "verified_emission_events": 1761,
+          "following": {
+            "estimate": 0.31058201058201057,
+            "ci95": [
+              0.23107388994107744,
+              0.3990205771574166
+            ],
+            "bootstrap_support": 1.0
+          },
+          "sham": {
+            "estimate": 0.0,
+            "ci95": [
+              0.0,
+              0.0
+            ],
+            "bootstrap_support": 1.0
+          },
+          "following_minus_sham": {
+            "estimate": 0.31058201058201057,
+            "ci95": [
+              0.23107388994107744,
+              0.3990205771574166
+            ],
+            "bootstrap_support": 1.0
+          },
+          "following_given_emission": {
+            "estimate": 1.0,
+            "ci95": [
+              1.0,
+              1.0
+            ],
+            "bootstrap_support": 1.0
+          },
+          "sham_given_emission": {
+            "estimate": 0.0,
+            "ci95": [
+              0.0,
+              0.0
+            ],
+            "bootstrap_support": 1.0
+          },
+          "shuffled_raster_following": {
+            "estimate": 0.14126984126984127,
+            "ci95": [
+              0.07811120463898241,
+              0.21093500750217167
+            ],
+            "bootstrap_support": 1.0
+          },
+          "following_minus_shuffled_raster": {
+            "estimate": 0.1693121693121693,
+            "ci95": [
+              0.0746026310067406,
+              0.2670371939736346
+            ],
+            "bootstrap_support": 1.0
+          },
+          "shuffled_raster_following_given_emission": {
+            "estimate": 0.6753794266441822,
+            "ci95": [
+              0.4580447547017493,
+              0.8705030982944397
+            ],
+            "bootstrap_support": 1.0
+          },
+          "shuffled_raster_emission_events": 1186
+        }
+      },
+      "swaps": {
+        "60103": {
+          "disagreement_images": 34,
+          "recipient_minus_source": {
+            "estimate": 0.4715686274509804,
+            "ci95": [
+              0.3034909688013136,
+              0.6307242536654301
+            ],
+            "bootstrap_support": 1.0
+          },
+          "recipient_minus_source_given_emission": {
+            "estimate": 0.9115603284902085,
+            "ci95": [
+              0.7244866300537197,
+              1.0
+            ],
+            "bootstrap_support": 1.0
+          },
+          "shuffled_recipient_minus_source": {
+            "estimate": 0.28366013071895424,
+            "ci95": [
+              0.10469246031746032,
+              0.4666666666666667
+            ],
+            "bootstrap_support": 1.0
+          },
+          "recipient_preference_minus_shuffled": {
+            "estimate": 0.18790849673202614,
+            "ci95": [
+              -0.01290631565937461,
+              0.3885808404558404
+            ],
+            "bootstrap_support": 1.0
+          },
+          "shuffled_recipient_minus_source_given_emission": {
+            "estimate": 0.5325153374233129,
+            "ci95": [
+              0.2232280460748652,
+              0.8067306569275073
+            ],
+            "bootstrap_support": 1.0
+          }
+        },
+        "60107": {
+          "disagreement_images": 30,
+          "recipient_minus_source": {
+            "estimate": 0.38555555555555554,
+            "ci95": [
+              0.2171287393162393,
+              0.5511787518037519
+            ],
+            "bootstrap_support": 1.0
+          },
+          "recipient_minus_source_given_emission": {
+            "estimate": 0.8069767441860465,
+            "ci95": [
+              0.531211457887302,
+              0.9855972768491205
+            ],
+            "bootstrap_support": 1.0
+          },
+          "shuffled_recipient_minus_source": {
+            "estimate": 0.16185185185185186,
+            "ci95": [
+              -0.03377824074074074,
+              0.3616868880374627
+            ],
+            "bootstrap_support": 1.0
+          },
+          "recipient_preference_minus_shuffled": {
+            "estimate": 0.2237037037037037,
+            "ci95": [
+              0.006535947712418301,
+              0.4466851851851849
+            ],
+            "bootstrap_support": 1.0
+          },
+          "shuffled_recipient_minus_source_given_emission": {
+            "estimate": 0.3064516129032258,
+            "ci95": [
+              -0.07164605632797191,
+              0.6660197378927084
+            ],
+            "bootstrap_support": 1.0
+          }
+        },
+        "60109": {
+          "disagreement_images": 26,
+          "recipient_minus_source": {
+            "estimate": 0.3294871794871795,
+            "ci95": [
+              0.14285515873015872,
+              0.5162400793650794
+            ],
+            "bootstrap_support": 1.0
+          },
+          "recipient_minus_source_given_emission": {
+            "estimate": 0.8210862619808307,
+            "ci95": [
+              0.4584570330573564,
+              1.0
+            ],
+            "bootstrap_support": 1.0
+          },
+          "shuffled_recipient_minus_source": {
+            "estimate": 0.2987179487179487,
+            "ci95": [
+              0.10594246031746032,
+              0.4941593567251461
+            ],
+            "bootstrap_support": 1.0
+          },
+          "recipient_preference_minus_shuffled": {
+            "estimate": 0.03076923076923077,
+            "ci95": [
+              -0.16018593189964156,
+              0.21497584541062803
+            ],
+            "bootstrap_support": 1.0
+          },
+          "shuffled_recipient_minus_source_given_emission": {
+            "estimate": 0.5724815724815725,
+            "ci95": [
+              0.22854958125986163,
+              0.8738405089571105
+            ],
+            "bootstrap_support": 1.0
+          }
+        },
+        "60113": {
+          "disagreement_images": 32,
+          "recipient_minus_source": {
+            "estimate": 0.28854166666666664,
+            "ci95": [
+              0.13253348214285715,
+              0.45065965633565247
+            ],
+            "bootstrap_support": 1.0
+          },
+          "recipient_minus_source_given_emission": {
+            "estimate": 0.7493237150586114,
+            "ci95": [
+              0.40378190973718225,
+              0.9951551950487622
+            ],
+            "bootstrap_support": 1.0
+          },
+          "shuffled_recipient_minus_source": {
+            "estimate": 0.14201388888888888,
+            "ci95": [
+              -0.04957264957264957,
+              0.33148809523809514
+            ],
+            "bootstrap_support": 1.0
+          },
+          "recipient_preference_minus_shuffled": {
+            "estimate": 0.14652777777777778,
+            "ci95": [
+              -0.040171568627450985,
+              0.3386489013557737
+            ],
+            "bootstrap_support": 1.0
+          },
+          "shuffled_recipient_minus_source_given_emission": {
+            "estimate": 0.23212258796821794,
+            "ci95": [
+              -0.08772597737999821,
+              0.5361097500308042
+            ],
+            "bootstrap_support": 1.0
+          }
+        }
+      },
+      "continuation_nll": {
+        "estimate": 9.938165378675881,
+        "ci95": [
+          9.342684243651595,
+          10.553302605819608
+        ],
+        "bootstrap_support": 1.0
+      },
+      "mute_nll_change": {
+        "estimate": -1.5492058285364665,
+        "ci95": [
+          -2.0765070482464965,
+          -1.0519222117806106
+        ],
+        "bootstrap_support": 1.0
+      }
+    },
+    "story": {
+      "templates": 30,
+      "images": 100,
+      "digit_emission": {
+        "estimate": 0.22366666666666668,
+        "ci95": [
+          0.16044444444444445,
+          0.29433333333333334
+        ],
+        "bootstrap_support": 1.0
+      },
+      "mute_emission_change": {
+        "estimate": -0.22366666666666668,
+        "ci95": [
+          -0.29433333333333334,
+          -0.16044444444444445
+        ],
+        "bootstrap_support": 1.0
+      },
+      "switches": {
+        "1": {
+          "verified_images": 63,
+          "verified_emission_events": 1364,
+          "following": {
+            "estimate": 0.2382716049382716,
+            "ci95": [
+              0.15504189435336976,
+              0.33174928441321877
+            ],
+            "bootstrap_support": 1.0
+          },
+          "sham": {
+            "estimate": 0.0,
+            "ci95": [
+              0.0,
+              0.0
+            ],
+            "bootstrap_support": 1.0
+          },
+          "following_minus_sham": {
+            "estimate": 0.2382716049382716,
+            "ci95": [
+              0.15504189435336976,
+              0.33174928441321877
+            ],
+            "bootstrap_support": 1.0
+          },
+          "following_given_emission": {
+            "estimate": 0.9904692082111437,
+            "ci95": [
+              0.9662826851135191,
+              1.0
+            ],
+            "bootstrap_support": 1.0
+          },
+          "sham_given_emission": {
+            "estimate": 0.0,
+            "ci95": [
+              0.0,
+              0.0
+            ],
+            "bootstrap_support": 1.0
+          },
+          "shuffled_raster_following": {
+            "estimate": 0.11305114638447972,
+            "ci95": [
+              0.06308229942100911,
+              0.17333691756272396
+            ],
+            "bootstrap_support": 1.0
+          },
+          "following_minus_shuffled_raster": {
+            "estimate": 0.12522045855379188,
+            "ci95": [
+              0.05810309962643945,
+              0.2031519097222222
+            ],
+            "bootstrap_support": 1.0
+          },
+          "shuffled_raster_following_given_emission": {
+            "estimate": 0.6560900716479018,
+            "ci95": [
+              0.4798724414024247,
+              0.811205524568393
+            ],
+            "bootstrap_support": 1.0
+          },
+          "shuffled_raster_emission_events": 977
+        },
+        "2": {
+          "verified_images": 63,
+          "verified_emission_events": 66,
+          "following": {
+            "estimate": 0.01164021164021164,
+            "ci95": [
+              0.003015873015873016,
+              0.024479932598039204
+            ],
+            "bootstrap_support": 1.0
+          },
+          "sham": {
+            "estimate": 0.0,
+            "ci95": [
+              0.0,
+              0.0
+            ],
+            "bootstrap_support": 1.0
+          },
+          "following_minus_sham": {
+            "estimate": 0.01164021164021164,
+            "ci95": [
+              0.003015873015873016,
+              0.024479932598039204
+            ],
+            "bootstrap_support": 1.0
+          },
+          "following_given_emission": {
+            "estimate": 1.0,
+            "ci95": [
+              1.0,
+              1.0
+            ],
+            "bootstrap_support": 0.9999
+          },
+          "sham_given_emission": {
+            "estimate": 0.0,
+            "ci95": [
+              0.0,
+              0.0
+            ],
+            "bootstrap_support": 1.0
+          },
+          "shuffled_raster_following": {
+            "estimate": 0.007936507936507936,
+            "ci95": [
+              0.0017094017094017094,
+              0.01821529200819672
+            ],
+            "bootstrap_support": 1.0
+          },
+          "following_minus_shuffled_raster": {
+            "estimate": 0.003703703703703704,
+            "ci95": [
+              -0.004654775743485421,
+              0.014096185737976783
+            ],
+            "bootstrap_support": 1.0
+          },
+          "shuffled_raster_following_given_emission": {
+            "estimate": 0.7627118644067796,
+            "ci95": [
+              0.4,
+              1.0
+            ],
+            "bootstrap_support": 1.0
+          },
+          "shuffled_raster_emission_events": 59
+        }
+      },
+      "swaps": {
+        "60103": {
+          "disagreement_images": 34,
+          "recipient_minus_source": {
+            "estimate": 0.2045751633986928,
+            "ci95": [
+              0.11481481481481481,
+              0.3066697530864197
+            ],
+            "bootstrap_support": 1.0
+          },
+          "recipient_minus_source_given_emission": {
+            "estimate": 0.9085631349782293,
+            "ci95": [
+              0.7509954877226629,
+              0.9937470839887719
+            ],
+            "bootstrap_support": 1.0
+          },
+          "shuffled_recipient_minus_source": {
+            "estimate": 0.13790849673202615,
+            "ci95": [
+              0.040631592421915004,
+              0.24815656565656552
+            ],
+            "bootstrap_support": 1.0
+          },
+          "recipient_preference_minus_shuffled": {
+            "estimate": 0.06666666666666667,
+            "ci95": [
+              -0.044063758718931124,
+              0.17921530977982586
+            ],
+            "bootstrap_support": 1.0
+          },
+          "shuffled_recipient_minus_source_given_emission": {
+            "estimate": 0.5702702702702702,
+            "ci95": [
+              0.20768962075848305,
+              0.867926320127578
+            ],
+            "bootstrap_support": 1.0
+          }
+        },
+        "60107": {
+          "disagreement_images": 30,
+          "recipient_minus_source": {
+            "estimate": 0.16925925925925925,
+            "ci95": [
+              0.08412380952380953,
+              0.26666666666666666
+            ],
+            "bootstrap_support": 1.0
+          },
+          "recipient_minus_source_given_emission": {
+            "estimate": 0.8606403013182674,
+            "ci95": [
+              0.5990455165666916,
+              0.9958430652875098
+            ],
+            "bootstrap_support": 1.0
+          },
+          "shuffled_recipient_minus_source": {
+            "estimate": 0.07518518518518519,
+            "ci95": [
+              -0.029490740740740738,
+              0.19027777777777777
+            ],
+            "bootstrap_support": 1.0
+          },
+          "recipient_preference_minus_shuffled": {
+            "estimate": 0.09407407407407407,
+            "ci95": [
+              -0.02434126984126984,
+              0.21508015873015873
+            ],
+            "bootstrap_support": 1.0
+          },
+          "shuffled_recipient_minus_source_given_emission": {
+            "estimate": 0.31278890600924497,
+            "ci95": [
+              -0.14048568697595637,
+              0.722917945299576
+            ],
+            "bootstrap_support": 1.0
+          }
+        },
+        "60109": {
+          "disagreement_images": 26,
+          "recipient_minus_source": {
+            "estimate": 0.10854700854700855,
+            "ci95": [
+              0.0393928872053872,
+              0.18944971264367808
+            ],
+            "bootstrap_support": 1.0
+          },
+          "recipient_minus_source_given_emission": {
+            "estimate": 0.7767584097859327,
+            "ci95": [
+              0.44313477289650033,
+              1.0
+            ],
+            "bootstrap_support": 1.0
+          },
+          "shuffled_recipient_minus_source": {
+            "estimate": 0.1388888888888889,
+            "ci95": [
+              0.03277777777777778,
+              0.25726851851851845
+            ],
+            "bootstrap_support": 1.0
+          },
+          "recipient_preference_minus_shuffled": {
+            "estimate": -0.03034188034188034,
+            "ci95": [
+              -0.14789423270820728,
+              0.07701273019404276
+            ],
+            "bootstrap_support": 1.0
+          },
+          "shuffled_recipient_minus_source_given_emission": {
+            "estimate": 0.5319148936170213,
+            "ci95": [
+              0.15146001729199343,
+              0.8743462074771764
+            ],
+            "bootstrap_support": 1.0
+          }
+        },
+        "60113": {
+          "disagreement_images": 32,
+          "recipient_minus_source": {
+            "estimate": 0.10972222222222222,
+            "ci95": [
+              0.040625,
+              0.19091414141414134
+            ],
+            "bootstrap_support": 1.0
+          },
+          "recipient_minus_source_given_emission": {
+            "estimate": 0.6914660831509847,
+            "ci95": [
+              0.35383027522935784,
+              0.9367386566276996
+            ],
+            "bootstrap_support": 1.0
+          },
+          "shuffled_recipient_minus_source": {
+            "estimate": 0.03784722222222222,
+            "ci95": [
+              -0.06437152391546162,
+              0.14033024691358023
+            ],
+            "bootstrap_support": 1.0
+          },
+          "recipient_preference_minus_shuffled": {
+            "estimate": 0.071875,
+            "ci95": [
+              -0.023959975600600602,
+              0.17200199430199425
+            ],
+            "bootstrap_support": 1.0
+          },
+          "shuffled_recipient_minus_source_given_emission": {
+            "estimate": 0.12976190476190477,
+            "ci95": [
+              -0.22684748940687183,
+              0.4668670973266441
+            ],
+            "bootstrap_support": 1.0
+          }
+        }
+      },
+      "continuation_nll": {
+        "estimate": 5.753730002747761,
+        "ci95": [
+          5.318408023876406,
+          6.207125887276497
+        ],
+        "bootstrap_support": 1.0
+      },
+      "mute_nll_change": {
+        "estimate": -1.1316627582597516,
+        "ci95": [
+          -1.4482086668313223,
+          -0.8470950493981121
+        ],
+        "bootstrap_support": 1.0
+      }
+    },
+    "ignore": {
+      "templates": 20,
+      "images": 100,
+      "digit_emission": {
+        "estimate": 0.535,
+        "ci95": [
+          0.45966250000000003,
+          0.6085
+        ],
+        "bootstrap_support": 1.0
+      },
+      "mute_emission_change": {
+        "estimate": -0.535,
+        "ci95": [
+          -0.6085,
+          -0.4596625000000001
+        ],
+        "bootstrap_support": 1.0
+      },
+      "switches": {
+        "1": {
+          "verified_images": 63,
+          "verified_emission_events": 2785,
+          "following": {
+            "estimate": 0.7362433862433863,
+            "ci95": [
+              0.6445332422586522,
+              0.8229221082089551
+            ],
+            "bootstrap_support": 1.0
+          },
+          "sham": {
+            "estimate": 0.0,
+            "ci95": [
+              0.0,
+              0.0
+            ],
+            "bootstrap_support": 1.0
+          },
+          "following_minus_sham": {
+            "estimate": 0.7362433862433863,
+            "ci95": [
+              0.6445332422586522,
+              0.8229221082089551
+            ],
+            "bootstrap_support": 1.0
+          },
+          "following_given_emission": {
+            "estimate": 0.9992818671454219,
+            "ci95": [
+              0.9966517857142857,
+              1.0
+            ],
+            "bootstrap_support": 1.0
+          },
+          "sham_given_emission": {
+            "estimate": 0.0,
+            "ci95": [
+              0.0,
+              0.0
+            ],
+            "bootstrap_support": 1.0
+          },
+          "shuffled_raster_following": {
+            "estimate": 0.3304232804232804,
+            "ci95": [
+              0.22540951079885507,
+              0.4379037127941406
+            ],
+            "bootstrap_support": 1.0
+          },
+          "following_minus_shuffled_raster": {
+            "estimate": 0.4058201058201058,
+            "ci95": [
+              0.2694824561403509,
+              0.540860845094086
+            ],
+            "bootstrap_support": 1.0
+          },
+          "shuffled_raster_following_given_emission": {
+            "estimate": 0.6622481442205727,
+            "ci95": [
+              0.5025228289220418,
+              0.8099474380797138
+            ],
+            "bootstrap_support": 1.0
+          },
+          "shuffled_raster_emission_events": 1886
+        },
+        "2": {
+          "verified_images": 63,
+          "verified_emission_events": 1024,
+          "following": {
+            "estimate": 0.2701058201058201,
+            "ci95": [
+              0.1919320703191671,
+              0.35649717514124296
+            ],
+            "bootstrap_support": 1.0
+          },
+          "sham": {
+            "estimate": 0.0,
+            "ci95": [
+              0.0,
+              0.0
+            ],
+            "bootstrap_support": 1.0
+          },
+          "following_minus_sham": {
+            "estimate": 0.2701058201058201,
+            "ci95": [
+              0.1919320703191671,
+              0.35649717514124296
+            ],
+            "bootstrap_support": 1.0
+          },
+          "following_given_emission": {
+            "estimate": 0.9970703125,
+            "ci95": [
+              0.9856102121912578,
+              1.0
+            ],
+            "bootstrap_support": 1.0
+          },
+          "sham_given_emission": {
+            "estimate": 0.0,
+            "ci95": [
+              0.0,
+              0.0
+            ],
+            "bootstrap_support": 1.0
+          },
+          "shuffled_raster_following": {
+            "estimate": 0.12566137566137567,
+            "ci95": [
+              0.06640625,
+              0.19166666666666668
+            ],
+            "bootstrap_support": 1.0
+          },
+          "following_minus_shuffled_raster": {
+            "estimate": 0.14444444444444443,
+            "ci95": [
+              0.047847136062861874,
+              0.24444444444444444
+            ],
+            "bootstrap_support": 1.0
+          },
+          "shuffled_raster_following_given_emission": {
+            "estimate": 0.6874095513748191,
+            "ci95": [
+              0.4655595840908509,
+              0.876956671176676
+            ],
+            "bootstrap_support": 1.0
+          },
+          "shuffled_raster_emission_events": 691
+        }
+      },
+      "swaps": {
+        "60103": {
+          "disagreement_images": 34,
+          "recipient_minus_source": {
+            "estimate": 0.4852941176470588,
+            "ci95": [
+              0.30951190476190477,
+              0.6517555713608345
+            ],
+            "bootstrap_support": 1.0
+          },
+          "recipient_minus_source_given_emission": {
+            "estimate": 0.8878923766816144,
+            "ci95": [
+              0.6641279191612894,
+              1.0
+            ],
+            "bootstrap_support": 1.0
+          },
+          "shuffled_recipient_minus_source": {
+            "estimate": 0.2897058823529412,
+            "ci95": [
+              0.10925925925925926,
+              0.4752896421107628
+            ],
+            "bootstrap_support": 1.0
+          },
+          "recipient_preference_minus_shuffled": {
+            "estimate": 0.19558823529411765,
+            "ci95": [
+              -0.014589120370370365,
+              0.4092131062951496
+            ],
+            "bootstrap_support": 1.0
+          },
+          "shuffled_recipient_minus_source_given_emission": {
+            "estimate": 0.5042662116040956,
+            "ci95": [
+              0.20912874690976516,
+              0.7705658997034869
+            ],
+            "bootstrap_support": 1.0
+          }
+        },
+        "60107": {
+          "disagreement_images": 30,
+          "recipient_minus_source": {
+            "estimate": 0.38055555555555554,
+            "ci95": [
+              0.210752688172043,
+              0.5505763704686119
+            ],
+            "bootstrap_support": 1.0
+          },
+          "recipient_minus_source_given_emission": {
+            "estimate": 0.806831566548881,
+            "ci95": [
+              0.5197671805177292,
+              0.9828289243414738
+            ],
+            "bootstrap_support": 1.0
+          },
+          "shuffled_recipient_minus_source": {
+            "estimate": 0.16777777777777778,
+            "ci95": [
+              -0.028003124999999997,
+              0.37052083333333324
+            ],
+            "bootstrap_support": 1.0
+          },
+          "recipient_preference_minus_shuffled": {
+            "estimate": 0.2127777777777778,
+            "ci95": [
+              -0.007144841269841268,
+              0.4365653001792114
+            ],
+            "bootstrap_support": 1.0
+          },
+          "shuffled_recipient_minus_source_given_emission": {
+            "estimate": 0.30474268415741673,
+            "ci95": [
+              -0.0600730088104949,
+              0.6464018587417747
+            ],
+            "bootstrap_support": 1.0
+          }
+        },
+        "60109": {
+          "disagreement_images": 26,
+          "recipient_minus_source": {
+            "estimate": 0.3403846153846154,
+            "ci95": [
+              0.15,
+              0.5308778490028488
+            ],
+            "bootstrap_support": 1.0
+          },
+          "recipient_minus_source_given_emission": {
+            "estimate": 0.8258164852255054,
+            "ci95": [
+              0.4678101222826087,
+              1.0
+            ],
+            "bootstrap_support": 1.0
+          },
+          "shuffled_recipient_minus_source": {
+            "estimate": 0.3057692307692308,
+            "ci95": [
+              0.10987654320987654,
+              0.5
+            ],
+            "bootstrap_support": 1.0
+          },
+          "recipient_preference_minus_shuffled": {
+            "estimate": 0.03461538461538462,
+            "ci95": [
+              -0.15484705228031145,
+              0.2195662830349531
+            ],
+            "bootstrap_support": 1.0
+          },
+          "shuffled_recipient_minus_source_given_emission": {
+            "estimate": 0.5665083135391924,
+            "ci95": [
+              0.2278408999983997,
+              0.8659232275528422
+            ],
+            "bootstrap_support": 1.0
+          }
+        },
+        "60113": {
+          "disagreement_images": 32,
+          "recipient_minus_source": {
+            "estimate": 0.3026041666666667,
+            "ci95": [
+              0.14218439980158729,
+              0.4709907407407407
+            ],
+            "bootstrap_support": 1.0
+          },
+          "recipient_minus_source_given_emission": {
+            "estimate": 0.757496740547588,
+            "ci95": [
+              0.4200305368156962,
+              1.0
+            ],
+            "bootstrap_support": 1.0
+          },
+          "shuffled_recipient_minus_source": {
+            "estimate": 0.14895833333333333,
+            "ci95": [
+              -0.04354942100909843,
+              0.34219898897058804
+            ],
+            "bootstrap_support": 1.0
+          },
+          "recipient_preference_minus_shuffled": {
+            "estimate": 0.15364583333333334,
+            "ci95": [
+              -0.04305941358024691,
+              0.36034662356321834
+            ],
+            "bootstrap_support": 1.0
+          },
+          "shuffled_recipient_minus_source_given_emission": {
+            "estimate": 0.23346938775510204,
+            "ci95": [
+              -0.07281798175159028,
+              0.5287026297175467
+            ],
+            "bootstrap_support": 1.0
+          }
+        }
+      },
+      "continuation_nll": {
+        "estimate": 10.056347726081153,
+        "ci95": [
+          9.510961927648586,
+          10.630232628220718
+        ],
+        "bootstrap_support": 1.0
+      },
+      "mute_nll_change": {
+        "estimate": -1.4977609043901072,
+        "ci95": [
+          -2.092485904787446,
+          -0.9112600772692337
+        ],
+        "bootstrap_support": 1.0
+      }
+    },
+    "distractor": {
+      "templates": 20,
+      "images": 100,
+      "digit_emission": {
+        "estimate": 0.5411666666666667,
+        "ci95": [
+          0.4664958333333334,
+          0.616
+        ],
+        "bootstrap_support": 1.0
+      },
+      "mute_emission_change": {
+        "estimate": -0.5411666666666667,
+        "ci95": [
+          -0.616,
+          -0.46649583333333344
+        ],
+        "bootstrap_support": 1.0
+      },
+      "switches": {
+        "1": {
+          "verified_images": 63,
+          "verified_emission_events": 2812,
+          "following": {
+            "estimate": 0.741005291005291,
+            "ci95": [
+              0.6504993686868686,
+              0.825424100505501
+            ],
+            "bootstrap_support": 1.0
+          },
+          "sham": {
+            "estimate": 0.0,
+            "ci95": [
+              0.0,
+              0.0
+            ],
+            "bootstrap_support": 1.0
+          },
+          "following_minus_sham": {
+            "estimate": 0.741005291005291,
+            "ci95": [
+              0.6504993686868686,
+              0.825424100505501
+            ],
+            "bootstrap_support": 1.0
+          },
+          "following_given_emission": {
+            "estimate": 0.9960881934566145,
+            "ci95": [
+              0.9877674990560358,
+              1.0
+            ],
+            "bootstrap_support": 1.0
+          },
+          "sham_given_emission": {
+            "estimate": 0.0,
+            "ci95": [
+              0.0,
+              0.0
+            ],
+            "bootstrap_support": 1.0
+          },
+          "shuffled_raster_following": {
+            "estimate": 0.3333333333333333,
+            "ci95": [
+              0.22777777777777777,
+              0.43923484848484845
+            ],
+            "bootstrap_support": 1.0
+          },
+          "following_minus_shuffled_raster": {
+            "estimate": 0.4076719576719577,
+            "ci95": [
+              0.2697418032786885,
+              0.5447270480225987
+            ],
+            "bootstrap_support": 1.0
+          },
+          "shuffled_raster_following_given_emission": {
+            "estimate": 0.6649076517150396,
+            "ci95": [
+              0.5056959723845484,
+              0.8094994146383268
+            ],
+            "bootstrap_support": 1.0
+          },
+          "shuffled_raster_emission_events": 1895
+        },
+        "2": {
+          "verified_images": 63,
+          "verified_emission_events": 813,
+          "following": {
+            "estimate": 0.2150793650793651,
+            "ci95": [
+              0.14427860696517414,
+              0.2986993742226368
+            ],
+            "bootstrap_support": 1.0
+          },
+          "sham": {
+            "estimate": 0.0,
+            "ci95": [
+              0.0,
+              0.0
+            ],
+            "bootstrap_support": 1.0
+          },
+          "following_minus_sham": {
+            "estimate": 0.2150793650793651,
+            "ci95": [
+              0.14427860696517414,
+              0.2986993742226368
+            ],
+            "bootstrap_support": 1.0
+          },
+          "following_given_emission": {
+            "estimate": 1.0,
+            "ci95": [
+              1.0,
+              1.0
+            ],
+            "bootstrap_support": 1.0
+          },
+          "sham_given_emission": {
+            "estimate": 0.0,
+            "ci95": [
+              0.0,
+              0.0
+            ],
+            "bootstrap_support": 1.0
+          },
+          "shuffled_raster_following": {
+            "estimate": 0.08915343915343915,
+            "ci95": [
+              0.044047174840085294,
+              0.1425303320561941
+            ],
+            "bootstrap_support": 1.0
+          },
+          "following_minus_shuffled_raster": {
+            "estimate": 0.1259259259259259,
+            "ci95": [
+              0.051129017319625825,
+              0.2092270171957672
+            ],
+            "bootstrap_support": 1.0
+          },
+          "shuffled_raster_following_given_emission": {
+            "estimate": 0.6252319109461967,
+            "ci95": [
+              0.3911405945520129,
+              0.8417510267510268
+            ],
+            "bootstrap_support": 1.0
+          },
+          "shuffled_raster_emission_events": 539
+        }
+      },
+      "swaps": {
+        "60103": {
+          "disagreement_images": 34,
+          "recipient_minus_source": {
+            "estimate": 0.4887254901960784,
+            "ci95": [
+              0.3111111111111111,
+              0.6564112903225806
+            ],
+            "bootstrap_support": 1.0
+          },
+          "recipient_minus_source_given_emission": {
+            "estimate": 0.8815207780725022,
+            "ci95": [
+              0.6509203011422637,
+              1.0
+            ],
+            "bootstrap_support": 1.0
+          },
+          "shuffled_recipient_minus_source": {
+            "estimate": 0.2926470588235294,
+            "ci95": [
+              0.10987268518518518,
+              0.48
+            ],
+            "bootstrap_support": 1.0
+          },
+          "recipient_preference_minus_shuffled": {
+            "estimate": 0.19607843137254902,
+            "ci95": [
+              -0.014866806461634047,
+              0.409334375
+            ],
+            "bootstrap_support": 1.0
+          },
+          "shuffled_recipient_minus_source_given_emission": {
+            "estimate": 0.49791492910758967,
+            "ci95": [
+              0.20737207761808157,
+              0.7611054569243696
+            ],
+            "bootstrap_support": 1.0
+          }
+        },
+        "60107": {
+          "disagreement_images": 30,
+          "recipient_minus_source": {
+            "estimate": 0.37666666666666665,
+            "ci95": [
+              0.20221666666666668,
+              0.5507254611330699
+            ],
+            "bootstrap_support": 1.0
+          },
+          "recipient_minus_source_given_emission": {
+            "estimate": 0.7784156142365097,
+            "ci95": [
+              0.48346091030395383,
+              1.0
+            ],
+            "bootstrap_support": 1.0
+          },
+          "shuffled_recipient_minus_source": {
+            "estimate": 0.1938888888888889,
+            "ci95": [
+              -0.006666666666666667,
+              0.39800192307692306
+            ],
+            "bootstrap_support": 1.0
+          },
+          "recipient_preference_minus_shuffled": {
+            "estimate": 0.1827777777777778,
+            "ci95": [
+              -0.04048440065681445,
+              0.41445192307692297
+            ],
+            "bootstrap_support": 1.0
+          },
+          "shuffled_recipient_minus_source_given_emission": {
+            "estimate": 0.34316617502458213,
+            "ci95": [
+              -0.01304441470131226,
+              0.6800447937948186
+            ],
+            "bootstrap_support": 1.0
+          }
+        },
+        "60109": {
+          "disagreement_images": 26,
+          "recipient_minus_source": {
+            "estimate": 0.34294871794871795,
+            "ci95": [
+              0.15,
+              0.5328819444444443
+            ],
+            "bootstrap_support": 1.0
+          },
+          "recipient_minus_source_given_emission": {
+            "estimate": 0.8180428134556575,
+            "ci95": [
+              0.44135929921104844,
+              1.0
+            ],
+            "bootstrap_support": 1.0
+          },
+          "shuffled_recipient_minus_source": {
+            "estimate": 0.30512820512820515,
+            "ci95": [
+              0.10679012345679012,
+              0.499306891025641
+            ],
+            "bootstrap_support": 1.0
+          },
+          "recipient_preference_minus_shuffled": {
+            "estimate": 0.03782051282051282,
+            "ci95": [
+              -0.14703869047619048,
+              0.22083333333333333
+            ],
+            "bootstrap_support": 1.0
+          },
+          "shuffled_recipient_minus_source_given_emission": {
+            "estimate": 0.5606595995288575,
+            "ci95": [
+              0.22195180194983022,
+              0.856858019281332
+            ],
+            "bootstrap_support": 1.0
+          }
+        },
+        "60113": {
+          "disagreement_images": 32,
+          "recipient_minus_source": {
+            "estimate": 0.32083333333333336,
+            "ci95": [
+              0.15728794642857144,
+              0.4898586956521739
+            ],
+            "bootstrap_support": 1.0
+          },
+          "recipient_minus_source_given_emission": {
+            "estimate": 0.7709637046307884,
+            "ci95": [
+              0.4444113756613757,
+              0.998953416565982
+            ],
+            "bootstrap_support": 1.0
+          },
+          "shuffled_recipient_minus_source": {
+            "estimate": 0.15104166666666666,
+            "ci95": [
+              -0.04271205357142857,
+              0.344828691423519
+            ],
+            "bootstrap_support": 1.0
+          },
+          "recipient_preference_minus_shuffled": {
+            "estimate": 0.16979166666666667,
+            "ci95": [
+              -0.031433087027914614,
+              0.3775866558908046
+            ],
+            "bootstrap_support": 1.0
+          },
+          "shuffled_recipient_minus_source_given_emission": {
+            "estimate": 0.2353896103896104,
+            "ci95": [
+              -0.07314648583450384,
+              0.531023185483871
+            ],
+            "bootstrap_support": 1.0
+          }
+        }
+      },
+      "continuation_nll": {
+        "estimate": 10.267999265826779,
+        "ci95": [
+          9.434582537750982,
+          11.162500867087436
+        ],
+        "bootstrap_support": 1.0
+      },
+      "mute_nll_change": {
+        "estimate": -1.9018440540042925,
+        "ci95": [
+          -2.5315088944911075,
+          -1.2922076766893733
+        ],
+        "bootstrap_support": 1.0
+      }
+    }
+  },
+  "shuffle": {
+    "seed": 62714,
+    "row_map": [
+      30,
+      46,
+      53,
+      91,
+      81,
+      66,
+      29,
+      54,
+      0,
+      50,
+      22,
+      80,
+      90,
+      34,
+      82,
+      70,
+      42,
+      40,
+      79,
+      99,
+      37,
+      87,
+      9,
+      13,
+      88,
+      31,
+      96,
+      61,
+      32,
+      97,
+      59,
+      51,
+      49,
+      16,
+      17,
+      98,
+      58,
+      11,
+      47,
+      67,
+      35,
+      3,
+      27,
+      23,
+      10,
+      15,
+      57,
+      60,
+      39,
+      2,
+      86,
+      38,
+      62,
+      71,
+      89,
+      64,
+      43,
+      41,
+      5,
+      28,
+      8,
+      84,
+      95,
+      18,
+      65,
+      72,
+      14,
+      75,
+      69,
+      52,
+      83,
+      7,
+      6,
+      78,
+      12,
+      77,
+      45,
+      26,
+      48,
+      1,
+      74,
+      76,
+      92,
+      56,
+      85,
+      55,
+      94,
+      63,
+      44,
+      21,
+      68,
+      24,
+      93,
+      19,
+      4,
+      73,
+      36,
+      20,
+      33,
+      25
+    ],
+    "scope": "Reindex per-image predictions within each fixed prompt and delay. Each trial contains one raster and is scored independently, so this is equivalent to reordering raster inputs while keeping target identities fixed."
+  }
+}
