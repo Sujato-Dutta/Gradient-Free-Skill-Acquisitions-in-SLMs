@@ -1,0 +1,21 @@
+{
+  "interface": "digit_map_estimated_from_original_packed_rasters",
+  "packing_holdout_max_absolute_error": 4.57763671875e-05,
+  "packing_holdout_count": 116,
+  "packing_source_rank": 60,
+  "bank": "60107",
+  "original_bundle_sha256": "d0374075e6314ae64e49440a0dc7daf3bd5a6aafa2629a2c3f433172f1b8b0dc",
+  "source_record_sha256": "b8d4f0f0befa6f46a2ea92e4e8a2bd82ac1dc6e0ddf5d0bdb37fac5cb2912311",
+  "original_token_replay": 1.0,
+  "stored_input_replay": {
+    "teacher": 1.0,
+    "D2": 1.0,
+    "D2_shift_1": 1.0
+  },
+  "recovered_interface_replay": {
+    "teacher": 1.0,
+    "D2": 1.0,
+    "D2_shift_1": 1.0
+  },
+  "eligible": true
+}

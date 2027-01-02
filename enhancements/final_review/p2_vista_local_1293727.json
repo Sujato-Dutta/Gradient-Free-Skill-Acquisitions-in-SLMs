@@ -1,0 +1,2007 @@
+{
+  "domains": {
+    "optdigits": {
+      "complete_seeds": [
+        62721,
+        62722,
+        62723
+      ],
+      "per_seed": {
+        "62721": {
+          "qv": {
+            "metrics": {
+              "relevant_js": {
+                "estimate": 0.3898052095122564,
+                "ci95": [
+                  0.27250743700172914,
+                  0.5066178175847786
+                ],
+                "supported_draws": 10000
+              },
+              "irrelevant_js": {
+                "estimate": 0.12237900810665303,
+                "ci95": [
+                  0.08701108105303697,
+                  0.15902837359426653
+                ],
+                "supported_draws": 10000
+              },
+              "relevant_follow": {
+                "estimate": 0.38165509259259256,
+                "ci95": [
+                  0.20109953703703703,
+                  0.5714699074074074
+                ],
+                "supported_draws": 10000
+              },
+              "ordinary_retrieval": {
+                "estimate": 0.3836805555555556,
+                "ci95": [
+                  0.2007957175925926,
+                  0.5729166666666667
+                ],
+                "supported_draws": 10000
+              },
+              "factual_digit_emission": {
+                "estimate": 0.05439814814814815,
+                "ci95": [
+                  0.019646990740740767,
+                  0.09837962962962964
+                ],
+                "supported_draws": 10000
+              },
+              "ordinary_story_nll": {
+                "estimate": 4.305062965094771,
+                "ci95": [
+                  3.5973691174838227,
+                  5.432864870663495
+                ],
+                "supported_draws": 10000
+              }
+            },
+            "local": {
+              "digit": {
+                "correct": 491,
+                "n": 580,
+                "change": 0.0
+              },
+              "apparel": {
+                "correct": 197,
+                "n": 256,
+                "change": 0.0
+              },
+              "dot": {
+                "correct": 234,
+                "n": 240,
+                "change": 0.0
+              }
+            },
+            "worst_ppl_upper_ratio": 1.0309135228279922
+          },
+          "follow": {
+            "metrics": {
+              "relevant_js": {
+                "estimate": 0.3214117353902813,
+                "ci95": [
+                  0.22107317965318293,
+                  0.4345675126106615
+                ],
+                "supported_draws": 10000
+              },
+              "irrelevant_js": {
+                "estimate": 0.11701713847409662,
+                "ci95": [
+                  0.08746858415117688,
+                  0.14839246438986495
+                ],
+                "supported_draws": 10000
+              },
+              "relevant_follow": {
+                "estimate": 0.32928240740740744,
+                "ci95": [
+                  0.17505787037037038,
+                  0.5005859374999999
+                ],
+                "supported_draws": 10000
+              },
+              "ordinary_retrieval": {
+                "estimate": 0.29456018518518523,
+                "ci95": [
+                  0.15335648148148148,
+                  0.4600694444444444
+                ],
+                "supported_draws": 10000
+              },
+              "factual_digit_emission": {
+                "estimate": 0.06944444444444445,
+                "ci95": [
+                  0.034722222222222224,
+                  0.10648148148148148
+                ],
+                "supported_draws": 10000
+              },
+              "ordinary_story_nll": {
+                "estimate": 4.328815817166677,
+                "ci95": [
+                  3.5992870261175822,
+                  5.5069840701694375
+                ],
+                "supported_draws": 10000
+              }
+            },
+            "local": {
+              "digit": {
+                "correct": 491,
+                "n": 580,
+                "change": 0.0
+              },
+              "apparel": {
+                "correct": 197,
+                "n": 256,
+                "change": 0.0
+              },
+              "dot": {
+                "correct": 234,
+                "n": 240,
+                "change": 0.0
+              }
+            },
+            "worst_ppl_upper_ratio": 1.030009438237299
+          },
+          "follow_invariance": {
+            "metrics": {
+              "relevant_js": {
+                "estimate": 0.26125007378374554,
+                "ci95": [
+                  0.1556814906416794,
+                  0.3800950156247395
+                ],
+                "supported_draws": 10000
+              },
+              "irrelevant_js": {
+                "estimate": 0.07357899842757212,
+                "ci95": [
+                  0.05837857994731282,
+                  0.08983866381367427
+                ],
+                "supported_draws": 10000
+              },
+              "relevant_follow": {
+                "estimate": 0.2132523148148148,
+                "ci95": [
+                  0.06626157407407407,
+                  0.3914930555555555
+                ],
+                "supported_draws": 10000
+              },
+              "ordinary_retrieval": {
+                "estimate": 0.19791666666666669,
+                "ci95": [
+                  0.05611979166666668,
+                  0.375
+                ],
+                "supported_draws": 10000
+              },
+              "factual_digit_emission": {
+                "estimate": 0.008101851851851851,
+                "ci95": [
+                  0.0,
+                  0.018518518518518517
+                ],
+                "supported_draws": 10000
+              },
+              "ordinary_story_nll": {
+                "estimate": 4.3226719082167975,
+                "ci95": [
+                  3.6078973347594645,
+                  5.495648353994275
+                ],
+                "supported_draws": 10000
+              }
+            },
+            "local": {
+              "digit": {
+                "correct": 491,
+                "n": 580,
+                "change": 0.0
+              },
+              "apparel": {
+                "correct": 197,
+                "n": 256,
+                "change": 0.0
+              },
+              "dot": {
+                "correct": 234,
+                "n": 240,
+                "change": 0.0
+              }
+            },
+            "worst_ppl_upper_ratio": 1.0314597069230558
+          }
+        },
+        "62722": {
+          "qv": {
+            "metrics": {
+              "relevant_js": {
+                "estimate": 0.3806051238153038,
+                "ci95": [
+                  0.2699655808492721,
+                  0.49669257038745435
+                ],
+                "supported_draws": 10000
+              },
+              "irrelevant_js": {
+                "estimate": 0.11379997181368925,
+                "ci95": [
+                  0.08484703854248372,
+                  0.1442300674664311
+                ],
+                "supported_draws": 10000
+              },
+              "relevant_follow": {
+                "estimate": 0.3758680555555556,
+                "ci95": [
+                  0.20253906249999998,
+                  0.5680121527777776
+                ],
+                "supported_draws": 10000
+              },
+              "ordinary_retrieval": {
+                "estimate": 0.3524305555555556,
+                "ci95": [
+                  0.18287037037037038,
+                  0.5387731481481481
+                ],
+                "supported_draws": 10000
+              },
+              "factual_digit_emission": {
+                "estimate": 0.04861111111111111,
+                "ci95": [
+                  0.020833333333333332,
+                  0.08564814814814815
+                ],
+                "supported_draws": 10000
+              },
+              "ordinary_story_nll": {
+                "estimate": 4.3037133959141505,
+                "ci95": [
+                  3.6113653579865157,
+                  5.422142160067343
+                ],
+                "supported_draws": 10000
+              }
+            },
+            "local": {
+              "digit": {
+                "correct": 491,
+                "n": 580,
+                "change": 0.0
+              },
+              "apparel": {
+                "correct": 197,
+                "n": 256,
+                "change": 0.0
+              },
+              "dot": {
+                "correct": 234,
+                "n": 240,
+                "change": 0.0
+              }
+            },
+            "worst_ppl_upper_ratio": 1.032718475665493
+          },
+          "follow": {
+            "metrics": {
+              "relevant_js": {
+                "estimate": 0.31865423958153005,
+                "ci95": [
+                  0.19907406336580846,
+                  0.4540226224482591
+                ],
+                "supported_draws": 10000
+              },
+              "irrelevant_js": {
+                "estimate": 0.08599648966862428,
+                "ci95": [
+                  0.06325824175660447,
+                  0.11029153361432957
+                ],
+                "supported_draws": 10000
+              },
+              "relevant_follow": {
+                "estimate": 0.31857638888888884,
+                "ci95": [
+                  0.13136574074074076,
+                  0.531546585648148
+                ],
+                "supported_draws": 10000
+              },
+              "ordinary_retrieval": {
+                "estimate": 0.2783564814814815,
+                "ci95": [
+                  0.10648148148148148,
+                  0.47685185185185186
+                ],
+                "supported_draws": 10000
+              },
+              "factual_digit_emission": {
+                "estimate": 0.010416666666666666,
+                "ci95": [
+                  0.0,
+                  0.027777777777777776
+                ],
+                "supported_draws": 10000
+              },
+              "ordinary_story_nll": {
+                "estimate": 4.301554444677449,
+                "ci95": [
+                  3.619708228734937,
+                  5.4289933197661835
+                ],
+                "supported_draws": 10000
+              }
+            },
+            "local": {
+              "digit": {
+                "correct": 491,
+                "n": 580,
+                "change": 0.0
+              },
+              "apparel": {
+                "correct": 197,
+                "n": 256,
+                "change": 0.0
+              },
+              "dot": {
+                "correct": 234,
+                "n": 240,
+                "change": 0.0
+              }
+            },
+            "worst_ppl_upper_ratio": 1.0337297734097926
+          },
+          "follow_invariance": {
+            "metrics": {
+              "relevant_js": {
+                "estimate": 0.28643073207828734,
+                "ci95": [
+                  0.1732896449384457,
+                  0.4155259891546837
+                ],
+                "supported_draws": 10000
+              },
+              "irrelevant_js": {
+                "estimate": 0.07212884845747548,
+                "ci95": [
+                  0.058186459734708464,
+                  0.08713734988263515
+                ],
+                "supported_draws": 10000
+              },
+              "relevant_follow": {
+                "estimate": 0.25289351851851855,
+                "ci95": [
+                  0.08362268518518519,
+                  0.4548611111111111
+                ],
+                "supported_draws": 10000
+              },
+              "ordinary_retrieval": {
+                "estimate": 0.22511574074074076,
+                "ci95": [
+                  0.06886574074074074,
+                  0.41030092592592593
+                ],
+                "supported_draws": 10000
+              },
+              "factual_digit_emission": {
+                "estimate": 0.005787037037037037,
+                "ci95": [
+                  0.0,
+                  0.015046296296296295
+                ],
+                "supported_draws": 10000
+              },
+              "ordinary_story_nll": {
+                "estimate": 4.299077329086475,
+                "ci95": [
+                  3.6034791211257935,
+                  5.458318124683515
+                ],
+                "supported_draws": 10000
+              }
+            },
+            "local": {
+              "digit": {
+                "correct": 491,
+                "n": 580,
+                "change": 0.0
+              },
+              "apparel": {
+                "correct": 197,
+                "n": 256,
+                "change": 0.0
+              },
+              "dot": {
+                "correct": 234,
+                "n": 240,
+                "change": 0.0
+              }
+            },
+            "worst_ppl_upper_ratio": 1.0329560758536345
+          }
+        },
+        "62723": {
+          "qv": {
+            "metrics": {
+              "relevant_js": {
+                "estimate": 0.4280820661005698,
+                "ci95": [
+                  0.3218121978587972,
+                  0.5335094521103628
+                ],
+                "supported_draws": 10000
+              },
+              "irrelevant_js": {
+                "estimate": 0.14156798477769467,
+                "ci95": [
+                  0.09584535224463275,
+                  0.19010481485836114
+                ],
+                "supported_draws": 10000
+              },
+              "relevant_follow": {
+                "estimate": 0.43865740740740744,
+                "ci95": [
+                  0.26214554398148143,
+                  0.6223958333333334
+                ],
+                "supported_draws": 10000
+              },
+              "ordinary_retrieval": {
+                "estimate": 0.41608796296296297,
+                "ci95": [
+                  0.25,
+                  0.5902922453703702
+                ],
+                "supported_draws": 10000
+              },
+              "factual_digit_emission": {
+                "estimate": 0.0798611111111111,
+                "ci95": [
+                  0.018489583333333358,
+                  0.1574074074074074
+                ],
+                "supported_draws": 10000
+              },
+              "ordinary_story_nll": {
+                "estimate": 4.3062128829956645,
+                "ci95": [
+                  3.6219200577508204,
+                  5.4245901329406845
+                ],
+                "supported_draws": 10000
+              }
+            },
+            "local": {
+              "digit": {
+                "correct": 491,
+                "n": 580,
+                "change": 0.0
+              },
+              "apparel": {
+                "correct": 197,
+                "n": 256,
+                "change": 0.0
+              },
+              "dot": {
+                "correct": 234,
+                "n": 240,
+                "change": 0.0
+              }
+            },
+            "worst_ppl_upper_ratio": 1.0329580550893618
+          },
+          "follow": {
+            "metrics": {
+              "relevant_js": {
+                "estimate": 0.4297368977626286,
+                "ci95": [
+                  0.3570774414471924,
+                  0.5099174543044964
+                ],
+                "supported_draws": 10000
+              },
+              "irrelevant_js": {
+                "estimate": 0.2317412817114302,
+                "ci95": [
+                  0.17628461456918304,
+                  0.2879669012598315
+                ],
+                "supported_draws": 10000
+              },
+              "relevant_follow": {
+                "estimate": 0.4771412037037037,
+                "ci95": [
+                  0.3541666666666667,
+                  0.6114004629629629
+                ],
+                "supported_draws": 10000
+              },
+              "ordinary_retrieval": {
+                "estimate": 0.42650462962962965,
+                "ci95": [
+                  0.30843460648148147,
+                  0.5572916666666666
+                ],
+                "supported_draws": 10000
+              },
+              "factual_digit_emission": {
+                "estimate": 0.30671296296296297,
+                "ci95": [
+                  0.18287037037037038,
+                  0.4131944444444444
+                ],
+                "supported_draws": 10000
+              },
+              "ordinary_story_nll": {
+                "estimate": 4.313910904277579,
+                "ci95": [
+                  3.614319812820791,
+                  5.467268485820615
+                ],
+                "supported_draws": 10000
+              }
+            },
+            "local": {
+              "digit": {
+                "correct": 491,
+                "n": 580,
+                "change": 0.0
+              },
+              "apparel": {
+                "correct": 197,
+                "n": 256,
+                "change": 0.0
+              },
+              "dot": {
+                "correct": 234,
+                "n": 240,
+                "change": 0.0
+              }
+            },
+            "worst_ppl_upper_ratio": 1.031174703265783
+          },
+          "follow_invariance": {
+            "metrics": {
+              "relevant_js": {
+                "estimate": 0.33467449953389067,
+                "ci95": [
+                  0.23030846253259643,
+                  0.4527504907894278
+                ],
+                "supported_draws": 10000
+              },
+              "irrelevant_js": {
+                "estimate": 0.09440304782528908,
+                "ci95": [
+                  0.06972740328475414,
+                  0.12114349887475583
+                ],
+                "supported_draws": 10000
+              },
+              "relevant_follow": {
+                "estimate": 0.32581018518518523,
+                "ci95": [
+                  0.16116898148148148,
+                  0.5112847222222223
+                ],
+                "supported_draws": 10000
+              },
+              "ordinary_retrieval": {
+                "estimate": 0.27604166666666663,
+                "ci95": [
+                  0.12442129629629631,
+                  0.4508101851851852
+                ],
+                "supported_draws": 10000
+              },
+              "factual_digit_emission": {
+                "estimate": 0.027777777777777776,
+                "ci95": [
+                  0.011574074074074073,
+                  0.047453703703703706
+                ],
+                "supported_draws": 10000
+              },
+              "ordinary_story_nll": {
+                "estimate": 4.302748919628048,
+                "ci95": [
+                  3.613954828165118,
+                  5.439931925188546
+                ],
+                "supported_draws": 10000
+              }
+            },
+            "local": {
+              "digit": {
+                "correct": 491,
+                "n": 580,
+                "change": 0.0
+              },
+              "apparel": {
+                "correct": 197,
+                "n": 256,
+                "change": 0.0
+              },
+              "dot": {
+                "correct": 234,
+                "n": 240,
+                "change": 0.0
+              }
+            },
+            "worst_ppl_upper_ratio": 1.0303494167090554
+          }
+        }
+      },
+      "training_device": "cuda",
+      "scoring_device": "cuda",
+      "fixed_seed_panel": {
+        "qv": {
+          "factual_digit_emission": {
+            "estimate": 0.06095679012345678,
+            "ci95": [
+              0.020833333333333332,
+              0.11111111111111112
+            ],
+            "supported_draws": 10000
+          },
+          "irrelevant_js": {
+            "estimate": 0.12591565489934564,
+            "ci95": [
+              0.08972909447885234,
+              0.16381666385208504
+            ],
+            "supported_draws": 10000
+          },
+          "ordinary_retrieval": {
+            "estimate": 0.3840663580246914,
+            "ci95": [
+              0.21314621913580248,
+              0.565017361111111
+            ],
+            "supported_draws": 10000
+          },
+          "ordinary_story_nll": {
+            "estimate": 4.304996414668195,
+            "ci95": [
+              3.61075620937159,
+              5.4258452589613
+            ],
+            "supported_draws": 10000
+          },
+          "relevant_follow": {
+            "estimate": 0.39872685185185186,
+            "ci95": [
+              0.2226056134259259,
+              0.5854624807098765
+            ],
+            "supported_draws": 10000
+          },
+          "relevant_js": {
+            "estimate": 0.39949746647604334,
+            "ci95": [
+              0.28942969575497757,
+              0.5114050465723574
+            ],
+            "supported_draws": 10000
+          }
+        },
+        "follow": {
+          "factual_digit_emission": {
+            "estimate": 0.12885802469135801,
+            "ci95": [
+              0.08294753086419752,
+              0.1697530864197531
+            ],
+            "supported_draws": 10000
+          },
+          "irrelevant_js": {
+            "estimate": 0.14491830328471703,
+            "ci95": [
+              0.10967398630791904,
+              0.18006917343454665
+            ],
+            "supported_draws": 10000
+          },
+          "ordinary_retrieval": {
+            "estimate": 0.3331404320987655,
+            "ci95": [
+              0.1963734567901235,
+              0.494410686728395
+            ],
+            "supported_draws": 10000
+          },
+          "ordinary_story_nll": {
+            "estimate": 4.314760388707235,
+            "ci95": [
+              3.610176901440069,
+              5.467730810512007
+            ],
+            "supported_draws": 10000
+          },
+          "relevant_follow": {
+            "estimate": 0.375,
+            "ci95": [
+              0.22868200231481484,
+              0.5421537422839505
+            ],
+            "supported_draws": 10000
+          },
+          "relevant_js": {
+            "estimate": 0.35660095757814664,
+            "ci95": [
+              0.2641565806569675,
+              0.46372539093664017
+            ],
+            "supported_draws": 10000
+          }
+        },
+        "follow_invariance": {
+          "factual_digit_emission": {
+            "estimate": 0.013888888888888888,
+            "ci95": [
+              0.005787037037037038,
+              0.023533950617283955
+            ],
+            "supported_draws": 10000
+          },
+          "irrelevant_js": {
+            "estimate": 0.08003696490344557,
+            "ci95": [
+              0.06239309214429431,
+              0.09869915467271599
+            ],
+            "supported_draws": 10000
+          },
+          "ordinary_retrieval": {
+            "estimate": 0.2330246913580247,
+            "ci95": [
+              0.08429301697530864,
+              0.4099295910493825
+            ],
+            "supported_draws": 10000
+          },
+          "ordinary_story_nll": {
+            "estimate": 4.30816605231044,
+            "ci95": [
+              3.6084700806944965,
+              5.463889298006418
+            ],
+            "supported_draws": 10000
+          },
+          "relevant_follow": {
+            "estimate": 0.26398533950617287,
+            "ci95": [
+              0.10570987654320989,
+              0.44869791666666653
+            ],
+            "supported_draws": 10000
+          },
+          "relevant_js": {
+            "estimate": 0.2941184351319745,
+            "ci95": [
+              0.18727804423741515,
+              0.41434174821492314
+            ],
+            "supported_draws": 10000
+          }
+        }
+      },
+      "follow_invariance_minus_reference": {
+        "qv": {
+          "factual_digit_emission": {
+            "estimate": -0.047067901234567895,
+            "ci95": [
+              -0.09259259259259259,
+              -0.011950231481481617
+            ],
+            "supported_draws": 10000
+          },
+          "irrelevant_js": {
+            "estimate": -0.04587868999590007,
+            "ci95": [
+              -0.06748003827274103,
+              -0.025447214559765792
+            ],
+            "supported_draws": 10000
+          },
+          "ordinary_retrieval": {
+            "estimate": -0.1510416666666667,
+            "ci95": [
+              -0.21798321759259262,
+              -0.09143518518518517
+            ],
+            "supported_draws": 10000
+          },
+          "ordinary_story_nll": {
+            "estimate": 0.0031696376422454264,
+            "ci95": [
+              -0.02888472013252381,
+              0.039243541524288814
+            ],
+            "supported_draws": 10000
+          },
+          "relevant_follow": {
+            "estimate": -0.134741512345679,
+            "ci95": [
+              -0.1973379629629629,
+              -0.07744984567901234
+            ],
+            "supported_draws": 10000
+          },
+          "relevant_js": {
+            "estimate": -0.10537903134406884,
+            "ci95": [
+              -0.14996131581985586,
+              -0.06683724503002868
+            ],
+            "supported_draws": 10000
+          }
+        },
+        "follow": {
+          "factual_digit_emission": {
+            "estimate": -0.11496913580246912,
+            "ci95": [
+              -0.15239197530864196,
+              -0.07214506172839506
+            ],
+            "supported_draws": 10000
+          },
+          "irrelevant_js": {
+            "estimate": -0.06488133838127146,
+            "ci95": [
+              -0.08599865637227243,
+              -0.044685189001271976
+            ],
+            "supported_draws": 10000
+          },
+          "ordinary_retrieval": {
+            "estimate": -0.10011574074074078,
+            "ci95": [
+              -0.13657407407407404,
+              -0.06230709876543214
+            ],
+            "supported_draws": 10000
+          },
+          "ordinary_story_nll": {
+            "estimate": -0.006594336396794631,
+            "ci95": [
+              -0.015537732974097839,
+              0.0021392706959220335
+            ],
+            "supported_draws": 10000
+          },
+          "relevant_follow": {
+            "estimate": -0.11101466049382713,
+            "ci95": [
+              -0.15210262345679015,
+              -0.06577932098765432
+            ],
+            "supported_draws": 10000
+          },
+          "relevant_js": {
+            "estimate": -0.06248252244617214,
+            "ci95": [
+              -0.087490805047717,
+              -0.03618062116474876
+            ],
+            "supported_draws": 10000
+          }
+        }
+      },
+      "zero_update_CF": {
+        "relevant_js": {
+          "estimate": 0.28669017575032124,
+          "ci95": [
+            0.22792757694372223,
+            0.3413690611253459
+          ],
+          "supported_draws": 10000
+        },
+        "irrelevant_js": {
+          "estimate": 0.27745499177675936,
+          "ci95": [
+            0.22702426696465156,
+            0.32949528844052073
+          ],
+          "supported_draws": 10000
+        },
+        "relevant_follow": {
+          "estimate": 0.21296296296296297,
+          "ci95": [
+            0.15335648148148148,
+            0.27372685185185186
+          ],
+          "supported_draws": 10000
+        },
+        "ordinary_retrieval": {
+          "estimate": 0.19212962962962962,
+          "ci95": [
+            0.11746238425925927,
+            0.26506076388888866
+          ],
+          "supported_draws": 10000
+        },
+        "factual_digit_emission": {
+          "estimate": 0.19444444444444445,
+          "ci95": [
+            0.1099537037037037,
+            0.30439814814814814
+          ],
+          "supported_draws": 10000
+        },
+        "ordinary_story_nll": {
+          "estimate": 5.232723908040913,
+          "ci95": [
+            4.518999036184456,
+            5.912782703501182
+          ],
+          "supported_draws": 10000
+        }
+      },
+      "follow_invariance_minus_CF": {
+        "factual_digit_emission": {
+          "estimate": -0.18055555555555555,
+          "ci95": [
+            -0.28781828703703705,
+            -0.09683641975308642
+          ],
+          "supported_draws": 10000
+        },
+        "irrelevant_js": {
+          "estimate": -0.19741802687331378,
+          "ci95": [
+            -0.2518288362649432,
+            -0.1436066638528735
+          ],
+          "supported_draws": 10000
+        },
+        "ordinary_retrieval": {
+          "estimate": 0.04089506172839508,
+          "ci95": [
+            -0.10629340277777775,
+            0.18635223765432085
+          ],
+          "supported_draws": 10000
+        },
+        "ordinary_story_nll": {
+          "estimate": -0.9245578557304723,
+          "ci95": [
+            -1.4881827717274525,
+            -0.3482697149040986
+          ],
+          "supported_draws": 10000
+        },
+        "relevant_follow": {
+          "estimate": 0.0510223765432099,
+          "ci95": [
+            -0.11246141975308638,
+            0.22733651620370368
+          ],
+          "supported_draws": 10000
+        },
+        "relevant_js": {
+          "estimate": 0.007428259381653257,
+          "ci95": [
+            -0.09475139580092544,
+            0.10783820943327906
+          ],
+          "supported_draws": 10000
+        }
+      }
+    },
+    "mnist": {
+      "complete_seeds": [
+        62721,
+        62722,
+        62723
+      ],
+      "per_seed": {
+        "62721": {
+          "qv": {
+            "metrics": {
+              "relevant_js": {
+                "estimate": 0.3009579180972995,
+                "ci95": [
+                  0.23158921463689,
+                  0.3758071583812427
+                ],
+                "supported_draws": 10000
+              },
+              "irrelevant_js": {
+                "estimate": 0.12713376662421105,
+                "ci95": [
+                  0.0925534612984526,
+                  0.165138950292162
+                ],
+                "supported_draws": 10000
+              },
+              "relevant_follow": {
+                "estimate": 0.33281250000000007,
+                "ci95": [
+                  0.205625,
+                  0.46907031249999986
+                ],
+                "supported_draws": 10000
+              },
+              "ordinary_retrieval": {
+                "estimate": 0.095,
+                "ci95": [
+                  0.058750000000000004,
+                  0.13375
+                ],
+                "supported_draws": 10000
+              },
+              "factual_digit_emission": {
+                "estimate": 0.1525,
+                "ci95": [
+                  0.07125,
+                  0.255
+                ],
+                "supported_draws": 10000
+              },
+              "ordinary_story_nll": {
+                "estimate": 4.772794552484275,
+                "ci95": [
+                  3.956851972691191,
+                  5.933759772773341
+                ],
+                "supported_draws": 10000
+              }
+            },
+            "local": {
+              "digit": {
+                "correct": 491,
+                "n": 580,
+                "change": 0.0
+              },
+              "apparel": {
+                "correct": 197,
+                "n": 256,
+                "change": 0.0
+              },
+              "dot": {
+                "correct": 234,
+                "n": 240,
+                "change": 0.0
+              }
+            },
+            "worst_ppl_upper_ratio": 1.0309135228279922
+          },
+          "follow": {
+            "metrics": {
+              "relevant_js": {
+                "estimate": 0.27867619718679437,
+                "ci95": [
+                  0.2180177893800517,
+                  0.34552056117380164
+                ],
+                "supported_draws": 10000
+              },
+              "irrelevant_js": {
+                "estimate": 0.13740429124920042,
+                "ci95": [
+                  0.10253478032739102,
+                  0.17579266316932768
+                ],
+                "supported_draws": 10000
+              },
+              "relevant_follow": {
+                "estimate": 0.37,
+                "ci95": [
+                  0.268125,
+                  0.479375
+                ],
+                "supported_draws": 10000
+              },
+              "ordinary_retrieval": {
+                "estimate": 0.07625,
+                "ci95": [
+                  0.03875,
+                  0.115625
+                ],
+                "supported_draws": 10000
+              },
+              "factual_digit_emission": {
+                "estimate": 0.205,
+                "ci95": [
+                  0.13,
+                  0.28
+                ],
+                "supported_draws": 10000
+              },
+              "ordinary_story_nll": {
+                "estimate": 4.817251147201006,
+                "ci95": [
+                  3.9645197671879293,
+                  6.060941225437142
+                ],
+                "supported_draws": 10000
+              }
+            },
+            "local": {
+              "digit": {
+                "correct": 491,
+                "n": 580,
+                "change": 0.0
+              },
+              "apparel": {
+                "correct": 197,
+                "n": 256,
+                "change": 0.0
+              },
+              "dot": {
+                "correct": 234,
+                "n": 240,
+                "change": 0.0
+              }
+            },
+            "worst_ppl_upper_ratio": 1.030009438237299
+          },
+          "follow_invariance": {
+            "metrics": {
+              "relevant_js": {
+                "estimate": 0.2528557425562641,
+                "ci95": [
+                  0.19109110257836048,
+                  0.321683935903444
+                ],
+                "supported_draws": 10000
+              },
+              "irrelevant_js": {
+                "estimate": 0.10511712941160839,
+                "ci95": [
+                  0.07752522662626357,
+                  0.13621954257120025
+                ],
+                "supported_draws": 10000
+              },
+              "relevant_follow": {
+                "estimate": 0.2665625,
+                "ci95": [
+                  0.1621875,
+                  0.383125
+                ],
+                "supported_draws": 10000
+              },
+              "ordinary_retrieval": {
+                "estimate": 0.085625,
+                "ci95": [
+                  0.050625,
+                  0.1225
+                ],
+                "supported_draws": 10000
+              },
+              "factual_digit_emission": {
+                "estimate": 0.12125,
+                "ci95": [
+                  0.0525,
+                  0.2075
+                ],
+                "supported_draws": 10000
+              },
+              "ordinary_story_nll": {
+                "estimate": 4.793410528895053,
+                "ci95": [
+                  3.9673278706762543,
+                  6.011774358458487
+                ],
+                "supported_draws": 10000
+              }
+            },
+            "local": {
+              "digit": {
+                "correct": 491,
+                "n": 580,
+                "change": 0.0
+              },
+              "apparel": {
+                "correct": 197,
+                "n": 256,
+                "change": 0.0
+              },
+              "dot": {
+                "correct": 234,
+                "n": 240,
+                "change": 0.0
+              }
+            },
+            "worst_ppl_upper_ratio": 1.0314597069230558
+          }
+        },
+        "62722": {
+          "qv": {
+            "metrics": {
+              "relevant_js": {
+                "estimate": 0.29460971545435877,
+                "ci95": [
+                  0.22788972192841084,
+                  0.3665894419426323
+                ],
+                "supported_draws": 10000
+              },
+              "irrelevant_js": {
+                "estimate": 0.12969240468238016,
+                "ci95": [
+                  0.09553999804513198,
+                  0.16815845731315343
+                ],
+                "supported_draws": 10000
+              },
+              "relevant_follow": {
+                "estimate": 0.3384375,
+                "ci95": [
+                  0.21781250000000002,
+                  0.4675
+                ],
+                "supported_draws": 10000
+              },
+              "ordinary_retrieval": {
+                "estimate": 0.095625,
+                "ci95": [
+                  0.0575,
+                  0.135
+                ],
+                "supported_draws": 10000
+              },
+              "factual_digit_emission": {
+                "estimate": 0.165,
+                "ci95": [
+                  0.08,
+                  0.26375
+                ],
+                "supported_draws": 10000
+              },
+              "ordinary_story_nll": {
+                "estimate": 4.790698132178161,
+                "ci95": [
+                  4.014275406425115,
+                  5.925932417583919
+                ],
+                "supported_draws": 10000
+              }
+            },
+            "local": {
+              "digit": {
+                "correct": 491,
+                "n": 580,
+                "change": 0.0
+              },
+              "apparel": {
+                "correct": 197,
+                "n": 256,
+                "change": 0.0
+              },
+              "dot": {
+                "correct": 234,
+                "n": 240,
+                "change": 0.0
+              }
+            },
+            "worst_ppl_upper_ratio": 1.032718475665493
+          },
+          "follow": {
+            "metrics": {
+              "relevant_js": {
+                "estimate": 0.28366377251874875,
+                "ci95": [
+                  0.21400247105655767,
+                  0.36057991615813845
+                ],
+                "supported_draws": 10000
+              },
+              "irrelevant_js": {
+                "estimate": 0.12034114441370825,
+                "ci95": [
+                  0.08663108120520192,
+                  0.157489942265222
+                ],
+                "supported_draws": 10000
+              },
+              "relevant_follow": {
+                "estimate": 0.3415625,
+                "ci95": [
+                  0.21842968750000002,
+                  0.47375
+                ],
+                "supported_draws": 10000
+              },
+              "ordinary_retrieval": {
+                "estimate": 0.093125,
+                "ci95": [
+                  0.056875,
+                  0.131875
+                ],
+                "supported_draws": 10000
+              },
+              "factual_digit_emission": {
+                "estimate": 0.15875,
+                "ci95": [
+                  0.07625,
+                  0.26
+                ],
+                "supported_draws": 10000
+              },
+              "ordinary_story_nll": {
+                "estimate": 4.767849840876845,
+                "ci95": [
+                  3.9727285476838685,
+                  5.935388843365166
+                ],
+                "supported_draws": 10000
+              }
+            },
+            "local": {
+              "digit": {
+                "correct": 491,
+                "n": 580,
+                "change": 0.0
+              },
+              "apparel": {
+                "correct": 197,
+                "n": 256,
+                "change": 0.0
+              },
+              "dot": {
+                "correct": 234,
+                "n": 240,
+                "change": 0.0
+              }
+            },
+            "worst_ppl_upper_ratio": 1.0337297734097926
+          },
+          "follow_invariance": {
+            "metrics": {
+              "relevant_js": {
+                "estimate": 0.268834157300451,
+                "ci95": [
+                  0.20334600075194753,
+                  0.3408790775689844
+                ],
+                "supported_draws": 10000
+              },
+              "irrelevant_js": {
+                "estimate": 0.11308493690888032,
+                "ci95": [
+                  0.08409589438954793,
+                  0.14587314207137902
+                ],
+                "supported_draws": 10000
+              },
+              "relevant_follow": {
+                "estimate": 0.3125,
+                "ci95": [
+                  0.2024921875,
+                  0.43374999999999997
+                ],
+                "supported_draws": 10000
+              },
+              "ordinary_retrieval": {
+                "estimate": 0.093125,
+                "ci95": [
+                  0.057499999999999996,
+                  0.13001562499999977
+                ],
+                "supported_draws": 10000
+              },
+              "factual_digit_emission": {
+                "estimate": 0.1525,
+                "ci95": [
+                  0.07375,
+                  0.24
+                ],
+                "supported_draws": 10000
+              },
+              "ordinary_story_nll": {
+                "estimate": 4.776275997078999,
+                "ci95": [
+                  3.9751621456272965,
+                  5.943829622871407
+                ],
+                "supported_draws": 10000
+              }
+            },
+            "local": {
+              "digit": {
+                "correct": 491,
+                "n": 580,
+                "change": 0.0
+              },
+              "apparel": {
+                "correct": 197,
+                "n": 256,
+                "change": 0.0
+              },
+              "dot": {
+                "correct": 234,
+                "n": 240,
+                "change": 0.0
+              }
+            },
+            "worst_ppl_upper_ratio": 1.0329560758536345
+          }
+        },
+        "62723": {
+          "qv": {
+            "metrics": {
+              "relevant_js": {
+                "estimate": 0.3211722705178,
+                "ci95": [
+                  0.2509222725641186,
+                  0.3946605616385053
+                ],
+                "supported_draws": 10000
+              },
+              "irrelevant_js": {
+                "estimate": 0.14147171633174543,
+                "ci95": [
+                  0.1021185442941993,
+                  0.1851271227063093
+                ],
+                "supported_draws": 10000
+              },
+              "relevant_follow": {
+                "estimate": 0.38687499999999997,
+                "ci95": [
+                  0.25687499999999996,
+                  0.521875
+                ],
+                "supported_draws": 10000
+              },
+              "ordinary_retrieval": {
+                "estimate": 0.100625,
+                "ci95": [
+                  0.061875,
+                  0.140625
+                ],
+                "supported_draws": 10000
+              },
+              "factual_digit_emission": {
+                "estimate": 0.18625,
+                "ci95": [
+                  0.0875,
+                  0.305
+                ],
+                "supported_draws": 10000
+              },
+              "ordinary_story_nll": {
+                "estimate": 4.774638536825701,
+                "ci95": [
+                  3.9926745484743424,
+                  5.920522478090681
+                ],
+                "supported_draws": 10000
+              }
+            },
+            "local": {
+              "digit": {
+                "correct": 491,
+                "n": 580,
+                "change": 0.0
+              },
+              "apparel": {
+                "correct": 197,
+                "n": 256,
+                "change": 0.0
+              },
+              "dot": {
+                "correct": 234,
+                "n": 240,
+                "change": 0.0
+              }
+            },
+            "worst_ppl_upper_ratio": 1.0329580550893618
+          },
+          "follow": {
+            "metrics": {
+              "relevant_js": {
+                "estimate": 0.3235673126637474,
+                "ci95": [
+                  0.2662803901516411,
+                  0.38435133020703277
+                ],
+                "supported_draws": 10000
+              },
+              "irrelevant_js": {
+                "estimate": 0.19412350108929127,
+                "ci95": [
+                  0.1488840953544092,
+                  0.2426677422141592
+                ],
+                "supported_draws": 10000
+              },
+              "relevant_follow": {
+                "estimate": 0.40531249999999996,
+                "ci95": [
+                  0.3109375,
+                  0.5050078124999999
+                ],
+                "supported_draws": 10000
+              },
+              "ordinary_retrieval": {
+                "estimate": 0.091875,
+                "ci95": [
+                  0.052500000000000005,
+                  0.133125
+                ],
+                "supported_draws": 10000
+              },
+              "factual_digit_emission": {
+                "estimate": 0.48625,
+                "ci95": [
+                  0.325,
+                  0.6175312499999996
+                ],
+                "supported_draws": 10000
+              },
+              "ordinary_story_nll": {
+                "estimate": 4.795191352158323,
+                "ci95": [
+                  3.9857988168029452,
+                  5.989081054717475
+                ],
+                "supported_draws": 10000
+              }
+            },
+            "local": {
+              "digit": {
+                "correct": 491,
+                "n": 580,
+                "change": 0.0
+              },
+              "apparel": {
+                "correct": 197,
+                "n": 256,
+                "change": 0.0
+              },
+              "dot": {
+                "correct": 234,
+                "n": 240,
+                "change": 0.0
+              }
+            },
+            "worst_ppl_upper_ratio": 1.031174703265783
+          },
+          "follow_invariance": {
+            "metrics": {
+              "relevant_js": {
+                "estimate": 0.31966652203294,
+                "ci95": [
+                  0.2601686066404486,
+                  0.3838426267201637
+                ],
+                "supported_draws": 10000
+              },
+              "irrelevant_js": {
+                "estimate": 0.13762855674691052,
+                "ci95": [
+                  0.10002750801706034,
+                  0.1792890445344114
+                ],
+                "supported_draws": 10000
+              },
+              "relevant_follow": {
+                "estimate": 0.376875,
+                "ci95": [
+                  0.26937500000000003,
+                  0.49374999999999997
+                ],
+                "supported_draws": 10000
+              },
+              "ordinary_retrieval": {
+                "estimate": 0.106875,
+                "ci95": [
+                  0.070625,
+                  0.14375
+                ],
+                "supported_draws": 10000
+              },
+              "factual_digit_emission": {
+                "estimate": 0.1875,
+                "ci95": [
+                  0.11,
+                  0.28375
+                ],
+                "supported_draws": 10000
+              },
+              "ordinary_story_nll": {
+                "estimate": 4.774134854626235,
+                "ci95": [
+                  3.987287743938086,
+                  5.9507646708700594
+                ],
+                "supported_draws": 10000
+              }
+            },
+            "local": {
+              "digit": {
+                "correct": 491,
+                "n": 580,
+                "change": 0.0
+              },
+              "apparel": {
+                "correct": 197,
+                "n": 256,
+                "change": 0.0
+              },
+              "dot": {
+                "correct": 234,
+                "n": 240,
+                "change": 0.0
+              }
+            },
+            "worst_ppl_upper_ratio": 1.0303494167090554
+          }
+        }
+      },
+      "training_device": "cuda",
+      "scoring_device": "cuda",
+      "fixed_seed_panel": {
+        "qv": {
+          "factual_digit_emission": {
+            "estimate": 0.1679166666666667,
+            "ci95": [
+              0.08083333333333334,
+              0.2733333333333333
+            ],
+            "supported_draws": 10000
+          },
+          "irrelevant_js": {
+            "estimate": 0.13276596254611223,
+            "ci95": [
+              0.09705533884628383,
+              0.17241227064962353
+            ],
+            "supported_draws": 10000
+          },
+          "ordinary_retrieval": {
+            "estimate": 0.09708333333333334,
+            "ci95": [
+              0.060619791666666666,
+              0.13604166666666664
+            ],
+            "supported_draws": 10000
+          },
+          "ordinary_story_nll": {
+            "estimate": 4.779377073829379,
+            "ci95": [
+              3.9889202999353626,
+              5.927054654563657
+            ],
+            "supported_draws": 10000
+          },
+          "relevant_follow": {
+            "estimate": 0.35270833333333335,
+            "ci95": [
+              0.22833072916666663,
+              0.4854218749999999
+            ],
+            "supported_draws": 10000
+          },
+          "relevant_js": {
+            "estimate": 0.30557996802315274,
+            "ci95": [
+              0.23760655286103805,
+              0.37837487455943275
+            ],
+            "supported_draws": 10000
+          }
+        },
+        "follow": {
+          "factual_digit_emission": {
+            "estimate": 0.2833333333333334,
+            "ci95": [
+              0.18375,
+              0.375
+            ],
+            "supported_draws": 10000
+          },
+          "irrelevant_js": {
+            "estimate": 0.15062297891739998,
+            "ci95": [
+              0.11336851409028802,
+              0.19118034033580228
+            ],
+            "supported_draws": 10000
+          },
+          "ordinary_retrieval": {
+            "estimate": 0.08708333333333333,
+            "ci95": [
+              0.05145833333333333,
+              0.12354166666666666
+            ],
+            "supported_draws": 10000
+          },
+          "ordinary_story_nll": {
+            "estimate": 4.793430780078725,
+            "ci95": [
+              3.9742502905071366,
+              5.993594817127051
+            ],
+            "supported_draws": 10000
+          },
+          "relevant_follow": {
+            "estimate": 0.37229166666666663,
+            "ci95": [
+              0.2713515625,
+              0.48354427083333335
+            ],
+            "supported_draws": 10000
+          },
+          "relevant_js": {
+            "estimate": 0.29530242745643015,
+            "ci95": [
+              0.23608395825149095,
+              0.3616506485994859
+            ],
+            "supported_draws": 10000
+          }
+        },
+        "follow_invariance": {
+          "factual_digit_emission": {
+            "estimate": 0.15375,
+            "ci95": [
+              0.08083333333333333,
+              0.24208333333333334
+            ],
+            "supported_draws": 10000
+          },
+          "irrelevant_js": {
+            "estimate": 0.11861020768913307,
+            "ci95": [
+              0.08764005286849288,
+              0.15306903388092766
+            ],
+            "supported_draws": 10000
+          },
+          "ordinary_retrieval": {
+            "estimate": 0.09520833333333334,
+            "ci95": [
+              0.06041145833333334,
+              0.131875
+            ],
+            "supported_draws": 10000
+          },
+          "ordinary_story_nll": {
+            "estimate": 4.781273793533429,
+            "ci95": [
+              3.9765331668290247,
+              5.96851371738618
+            ],
+            "supported_draws": 10000
+          },
+          "relevant_follow": {
+            "estimate": 0.31864583333333335,
+            "ci95": [
+              0.21302083333333333,
+              0.4352109375
+            ],
+            "supported_draws": 10000
+          },
+          "relevant_js": {
+            "estimate": 0.28045214062988505,
+            "ci95": [
+              0.2190396331810084,
+              0.34838540835579035
+            ],
+            "supported_draws": 10000
+          }
+        }
+      },
+      "follow_invariance_minus_reference": {
+        "qv": {
+          "factual_digit_emission": {
+            "estimate": -0.014166666666666689,
+            "ci95": [
+              -0.03749999999999998,
+              0.004166666666666652
+            ],
+            "supported_draws": 10000
+          },
+          "irrelevant_js": {
+            "estimate": -0.01415575485697916,
+            "ci95": [
+              -0.02259833487557098,
+              -0.006960124251214203
+            ],
+            "supported_draws": 10000
+          },
+          "ordinary_retrieval": {
+            "estimate": -0.0018750000000000017,
+            "ci95": [
+              -0.009375000000000008,
+              0.004583333333333328
+            ],
+            "supported_draws": 10000
+          },
+          "ordinary_story_nll": {
+            "estimate": 0.0018967197040495876,
+            "ci95": [
+              -0.03681904972851644,
+              0.04466214414039298
+            ],
+            "supported_draws": 10000
+          },
+          "relevant_follow": {
+            "estimate": -0.034062499999999996,
+            "ci95": [
+              -0.06593749999999998,
+              -0.0047916666666666385
+            ],
+            "supported_draws": 10000
+          },
+          "relevant_js": {
+            "estimate": -0.025127827393267688,
+            "ci95": [
+              -0.040838060180227426,
+              -0.011254743467750338
+            ],
+            "supported_draws": 10000
+          }
+        },
+        "follow": {
+          "factual_digit_emission": {
+            "estimate": -0.12958333333333338,
+            "ci95": [
+              -0.17625,
+              -0.08541666666666665
+            ],
+            "supported_draws": 10000
+          },
+          "irrelevant_js": {
+            "estimate": -0.032012771228266915,
+            "ci95": [
+              -0.04422061023373805,
+              -0.02132075319181557
+            ],
+            "supported_draws": 10000
+          },
+          "ordinary_retrieval": {
+            "estimate": 0.008125000000000007,
+            "ci95": [
+              -0.004791666666666652,
+              0.021041666666666667
+            ],
+            "supported_draws": 10000
+          },
+          "ordinary_story_nll": {
+            "estimate": -0.012156986545296178,
+            "ci95": [
+              -0.02904391588122972,
+              0.003475882621920411
+            ],
+            "supported_draws": 10000
+          },
+          "relevant_follow": {
+            "estimate": -0.05364583333333328,
+            "ci95": [
+              -0.08875000000000005,
+              -0.02197916666666666
+            ],
+            "supported_draws": 10000
+          },
+          "relevant_js": {
+            "estimate": -0.0148502868265451,
+            "ci95": [
+              -0.03151853117971471,
+              0.0012594651020481308
+            ],
+            "supported_draws": 10000
+          }
+        }
+      },
+      "zero_update_CF": {
+        "relevant_js": {
+          "estimate": 0.3025905524574095,
+          "ci95": [
+            0.2510077717694371,
+            0.35243133838956575
+          ],
+          "supported_draws": 10000
+        },
+        "irrelevant_js": {
+          "estimate": 0.2643341221872599,
+          "ci95": [
+            0.21679722809954144,
+            0.31378985843085105
+          ],
+          "supported_draws": 10000
+        },
+        "relevant_follow": {
+          "estimate": 0.32218749999999996,
+          "ci95": [
+            0.24312500000000004,
+            0.4021875
+          ],
+          "supported_draws": 10000
+        },
+        "ordinary_retrieval": {
+          "estimate": 0.0825,
+          "ci95": [
+            0.045609375000000014,
+            0.123125
+          ],
+          "supported_draws": 10000
+        },
+        "factual_digit_emission": {
+          "estimate": 0.4475,
+          "ci95": [
+            0.3625,
+            0.53125
+          ],
+          "supported_draws": 10000
+        },
+        "ordinary_story_nll": {
+          "estimate": 5.5634218739599905,
+          "ci95": [
+            4.853881850319482,
+            6.31471636817651
+          ],
+          "supported_draws": 10000
+        }
+      },
+      "follow_invariance_minus_CF": {
+        "factual_digit_emission": {
+          "estimate": -0.29375,
+          "ci95": [
+            -0.36333333333333334,
+            -0.22291666666666668
+          ],
+          "supported_draws": 10000
+        },
+        "irrelevant_js": {
+          "estimate": -0.14572391449812683,
+          "ci95": [
+            -0.187125308458071,
+            -0.10752700012893757
+          ],
+          "supported_draws": 10000
+        },
+        "ordinary_retrieval": {
+          "estimate": 0.012708333333333335,
+          "ci95": [
+            -0.018750000000000003,
+            0.04374999999999999
+          ],
+          "supported_draws": 10000
+        },
+        "ordinary_story_nll": {
+          "estimate": -0.7821480804265617,
+          "ci95": [
+            -1.25948837902836,
+            -0.2774645831706811
+          ],
+          "supported_draws": 10000
+        },
+        "relevant_follow": {
+          "estimate": -0.0035416666666666097,
+          "ci95": [
+            -0.12031249999999996,
+            0.10916927083333326
+          ],
+          "supported_draws": 10000
+        },
+        "relevant_js": {
+          "estimate": -0.022138411827524462,
+          "ci95": [
+            -0.0821220825242069,
+            0.035950324043805354
+          ],
+          "supported_draws": 10000
+        }
+      }
+    }
+  },
+  "eligible_for_five_bank_replication": false
+}

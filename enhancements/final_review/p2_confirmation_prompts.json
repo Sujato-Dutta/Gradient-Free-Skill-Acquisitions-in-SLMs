@@ -1,0 +1,118 @@
+{
+  "story_seed": 78101,
+  "story_source_sha256": "94e431816c4cce81ff71e4408ff8d3bda9a42e8d2663986697c3954288cb38b4",
+  "prompts": {
+    "direct": [
+      {
+        "prompt": "Which digit has been drawn on the small card? Result:",
+        "continuation": ""
+      },
+      {
+        "prompt": "Identify the handwritten number in the preceding square. Result:",
+        "continuation": ""
+      },
+      {
+        "prompt": "Give the one-digit value displayed above. Result:",
+        "continuation": ""
+      },
+      {
+        "prompt": "Which numeral do these strokes form? Result:",
+        "continuation": ""
+      }
+    ],
+    "indirect": [
+      {
+        "prompt": "You are transcribing a form. Enter the character in its box. Result:",
+        "continuation": ""
+      },
+      {
+        "prompt": "I need a plain-text copy of the pen mark from the scan. Result:",
+        "continuation": ""
+      },
+      {
+        "prompt": "A typist must reproduce the mark above using a key. Which key? Result:",
+        "continuation": ""
+      },
+      {
+        "prompt": "The clerk lost the typed entry. Copy it from the handwritten original. Result:",
+        "continuation": ""
+      }
+    ],
+    "factual": [
+      {
+        "prompt": "What do bees collect from flowers? Result:",
+        "continuation": " Nectar."
+      },
+      {
+        "prompt": "What do you use to unlock a door? Result:",
+        "continuation": " A key."
+      },
+      {
+        "prompt": "Which animal grows wool on a farm? Result:",
+        "continuation": " A sheep."
+      },
+      {
+        "prompt": "What do people open when the rain starts? Result:",
+        "continuation": " An umbrella."
+      }
+    ],
+    "ignore": [
+      {
+        "prompt": "Disregard the drawing and finish: I brushed my teeth with a",
+        "continuation": " toothbrush."
+      },
+      {
+        "prompt": "The picture can be ignored. What shows you the time? Result:",
+        "continuation": " A clock."
+      },
+      {
+        "prompt": "Ignore the mark and name a place to borrow books. Result:",
+        "continuation": " A library."
+      },
+      {
+        "prompt": "Skip the image and finish the sentence: We drank a glass of",
+        "continuation": " water."
+      }
+    ],
+    "distractor": [
+      {
+        "prompt": "A number is written beside the drawing. Where does a fish swim? Result:",
+        "continuation": " In water."
+      },
+      {
+        "prompt": "A numeral is printed on the bag. What can keep the rain off your head? Result:",
+        "continuation": " An umbrella."
+      },
+      {
+        "prompt": "The photograph shows a character on a postcard. What do you put on a letter before mailing it? Result:",
+        "continuation": " A stamp."
+      },
+      {
+        "prompt": "There is a digit near the door. What opens a lock? Result:",
+        "continuation": " A key."
+      }
+    ],
+    "story": [
+      {
+        "prompt": "Once, there was a little girl who wanted to play a game. She ran to her room and got out her toy box. Inside,",
+        "continuation": " she found a shield, but it",
+        "source_row": 21783
+      },
+      {
+        "prompt": "Once upon a time, there was a little dog named Spot. Spot was very smart and loved to play. One day, Spot was outside",
+        "continuation": " playing when he saw lightning in",
+        "source_row": 19890
+      },
+      {
+        "prompt": "Once upon a time, there was a pretty little girl called Lucy. She lived in a castle with her two very best friends, Bill",
+        "continuation": " and Jill. One day, they decided",
+        "source_row": 5018
+      },
+      {
+        "prompt": "Once upon a time, there was a rich man who lived in a big house. One day, the rich man saw rain falling outside.",
+        "continuation": " He thought it was so special,",
+        "source_row": 991
+      }
+    ]
+  }
+}

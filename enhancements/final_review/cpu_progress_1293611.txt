@@ -1,0 +1,12 @@
+p2v-CF-mnist-1293611.log 60101 mnist factual factual/0/8 2516.1
+p2v-CF-optdigits-1293611.log 60101 optdigits factual factual/0/8 2678.6
+p2v-follow-62721-1293611.log follow 62721 75 3559.1
+p2v-follow-62722-1293611.log follow 62722 60 3462.4
+p2v-follow-62723-1293611.log follow 62723 60 3182.1
+p2v-follow_invariance-62721-1293611.log follow_invariance 62721 30 3288.5
+p2v-follow_invariance-62722-1293611.log follow_invariance 62722 30 3295.4
+p2v-follow_invariance-62723-1293611.log follow_invariance 62723 30 2985.3
+p2vista-1293611.log 
+p2v-qv-62721-1293611.log qv 62721 60 3387.3
+p2v-qv-62722-1293611.log qv 62722 60 3393.4
+p2v-qv-62723-1293611.log qv 62723 45 3225.6

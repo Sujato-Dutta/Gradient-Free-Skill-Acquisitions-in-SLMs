@@ -1,0 +1,23 @@
+runtime 2.6.0+cu126 4.56.2 3.11.8
+/opt/apps/gcc14/cuda12/python3/3.11.8/lib/python3.11/site-packages/torchvision/io/image.py:14: UserWarning: Failed to load image Python extension: '/opt/apps/gcc14/cuda12/python3/3.11.8/lib/python3.11/site-packages/torchvision/image.so: ELF load command address/offset not properly aligned'If you don't plan on using image functionality from `torchvision.io`, you can ignore this warning. Otherwise, there might be something wrong with your environment. Did you have `libjpeg` or `libpng` installed before building `torchvision` from source?
+  warn(
+Traceback (most recent call last):
+  File "/scratch/11617/sujato_ts/wsp-final-review-20261231/enhancements/final_review/run_vista.py", line 27, in <module>
+    main()
+  File "/scratch/11617/sujato_ts/wsp-final-review-20261231/enhancements/final_review/run_vista.py", line 23, in main
+    runpy.run_path(str(script), run_name="__main__")
+  File "<frozen runpy>", line 291, in run_path
+  File "<frozen runpy>", line 98, in _run_module_code
+  File "<frozen runpy>", line 88, in _run_code
+  File "/scratch/11617/sujato_ts/wsp-final-review-20261231/enhancements/final_review/decision_probe.py", line 279, in <module>
+    parser.add_argument("output", type=Path)
+    ^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/opt/apps/gcc14/cuda12/python3/3.11.8/lib/python3.11/site-packages/torch/utils/_contextlib.py", line 116, in decorate_context
+    return func(*args, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^
+  File "/scratch/11617/sujato_ts/wsp-final-review-20261231/enhancements/final_review/decision_probe.py", line 201, in run
+    return result
+                  
+  File "/scratch/11617/sujato_ts/wsp-final-review-20261231/enhancements/communication_extension/e3_accessibility.py", line 69, in installation
+    raise ValueError(f"The reconstructive baseline did not replay: {same:.5%}")
+ValueError: The reconstructive baseline did not replay: 61.48276%

@@ -1,0 +1,20 @@
+{
+  "interface": "exact_original_port",
+  "port_sha256": "0f438e9af6c053d0b0ac3e1a75e264f0d3fdb7cc1baf4eaad8a2301e684b4f87",
+  "packing_max_absolute_error": 0.0,
+  "bank": "60103",
+  "original_bundle_sha256": "74312c8cf2aee45f055a600fb061f15a92f55edab36b274441ae90f78403dc53",
+  "source_record_sha256": "acf6c0055625406582c09da73895b67ecddde22f5cb6a79d042a87aa0929a462",
+  "original_token_replay": 1.0,
+  "stored_input_replay": {
+    "teacher": 1.0,
+    "D2": 1.0,
+    "D2_shift_1": 1.0
+  },
+  "recovered_interface_replay": {
+    "teacher": 1.0,
+    "D2": 1.0,
+    "D2_shift_1": 1.0
+  },
+  "eligible": true
+}
